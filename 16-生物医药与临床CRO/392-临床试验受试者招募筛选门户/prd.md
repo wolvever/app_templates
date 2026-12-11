@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | Formbricks + Next.js |
+| 16 生物医药与临床 CRO | OpenClinica |
 
 **核心定制痛点**：纳排标准问卷初筛、自动分配至最近研究中心
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Formbricks | 开源问卷/表单调研平台 | https://github.com/formbricks/formbricks |
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| OpenClinica | 临床数据采集 EDC（REDCap 的开源替代之一） | https://github.com/OpenClinica/OpenClinica |
 
 
 ## 技术栈要求
 
-- 主体底座：Formbricks —— Next.js + TypeScript；数据库 PostgreSQL；网站/App 内嵌问卷 SDK
-- 组合组件：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：OpenClinica —— Java + Tomcat；数据库 PostgreSQL；符合临床数据规范（CDISC）
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

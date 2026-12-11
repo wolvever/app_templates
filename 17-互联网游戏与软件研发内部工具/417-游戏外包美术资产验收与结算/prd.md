@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | Directus |
+| 17 互联网、游戏与软件研发内部工具 | Budibase |
 
 **核心定制痛点**：原画/3D 模型/动作交付审阅、按件核价与结算
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
+| Budibase | 内部工具低代码平台 | https://github.com/Budibase/budibase |
 
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
+- 主体底座：Budibase —— Node.js + Svelte；内置 CouchDB，支持外部 SQL 数据源
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

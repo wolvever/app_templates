@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | NocoBase |
+| 18 跨境贸易与外贸工厂 | Dolibarr |
 
 **核心定制痛点**：报关单/进项发票/提单/收汇水单四单比对
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| Dolibarr | 开源 ERP/CRM 一体（PHP） | https://github.com/Dolibarr/dolibarr |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：Dolibarr —— PHP 8 + MySQL/MariaDB/PostgreSQL；CRM/发票/库存/项目/会计模块化
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

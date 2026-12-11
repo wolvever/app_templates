@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | Next.js + 视觉检索模板 |
+| 02 K12 与职业/素质教育 | Dify |
 
 **核心定制痛点**：拍照发布、AI 标签检索、线下核验领走
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Dify | LLM 应用平台（AI 审核/抽取/问答） | https://github.com/langgenius/dify |
 | 检索组件（实现建议） | 多条件组合检索；数据量大时引入 Meilisearch/Elasticsearch | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：Dify —— Python (Flask) 后端 + React 前端；PostgreSQL + 向量库；支持主流 LLM 与私有化模型
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

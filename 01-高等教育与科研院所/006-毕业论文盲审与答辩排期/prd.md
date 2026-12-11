@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | JeecgBoot / Flowable |
+| 01 高等教育与科研院所 | MRBS |
 
 **核心定制痛点**：查重对接、回避规则、答辩教室与评委冲突检测
 
@@ -14,26 +14,23 @@
 - **回避规则**：规则参数化配置，支持权重、限制条件与回避规则的灵活组合与随时调整
 - **答辩教室与评委冲突检测**：自动检测并生成结果报告，异常项支持人工复核
 
-### 通用管理功能（企业管理后台基线）
+### 通用管理功能（预约与日历基线）
 
-- 角色权限（RBAC）与菜单级、按钮级权限控制
-- 操作日志与登录日志，关键动作可追溯
-- Excel 批量导入导出，导入前校验并生成错误报告
-- 列表多条件筛选、列显示配置与排序记忆
-- 系统参数与数据字典后台可配置
+- 资源/人员日历维护，支持节假日与例外日
+- 预约规则配置：时段、容量、提前量、黑名单
+- 预约审核、改期与取消策略可配置
+- 到场核销/签到，爽约自动记录
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| JeecgBoot | 低代码企业后台（在线表单/报表、代码生成器） | https://github.com/jeecgboot/JeecgBoot |
-| Flowable | BPMN 2.0 工作流引擎（多级审批） | https://github.com/flowable/flowable-engine |
+| MRBS | 会议室预约系统（PHP） | https://github.com/meeting-room-booking-system/mrbs |
 
 
 ## 技术栈要求
 
-- 主体底座：JeecgBoot —— 后端 Java 8/17 + Spring Boot + MyBatis-Plus；前端 Vue 3 + Ant Design Vue；数据库 MySQL；缓存 Redis
-- 组合组件：Flowable —— Java 11+；可嵌入 Spring Boot 或独立部署；数据库 MySQL/PostgreSQL
+- 主体底座：MRBS —— PHP + MySQL/PostgreSQL；房间日历 + 冲突检测 + 周期预约
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -49,16 +46,15 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/admin.md](../../docs/design/admin.md)（企业管理后台）。
+完整基线见 [docs/design/booking.md](../../docs/design/booking.md)（预约与日历）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "毕业论文盲审与答辩排期 · 企业管理后台"
+name: "毕业论文盲审与答辩排期 · 预约与日历"
 colors:
   primary: "#1E40AF"
   on-primary: "#FFFFFF"
   primary-light: "#E4E8F5"
-  primary-dark: "#1A3695"
   background: "#F5F6F8"
   surface: "#FFFFFF"
   on-surface: "#1F2329"
@@ -67,16 +63,11 @@ colors:
   error: "#D83931"
   success: "#2EA121"
 typography:
-  headline-lg:
-    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 20px
-    fontWeight: 600
-    lineHeight: 1.4
   headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 16px
+    fontSize: 18px
     fontWeight: 600
-    lineHeight: 1.5
+    lineHeight: 1.4
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 14px
@@ -109,28 +100,26 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  button-primary:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
-    rounded: "{rounded.md}"
-    height: 32px
-    padding: 0 16px
-  button-primary-hover:
-    backgroundColor: "{colors.primary-dark}"
-  data-table-row:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.on-surface}"
-    height: 40px
-  data-table-row-hover:
+  slot-cell:
     backgroundColor: "{colors.primary-light}"
+    textColor: "{colors.primary}"
+    rounded: "{rounded.sm}"
+    height: 48px
+  slot-cell-disabled:
+    backgroundColor: "{colors.background}"
+    textColor: "{colors.on-surface-variant}"
+  status-chip:
+    rounded: "{rounded.full}"
+    padding: 2px 12px
+    typography: "{typography.label-sm}"
 ```
 
 ### 设计要点
 
-- 表格是核心载体：默认行高 40px，可切换 32px 紧凑模式；长文本省略并提供悬浮全文
-- 页面遵循「查询区 — 表格区 — 分页区」结构；每屏仅一个实心 primary 主按钮
-- 表单按分组卡片组织，必填项前置，错误提示就地显示在字段下方
-- 侧边导航可折叠，面包屑定位当前位置；正文 14px 保证一屏信息密度
+- 日历是首屏主角：空闲/占用/冲突三态用色块加文字双重编码
+- 不可约时段置灰并说明原因（已满/维护/黑名单）
+- 预约流程不超过 3 步：选时段、填信息、得凭证
+- 时区、重复规则与改期政策在确认页清晰展示
 
 ---
 

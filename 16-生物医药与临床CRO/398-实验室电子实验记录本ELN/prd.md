@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | Outline / Directus |
+| 16 生物医药与临床 CRO | eLabFTW |
 
 **核心定制痛点**：轻量级实验步骤模板、数据附件归档、防篡改
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Outline | 团队知识库（Notion 开源替代） | https://github.com/outline/outline |
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
+| eLabFTW | 开源电子实验记录本 ELN（PHP） | https://github.com/elabftw/elabftw |
 
 
 ## 技术栈要求
 
-- 主体底座：Outline —— Node.js 18+；React；数据库 PostgreSQL；缓存 Redis；支持 OIDC 登录
-- 组合组件：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
+- 主体底座：eLabFTW —— PHP + MySQL；实验记录/试剂库存/时间戳存证/团队协作
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

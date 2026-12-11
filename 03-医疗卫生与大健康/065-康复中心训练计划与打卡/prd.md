@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | Strapi + H5 模板 |
+| 03 医疗卫生与大健康 | MediaCMS |
 
 **核心定制痛点**：治疗师开具居家康复动作、患者视频打卡
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Strapi | 无头 CMS（内容门户/素材库的内容底座） | https://github.com/strapi/strapi |
+| MediaCMS | 开源视频媒体平台（Python） | https://github.com/mediacms-io/mediacms |
 | 移动 H5 端（实现建议） | 移动优先 H5（Vue/React），微信内可用；复用同一后端 API | — |
 
 ## 技术栈要求
 
-- 主体底座：Strapi —— Node.js 18+；React 管理端；数据库 PostgreSQL/MySQL/SQLite；REST/GraphQL 内容 API
+- 主体底座：MediaCMS —— Python + Django + React；PostgreSQL + Redis + Celery；转码/分类/评论/嵌入
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

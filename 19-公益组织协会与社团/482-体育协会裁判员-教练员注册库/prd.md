@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | RuoYi |
+| 19 公益组织、协会与社团 | RuoYi-Vue-Plus |
 
 **核心定制痛点**：证照年审、执裁场次记录、赛事指派
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| RuoYi | 企业级后台脚手架（RBAC 权限、字典、日志开箱即用） | https://github.com/yangzongzhuan/RuoYi-Vue |
+| RuoYi-Vue-Plus | RuoYi 增强版脚手架（dromara） | https://github.com/dromara/RuoYi-Vue-Plus |
 
 
 ## 技术栈要求
 
-- 主体底座：RuoYi —— 后端 Java 8/11 + Spring Boot + MyBatis；前端 Vue 2 + Element UI；数据库 MySQL；缓存 Redis
+- 主体底座：RuoYi-Vue-Plus —— Spring Boot + MyBatis-Plus + Vue3；MySQL + Redis；Sa-Token
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

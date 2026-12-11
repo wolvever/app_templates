@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 20 跨行业通用“长尾内部运营”系统 | Next.js H5 |
+| 20 跨行业通用“长尾内部运营”系统 | Keycloak |
 
 **核心定制痛点**：提前填报车牌/身份、到访通知接待人、发访客码
 
@@ -25,13 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Keycloak | 开源身份认证与 SSO（Java） | https://github.com/keycloak/keycloak |
 | 移动 H5 端（实现建议） | 移动优先 H5（Vue/React），微信内可用；复用同一后端 API | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
-- 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
+- 主体底座：Keycloak —— Java + Quarkus；MySQL/PostgreSQL；OIDC/SAML/LDAP 联邦 + 主题定制
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

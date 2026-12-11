@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | Next.js + 权限/水印模板 |
+| 09 金融、保险与投资机构 | Joomla |
 
 **核心定制痛点**：不同 LP 仅见所投基金净值、带水印 PDF 下载
 
@@ -24,13 +24,13 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Joomla | 老牌企业级 CMS | https://github.com/joomla/joomla-cms |
 | 权限组件（实现建议） | RBAC + 数据级权限；敏感操作二次确认与审计日志 | — |
 | 定制模块（实现建议） | 按业务规则定制的功能模块，字段与流程可配置 | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：Joomla —— PHP 8 + MySQL/PostgreSQL；多语言、ACL 权限；模板生态成熟
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

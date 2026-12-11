@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | Flowable / GLPI |
+| 09 金融、保险与投资机构 | Camunda |
 
 **核心定制痛点**：生产环境变更窗口申请、回滚预案审核
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Flowable | BPMN 2.0 工作流引擎（多级审批） | https://github.com/flowable/flowable-engine |
-| GLPI | 开源 ITSM（工单 + 资产库存） | https://github.com/glpi-project/glpi |
+| Camunda | 开源 BPMN/DMN 平台（Java） | https://github.com/camunda/camunda-bpm-platform |
 
 
 ## 技术栈要求
 
-- 主体底座：Flowable —— Java 11+；可嵌入 Spring Boot 或独立部署；数据库 MySQL/PostgreSQL
-- 组合组件：GLPI —— PHP 8 + 插件体系；数据库 MariaDB/MySQL
+- 主体底座：Camunda —— Java + Spring Boot；MySQL/PostgreSQL；BPMN + DMN 决策表 + 任务台
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

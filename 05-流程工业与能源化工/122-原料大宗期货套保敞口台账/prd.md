@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 05 流程工业与能源化工 | Teable / Next.js |
+| 05 流程工业与能源化工 | NetBox |
 
 **核心定制痛点**：现货库存与期货头寸匹配、盈亏测算
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Teable | 开源多维表格（实时协同） | https://github.com/teableio/teable |
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| NetBox | 网络与基础设施资源台账（Python） | https://github.com/netbox-community/netbox |
 
 
 ## 技术栈要求
 
-- 主体底座：Teable —— TypeScript 全栈（Next.js + NestJS）；数据库 PostgreSQL；实时协同
-- 组合组件：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：NetBox —— Python + Django；PostgreSQL + Redis；IPAM/DCIM/电路/虚拟化
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

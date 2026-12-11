@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Appsmith |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Fecmall |
 
 **核心定制痛点**：拍照核验堆头陈列是否达标、触发费用支付
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| Fecmall | 开源电商系统（Yii2） | https://github.com/fecshop/yii2_fecshop |
 
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：Fecmall —— PHP + Yii2；MySQL + Redis + MongoDB；多语言跨境商城
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

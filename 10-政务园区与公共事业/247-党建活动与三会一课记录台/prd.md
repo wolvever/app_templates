@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 10 政务、园区与公共事业 | NocoBase |
+| 10 政务、园区与公共事业 | alf.io |
 
 **核心定制痛点**：支部活动拍照打卡、党费收缴台账、学习统计
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| alf.io | 开源活动票务与现场核销（Java） | https://github.com/alfio-event/alf.io |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：alf.io —— Java + Spring Boot + Angular；PostgreSQL；售票/发票/现场扫码验票
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | Appsmith + Dify |
+| 18 跨境贸易与外贸工厂 | FreeScout |
 
 **核心定制痛点**：英语/小语种工单 AI 辅助回复、海外仓补发审核
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
-| Dify | LLM 应用平台（AI 审核/抽取/问答） | https://github.com/langgenius/dify |
+| FreeScout | 轻量共享收件箱/帮助台（PHP） | https://github.com/freescout-help-desk/freescout |
 
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
-- 组合组件：Dify —— Python (Flask) 后端 + React 前端；PostgreSQL + 向量库；支持主流 LLM 与私有化模型
+- 主体底座：FreeScout —— PHP + Laravel；MySQL；共享邮箱工单 + 模块扩展
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

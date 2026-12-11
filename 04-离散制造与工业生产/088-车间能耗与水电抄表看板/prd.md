@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | Metabase + Supabase |
+| 04 离散制造与工业生产 | Focalboard |
 
 **核心定制痛点**：班组每日抄表、单件产品能耗对比分析
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Metabase | 开源 BI 看板（业务库直连建模） | https://github.com/metabase/metabase |
-| Supabase | 开源 BaaS（认证/数据库/存储/实时推送） | https://github.com/supabase/supabase |
+| Focalboard | 开源看板/表格项目管理（Go） | https://github.com/mattermost/focalboard |
 
 
 ## 技术栈要求
 
-- 主体底座：Metabase —— Clojure 后端 + React 前端；元数据库 PostgreSQL/MySQL；直连各类 SQL 数据源
-- 组合组件：Supabase —— PostgreSQL + PostgREST + GoTrue 认证 + Storage + Realtime；可 Docker 自建
+- 主体底座：Focalboard —— Go 服务端 + React；SQLite/PostgreSQL/MySQL；看板/表格/画廊视图
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

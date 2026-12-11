@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | Appsmith + 表单模板 |
+| 04 离散制造与工业生产 | Flowable |
 
 **核心定制痛点**：按物料定制 AQL 抽检项、拍照留证、特采审批
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| Flowable | BPMN 2.0 工作流引擎（多级审批） | https://github.com/flowable/flowable-engine |
 | 动态表单引擎（实现建议） | 字段可视化配置、校验规则、逻辑跳转；低代码底座自带时优先复用 | — |
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：Flowable —— Java 11+；可嵌入 Spring Boot 或独立部署；数据库 MySQL/PostgreSQL
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

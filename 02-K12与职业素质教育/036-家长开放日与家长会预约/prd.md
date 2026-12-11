@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | Next.js + Formbricks |
+| 02 K12 与职业/素质教育 | Formbricks |
 
 **核心定制痛点**：分时段预约、签到核销、会后满意度收集
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
 | Formbricks | 开源问卷/表单调研平台 | https://github.com/formbricks/formbricks |
 
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
-- 组合组件：Formbricks —— Next.js + TypeScript；数据库 PostgreSQL；网站/App 内嵌问卷 SDK
+- 主体底座：Formbricks —— Next.js + TypeScript；数据库 PostgreSQL；网站/App 内嵌问卷 SDK
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

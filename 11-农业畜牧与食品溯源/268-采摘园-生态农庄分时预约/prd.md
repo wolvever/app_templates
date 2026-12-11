@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | Cal.com + Strapi |
+| 11 农业、畜牧与食品溯源 | Decidim |
 
 **核心定制痛点**：团体采摘预约、入园核销、当季果蔬成熟度公示
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Cal.com | 开源预约调度（原 cal.com 仓库，现名 cal.diy） | https://github.com/calcom/cal.diy |
-| Strapi | 无头 CMS（内容门户/素材库的内容底座） | https://github.com/strapi/strapi |
+| Decidim | 参与式民主平台（Ruby，市政/校园共治） | https://github.com/decidim/decidim |
 
 
 ## 技术栈要求
 
-- 主体底座：Cal.com —— Next.js + tRPC + Prisma；数据库 PostgreSQL；支持 CalDAV/视频会议集成
-- 组合组件：Strapi —— Node.js 18+；React 管理端；数据库 PostgreSQL/MySQL/SQLite；REST/GraphQL 内容 API
+- 主体底座：Decidim —— Ruby on Rails + GraphQL + React；PostgreSQL + Redis；提案/投票/预算/会议
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

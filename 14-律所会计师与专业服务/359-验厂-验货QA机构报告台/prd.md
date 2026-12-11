@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | Appsmith + PDF |
+| 14 律所、会计师与专业服务 | Redmine |
 
 **核心定制痛点**：验货员现场录入缺陷数、自动生成中英文验货单
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| Redmine | 经典项目管理与缺陷跟踪（Ruby） | https://github.com/redmine/redmine |
 | PDF/单据生成（实现建议） | 服务端模板渲染 PDF：Puppeteer（Node）/ OpenHTMLtoPDF（Java） | — |
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：Redmine —— Ruby on Rails；MySQL/PostgreSQL；多项目/甘特/工时/插件生态
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 20 跨行业通用“长尾内部运营”系统 | Moodle / 考试模板 |
+| 20 跨行业通用“长尾内部运营”系统 | AppFlowy |
 
 **核心定制痛点**：信息安全/反舞弊/消防年度必修考试与未考催办
 
@@ -23,12 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Moodle | 开源 LMS（课程/考试/证书） | https://github.com/moodle/moodle |
+| AppFlowy | Notion 开源替代（本地优先） | https://github.com/AppFlowy-IO/AppFlowy |
 | 在线考试组件（实现建议） | 题库组卷、限时作答、自动判分与证书签发；Moodle 可满足大部分场景 | — |
 
 ## 技术栈要求
 
-- 主体底座：Moodle —— PHP 8；数据库 MySQL/PostgreSQL；插件生态丰富
+- 主体底座：AppFlowy —— Rust 后端 + Flutter 客户端；本地优先存储
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | Next.js 计算模板 |
+| 11 农业、畜牧与食品溯源 | FISCO BCOS |
 
 **核心定制痛点**：原料价格波动下动态算成本、批次留样追踪
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| FISCO BCOS | 国产开源区块链底层平台（微众银行） | https://github.com/FISCO-BCOS/FISCO-BCOS |
 | 公式/报价引擎（实现建议） | 规则与公式后台可配置（建议表达式引擎如 Aviator/expr），结果留痕可复核 | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：FISCO BCOS —— C++ 核心 + Java SDK；国密支持；联盟链存证/溯源/合约
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

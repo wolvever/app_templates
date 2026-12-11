@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 10 政务、园区与公共事业 | Next.js 赛事模板 |
+| 10 政务、园区与公共事业 | pretix |
 
 **核心定制痛点**：篮球/羽毛球赛报名、自动生成淘汰赛对阵图
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| pretix | 开源售票/报名系统（Python） | https://github.com/pretix/pretix |
 | 赛事对阵组件（实现建议） | 报名→分组→淘汰赛对阵图自动生成与公示 | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：pretix —— Python + Django + Vue 组件；PostgreSQL + Redis；票种/配额/验票/发票
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

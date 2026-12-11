@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 20 跨行业通用“长尾内部运营”系统 | Metabase + Supabase |
+| 20 跨行业通用“长尾内部运营”系统 | Apache Superset |
 
 **核心定制痛点**：纸张/水电/差旅碳足迹月度统计与公示
 
@@ -23,14 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Metabase | 开源 BI 看板（业务库直连建模） | https://github.com/metabase/metabase |
-| Supabase | 开源 BaaS（认证/数据库/存储/实时推送） | https://github.com/supabase/supabase |
+| Apache Superset | 开源 BI 可视化平台 | https://github.com/apache/superset |
 
 
 ## 技术栈要求
 
-- 主体底座：Metabase —— Clojure 后端 + React 前端；元数据库 PostgreSQL/MySQL；直连各类 SQL 数据源
-- 组合组件：Supabase —— PostgreSQL + PostgREST + GoTrue 认证 + Storage + Realtime；可 Docker 自建
+- 主体底座：Apache Superset —— Python (Flask) + React；元数据库 PostgreSQL/MySQL；对接 Druid/ClickHouse/各类 SQL
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

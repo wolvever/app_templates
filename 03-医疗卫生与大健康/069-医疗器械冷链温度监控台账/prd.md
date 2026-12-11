@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | Directus + 告警模板 |
+| 03 医疗卫生与大健康 | NocoBase |
 
 **核心定制痛点**：冰箱温度每日录入/报警处理记录、药监迎检
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
+| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
 | 定制模块（实现建议） | 按业务规则定制的功能模块，字段与流程可配置 | — |
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
+- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

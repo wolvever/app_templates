@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | Snipe-IT / NocoBase |
+| 07 物流仓储与供应链 | SuiteCRM |
 
 **核心定制痛点**：客户借出托盘计数、超期未还提醒与对账
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Snipe-IT | 开源 IT 资产管理（条码标签/领用归还） | https://github.com/grokability/snipe-it |
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| SuiteCRM | 老牌开源 CRM（PHP） | https://github.com/salesagility/SuiteCRM |
 
 
 ## 技术栈要求
 
-- 主体底座：Snipe-IT —— PHP 8 + Laravel；数据库 MySQL/MariaDB；内置条码/二维码标签打印
-- 组合组件：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：SuiteCRM —— PHP 8 + SugarCRM 血统；MySQL/MariaDB；销售/营销/服务/工作流
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

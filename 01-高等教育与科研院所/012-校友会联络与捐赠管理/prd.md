@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | Strapi + 轻量 CRM 模板 |
+| 01 高等教育与科研院所 | CiviCRM |
 
 **核心定制痛点**：校友标签、返校预约、小额捐赠电子证书
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Strapi | 无头 CMS（内容门户/素材库的内容底座） | https://github.com/strapi/strapi |
+| CiviCRM | 开源会员/捐赠/活动 CRM（PHP） | https://github.com/civicrm/civicrm-core |
 | 定制模块（实现建议） | 按业务规则定制的功能模块，字段与流程可配置 | — |
 
 ## 技术栈要求
 
-- 主体底座：Strapi —— Node.js 18+；React 管理端；数据库 PostgreSQL/MySQL/SQLite；REST/GraphQL 内容 API
+- 主体底座：CiviCRM —— PHP + MySQL/MariaDB；可嵌入 WordPress/Drupal/Joomla；联系人/捐赠/邮件/活动
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

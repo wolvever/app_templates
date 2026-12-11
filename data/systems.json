@@ -146,11 +146,10 @@
       "no": 1,
       "name": "院系独立门户与师资主页",
       "pain": "各学院排版、职称展示、论文自动拉取规则不同",
-      "base": "Strapi + Next.js 门户模板",
+      "base": "Drupal",
       "domain_idx": 1,
       "oss": [
-        "Strapi",
-        "Next.js"
+        "Drupal"
       ],
       "generic": [
         "门户/展示站点"
@@ -162,11 +161,10 @@
       "no": 2,
       "name": "选课与补退选抽签系统",
       "pain": "优先级权重、跨专业限制、高并发抽签规则多变",
-      "base": "Next.js + Supabase + 队列模板",
+      "base": "RuoYi",
       "domain_idx": 1,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "RuoYi"
       ],
       "generic": [
         "高并发队列"
@@ -178,11 +176,10 @@
       "no": 3,
       "name": "实验室危化品领用台账",
       "pain": "双人双锁审批、公安报备格式、存量预警定制",
-      "base": "RuoYi / NocoBase",
+      "base": "Activiti",
       "domain_idx": 1,
       "oss": [
-        "RuoYi",
-        "NocoBase"
+        "Activiti"
       ],
       "generic": [],
       "arch": "admin",
@@ -192,7 +189,7 @@
       "no": 4,
       "name": "大型科研仪器预约与计费",
       "pain": "校内外不同费率、课题组经费扣款、准入培训校验",
-      "base": "Cal.com 二开 / 预约模板",
+      "base": "Cal.com",
       "domain_idx": 1,
       "oss": [
         "Cal.com"
@@ -207,11 +204,10 @@
       "no": 5,
       "name": "研究生双选与导师互选",
       "pain": "志愿轮次、名额动态调整、跨学科招生限制",
-      "base": "Next.js + Supabase 表单流",
+      "base": "OpenClinica",
       "domain_idx": 1,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "OpenClinica"
       ],
       "generic": [
         "动态表单引擎"
@@ -223,25 +219,23 @@
       "no": 6,
       "name": "毕业论文盲审与答辩排期",
       "pain": "查重对接、回避规则、答辩教室与评委冲突检测",
-      "base": "JeecgBoot / Flowable",
+      "base": "MRBS",
       "domain_idx": 1,
       "oss": [
-        "JeecgBoot",
-        "Flowable"
+        "MRBS"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "booking",
       "dir": "006-毕业论文盲审与答辩排期"
     },
     {
       "no": 7,
       "name": "科研经费预算与报销预审",
       "pain": "纵向/横向课题科目不同、劳务费比例校验",
-      "base": "NocoBase + Dify 票据审核",
+      "base": "Firefly III",
       "domain_idx": 1,
       "oss": [
-        "NocoBase",
-        "Dify"
+        "Firefly III"
       ],
       "generic": [],
       "arch": "admin",
@@ -251,10 +245,10 @@
       "no": 8,
       "name": "学术会议报名与征稿系统",
       "pain": "摘要评审、分论坛排期、缴费开票与邀请函生成",
-      "base": "Next.js + 会议模板",
+      "base": "Indico",
       "domain_idx": 1,
       "oss": [
-        "Next.js"
+        "Indico"
       ],
       "generic": [
         "会议管理组件"
@@ -266,11 +260,10 @@
       "no": 9,
       "name": "奖助学金综合测评打分",
       "pain": "各学院德育/智育/竞赛加分细则每年微调",
-      "base": "Teable / NocoBase",
+      "base": "LimeSurvey",
       "domain_idx": 1,
       "oss": [
-        "Teable",
-        "NocoBase"
+        "LimeSurvey"
       ],
       "generic": [],
       "arch": "form",
@@ -280,10 +273,10 @@
       "no": 10,
       "name": "实验室安全准入考试系统",
       "pain": "按学科（化学/生物/机电）动态组卷与证书签发",
-      "base": "Moodle / 轻量考试模板",
+      "base": "TCExam",
       "domain_idx": 1,
       "oss": [
-        "Moodle"
+        "TCExam"
       ],
       "generic": [
         "在线考试组件"
@@ -295,10 +288,10 @@
       "no": 11,
       "name": "教学工作量核算系统",
       "pain": "理论课/实验课/带毕业设计折算系数各院不同",
-      "base": "Directus + 计算引擎",
+      "base": "Kimai",
       "domain_idx": 1,
       "oss": [
-        "Directus"
+        "Kimai"
       ],
       "generic": [
         "公式/报价引擎"
@@ -310,10 +303,10 @@
       "no": 12,
       "name": "校友会联络与捐赠管理",
       "pain": "校友标签、返校预约、小额捐赠电子证书",
-      "base": "Strapi + 轻量 CRM 模板",
+      "base": "CiviCRM",
       "domain_idx": 1,
       "oss": [
-        "Strapi"
+        "CiviCRM"
       ],
       "generic": [
         "定制模块"
@@ -325,7 +318,7 @@
       "no": 13,
       "name": "国际交流与交换生申请",
       "pain": "外方院校名额、学分转换预审、出国政审流",
-      "base": "RuoYi + 工作流模板",
+      "base": "RuoYi",
       "domain_idx": 1,
       "oss": [
         "RuoYi"
@@ -340,10 +333,10 @@
       "no": 14,
       "name": "教室与报告厅借用审批",
       "pain": "归属学院不同、多媒体设备需求、冲突日历",
-      "base": "Cal.com / 空间预约模板",
+      "base": "MRBS",
       "domain_idx": 1,
       "oss": [
-        "Cal.com"
+        "MRBS"
       ],
       "generic": [
         "预约/叫号组件"
@@ -355,11 +348,10 @@
       "no": 15,
       "name": "科研成果认领与年终统计",
       "pain": "SCI/EI/专利/软著分区认领与学院绩效折算",
-      "base": "NocoBase / 芋道",
+      "base": "Horilla",
       "domain_idx": 1,
       "oss": [
-        "NocoBase",
-        "Yudao"
+        "Horilla"
       ],
       "generic": [],
       "arch": "admin",
@@ -369,10 +361,10 @@
       "no": 16,
       "name": "产学研合作与专利转化库",
       "pain": "专利展示门户、企业需求对接、转化收益分配",
-      "base": "Payload CMS + 检索模板",
+      "base": "Grav",
       "domain_idx": 1,
       "oss": [
-        "Payload CMS"
+        "Grav"
       ],
       "generic": [
         "检索组件"
@@ -384,10 +376,10 @@
       "no": 17,
       "name": "校内勤工助学岗位管理",
       "pain": "岗位发布、工时打卡、贫困生库校验与发放表",
-      "base": "RuoYi 轻量模板",
+      "base": "Kimai",
       "domain_idx": 1,
       "oss": [
-        "RuoYi"
+        "Kimai"
       ],
       "generic": [],
       "arch": "mobile",
@@ -397,10 +389,10 @@
       "no": 18,
       "name": "教材征订与意识形态审核",
       "pain": "选用理由填报、三级审核流、书商采购清单导出",
-      "base": "Flowable + 表单模板",
+      "base": "Dify",
       "domain_idx": 1,
       "oss": [
-        "Flowable"
+        "Dify"
       ],
       "generic": [
         "动态表单引擎"
@@ -412,26 +404,25 @@
       "no": 19,
       "name": "实习基地与顶岗实习周报",
       "pain": "定位打卡、企业导师评分、校内导师批阅",
-      "base": "Next.js 移动端 H5 模板",
+      "base": "Traccar",
       "domain_idx": 1,
       "oss": [
-        "Next.js"
+        "Traccar"
       ],
       "generic": [
         "移动 H5 端"
       ],
-      "arch": "mobile",
+      "arch": "dashboard",
       "dir": "019-实习基地与顶岗实习周报"
     },
     {
       "no": 20,
       "name": "学科竞赛报名与组队大厅",
       "pain": "跨院组队、指导老师认领、获奖证明归档",
-      "base": "Next.js + Supabase",
+      "base": "Attendize",
       "domain_idx": 1,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "Attendize"
       ],
       "generic": [],
       "arch": "portal",
@@ -441,10 +432,10 @@
       "no": 21,
       "name": "博士后进出站考核系统",
       "pain": "开题/中期/出站评议、基金申请进度追踪",
-      "base": "NocoBase",
+      "base": "RuoYi",
       "domain_idx": 1,
       "oss": [
-        "NocoBase"
+        "RuoYi"
       ],
       "generic": [],
       "arch": "admin",
@@ -454,11 +445,10 @@
       "no": 22,
       "name": "校园文创与纪念品领用",
       "pain": "校庆/外事接待礼品库存、部门领用额度控制",
-      "base": "Snipe-IT 改造 / NocoBase",
+      "base": "Snipe-IT",
       "domain_idx": 1,
       "oss": [
-        "Snipe-IT",
-        "NocoBase"
+        "Snipe-IT"
       ],
       "generic": [],
       "arch": "admin",
@@ -468,10 +458,10 @@
       "no": 23,
       "name": "图书馆特藏与古籍借阅",
       "pain": "权限分级、阅览室预约、数字化扫描申请",
-      "base": "Directus + 预约模板",
+      "base": "Koha",
       "domain_idx": 1,
       "oss": [
-        "Directus"
+        "Koha"
       ],
       "generic": [
         "预约/叫号组件"
@@ -483,10 +473,10 @@
       "no": 24,
       "name": "体育场馆分时预约与核销",
       "pain": "师生/校外人员不同时段、核销码与爽约黑名单",
-      "base": "Next.js + 小程序模板",
+      "base": "Admidio",
       "domain_idx": 1,
       "oss": [
-        "Next.js"
+        "Admidio"
       ],
       "generic": [
         "微信小程序端"
@@ -498,10 +488,10 @@
       "no": 25,
       "name": "校园维修报修与派单系统",
       "pain": "水电/网络/宿管分类派单、完工评价与耗材统计",
-      "base": "Appsmith + 工单模板",
+      "base": "GLPI",
       "domain_idx": 1,
       "oss": [
-        "Appsmith"
+        "GLPI"
       ],
       "generic": [
         "工单组件"
@@ -513,27 +503,26 @@
       "no": 26,
       "name": "迎新报到与绿色通道系统",
       "pain": "宿舍分配、军训服尺码收集、助学贷款预审",
-      "base": "Next.js H5 + 扫码核销",
+      "base": "Home Assistant",
       "domain_idx": 1,
       "oss": [
-        "Next.js"
+        "Home Assistant"
       ],
       "generic": [
         "移动 H5 端",
         "扫码/核销组件"
       ],
-      "arch": "mobile",
+      "arch": "dashboard",
       "dir": "026-迎新报到与绿色通道系统"
     },
     {
       "no": 27,
       "name": "校本选修课与社团抢课",
       "pain": "年级限制、走班教室冲突、家长端 H5 抢课",
-      "base": "Next.js + Supabase",
+      "base": "Admidio",
       "domain_idx": 2,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "Admidio"
       ],
       "generic": [],
       "arch": "mobile",
@@ -543,10 +532,10 @@
       "no": 28,
       "name": "教师代课与调课审批系统",
       "pain": "跨班级课表冲突检查、代课课时费自动统计",
-      "base": "NocoBase + 日历组件",
+      "base": "Camunda",
       "domain_idx": 2,
       "oss": [
-        "NocoBase"
+        "Camunda"
       ],
       "generic": [],
       "arch": "admin",
@@ -556,10 +545,10 @@
       "no": 29,
       "name": "素质教育综合评价成长册",
       "pain": "德智体美劳多维雷达图、期末 PDF 成长报告导出",
-      "base": "Next.js + PDF 生成模板",
+      "base": "DataEase",
       "domain_idx": 2,
       "oss": [
-        "Next.js"
+        "DataEase"
       ],
       "generic": [
         "PDF/单据生成"
@@ -571,26 +560,25 @@
       "no": 30,
       "name": "职校技能等级证书报考",
       "pain": "身份证核验、考场编排、准考证批量打印",
-      "base": "RuoYi 考务模板",
+      "base": "JimuReport",
       "domain_idx": 2,
       "oss": [
-        "RuoYi"
+        "JimuReport"
       ],
       "generic": [
         "在线考试组件"
       ],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "030-职校技能等级证书报考"
     },
     {
       "no": 31,
       "name": "实训室耗材与工具借还",
       "pain": "汽修/数控/烹饪耗材领用、损坏赔偿登记",
-      "base": "Snipe-IT / NocoBase",
+      "base": "Snipe-IT",
       "domain_idx": 2,
       "oss": [
-        "Snipe-IT",
-        "NocoBase"
+        "Snipe-IT"
       ],
       "generic": [],
       "arch": "admin",
@@ -600,10 +588,10 @@
       "no": 32,
       "name": "校车路线与乘车点名系统",
       "pain": "站点排班、请假同步、家长端发车通知",
-      "base": "Next.js H5 + 地图模板",
+      "base": "n8n",
       "domain_idx": 2,
       "oss": [
-        "Next.js"
+        "n8n"
       ],
       "generic": [
         "移动 H5 端",
@@ -616,10 +604,10 @@
       "no": 33,
       "name": "食堂每周菜谱与陪餐记录",
       "pain": "营养公示、校长/家长陪餐打分与食安留样记录",
-      "base": "Strapi + 移动端表单",
+      "base": "Decidim",
       "domain_idx": 2,
       "oss": [
-        "Strapi"
+        "Decidim"
       ],
       "generic": [
         "动态表单引擎"
@@ -631,11 +619,10 @@
       "no": 34,
       "name": "心理健康普查与咨询预约",
       "pain": "匿名量表测评、高危预警、心理咨询室预约",
-      "base": "Formbricks + Cal.com",
+      "base": "Easy!Appointments",
       "domain_idx": 2,
       "oss": [
-        "Formbricks",
-        "Cal.com"
+        "Easy!Appointments"
       ],
       "generic": [],
       "arch": "booking",
@@ -645,24 +632,22 @@
       "no": 35,
       "name": "教研组集体备课与磨课库",
       "pain": "教案版本管理、听课评课打分表定制",
-      "base": "Wiki.js / Outline",
+      "base": "RuoYi",
       "domain_idx": 2,
       "oss": [
-        "Wiki.js",
-        "Outline"
+        "RuoYi"
       ],
       "generic": [],
-      "arch": "knowledge",
+      "arch": "admin",
       "dir": "035-教研组集体备课与磨课库"
     },
     {
       "no": 36,
       "name": "家长开放日与家长会预约",
       "pain": "分时段预约、签到核销、会后满意度收集",
-      "base": "Next.js + Formbricks",
+      "base": "Formbricks",
       "domain_idx": 2,
       "oss": [
-        "Next.js",
         "Formbricks"
       ],
       "generic": [],
@@ -673,40 +658,39 @@
       "no": 37,
       "name": "宿管查寝与晚归违纪登记",
       "pain": "宿舍楼层视图、扣分通报班主任、请假条核对",
-      "base": "Appsmith 移动端模板",
+      "base": "OrangeHRM",
       "domain_idx": 2,
       "oss": [
-        "Appsmith"
+        "OrangeHRM"
       ],
       "generic": [],
-      "arch": "mobile",
+      "arch": "admin",
       "dir": "037-宿管查寝与晚归违纪登记"
     },
     {
       "no": 38,
       "name": "校服征订与尺码统计系统",
       "pain": "分男女款式、增订补订、班级汇总与收款核对",
-      "base": "Next.js 表单 + 汇总模板",
+      "base": "Metabase",
       "domain_idx": 2,
       "oss": [
-        "Next.js"
+        "Metabase"
       ],
       "generic": [
         "动态表单引擎",
         "定制模块"
       ],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "038-校服征订与尺码统计系统"
     },
     {
       "no": 39,
       "name": "艺考/体考模拟成绩追踪",
       "pain": "每次模考分项成绩曲线、目标院校差距分析",
-      "base": "Metabase + Supabase",
+      "base": "Leantime",
       "domain_idx": 2,
       "oss": [
-        "Metabase",
-        "Supabase"
+        "Leantime"
       ],
       "generic": [],
       "arch": "dashboard",
@@ -716,67 +700,66 @@
       "no": 40,
       "name": "职业培训补贴申领台账",
       "pain": "人社局打卡要求、学员资料齐套性检查",
-      "base": "NocoBase + Dify 校验",
+      "base": "Chamilo",
       "domain_idx": 2,
       "oss": [
-        "NocoBase",
-        "Dify"
+        "Chamilo"
       ],
       "generic": [],
-      "arch": "mobile",
+      "arch": "form",
       "dir": "040-职业培训补贴申领台账"
     },
     {
       "no": 41,
       "name": "题库组卷与校本错题本",
       "pain": "本校特色题型标签、一键生成 Word 试卷",
-      "base": "Next.js + 文档生成模板",
+      "base": "TCExam",
       "domain_idx": 2,
       "oss": [
-        "Next.js"
+        "TCExam"
       ],
       "generic": [
         "PDF/单据生成"
       ],
-      "arch": "admin",
+      "arch": "form",
       "dir": "041-题库组卷与校本错题本"
     },
     {
       "no": 42,
       "name": "研学旅行报名与安全分组",
       "pain": "保险信息收集、大巴/房间分组、紧急联系人",
-      "base": "NocoBase + H5 表单",
+      "base": "OhMyForm",
       "domain_idx": 2,
       "oss": [
-        "NocoBase"
+        "OhMyForm"
       ],
       "generic": [
         "动态表单引擎"
       ],
-      "arch": "mobile",
+      "arch": "form",
       "dir": "042-研学旅行报名与安全分组"
     },
     {
       "no": 43,
       "name": "教师继续教育学分登记",
       "pain": "外出培训证明上传、校内认定折算、年终汇总",
-      "base": "RuoYi",
+      "base": "Forma LMS",
       "domain_idx": 2,
       "oss": [
-        "RuoYi"
+        "Forma LMS"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "form",
       "dir": "043-教师继续教育学分登记"
     },
     {
       "no": 44,
       "name": "校园电视台/广播站排播",
       "pain": "节目投稿审核、排期表、设备借用",
-      "base": "Directus",
+      "base": "LibreNMS",
       "domain_idx": 2,
       "oss": [
-        "Directus"
+        "LibreNMS"
       ],
       "generic": [],
       "arch": "booking",
@@ -786,11 +769,10 @@
       "no": 45,
       "name": "图书漂流与班级图书角",
       "pain": "扫码借阅、阅读打卡积分、班级排行榜",
-      "base": "Next.js + Supabase",
+      "base": "SLiMS",
       "domain_idx": 2,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "SLiMS"
       ],
       "generic": [],
       "arch": "mobile",
@@ -800,10 +782,10 @@
       "no": 46,
       "name": "寒暑假社会实践打卡墙",
       "pain": "图文打卡、地图点亮、优秀作品展示与点赞",
-      "base": "Next.js 社区模板",
+      "base": "Halo",
       "domain_idx": 2,
       "oss": [
-        "Next.js"
+        "Halo"
       ],
       "generic": [
         "门户/展示站点"
@@ -815,7 +797,7 @@
       "no": 47,
       "name": "民办学校招生面试排期",
       "pain": "面试官分组、叫号屏、现场打分与录取状态",
-      "base": "Cal.com + 实时大屏模板",
+      "base": "Cal.com",
       "domain_idx": 2,
       "oss": [
         "Cal.com"
@@ -830,11 +812,10 @@
       "no": 48,
       "name": "国际学校升学指导（Counselor）",
       "pain": "推荐信进度、标化成绩追踪、选校清单协作",
-      "base": "NocoBase / Teable",
+      "base": "Baserow",
       "domain_idx": 2,
       "oss": [
-        "NocoBase",
-        "Teable"
+        "Baserow"
       ],
       "generic": [],
       "arch": "admin",
@@ -844,10 +825,10 @@
       "no": 49,
       "name": "校园失物招领与认领平台",
       "pain": "拍照发布、AI 标签检索、线下核验领走",
-      "base": "Next.js + 视觉检索模板",
+      "base": "Dify",
       "domain_idx": 2,
       "oss": [
-        "Next.js"
+        "Dify"
       ],
       "generic": [
         "检索组件"
@@ -859,40 +840,40 @@
       "no": 50,
       "name": "教职工工会福利发放系统",
       "pain": "节假日礼包自选、地址收集、发放核销",
-      "base": "Next.js 轻量选品模板",
+      "base": "OhMyForm",
       "domain_idx": 2,
       "oss": [
-        "Next.js"
+        "OhMyForm"
       ],
       "generic": [
         "选品组件"
       ],
-      "arch": "admin",
+      "arch": "form",
       "dir": "050-教职工工会福利发放系统"
     },
     {
       "no": 51,
       "name": "校友企业招聘与实习内推",
       "pain": "仅限本校学生的岗位墙、简历直投班主任",
-      "base": "Payload CMS + 招聘模板",
+      "base": "OpenCATS",
       "domain_idx": 2,
       "oss": [
-        "Payload CMS"
+        "OpenCATS"
       ],
       "generic": [
         "招聘组件"
       ],
-      "arch": "portal",
+      "arch": "admin",
       "dir": "051-校友企业招聘与实习内推"
     },
     {
       "no": 52,
       "name": "科室内部排班与倒班系统",
       "pain": "医护资质搭配、夜班轮休规则、调班申请",
-      "base": "NocoBase + 排班算法模板",
+      "base": "Easy!Appointments",
       "domain_idx": 3,
       "oss": [
-        "NocoBase"
+        "Easy!Appointments"
       ],
       "generic": [
         "规则/算法组件"
@@ -904,11 +885,10 @@
       "no": 53,
       "name": "临床科研病历随访系统（EDC）",
       "pain": "各科室专病字段不同、定期随访提醒、数据导出",
-      "base": "RedCap 开源替代 / NocoBase",
+      "base": "OpenMRS",
       "domain_idx": 3,
       "oss": [
-        "OpenClinica",
-        "NocoBase"
+        "OpenMRS"
       ],
       "generic": [],
       "arch": "admin",
@@ -918,10 +898,10 @@
       "no": 54,
       "name": "院内进修生与规培生管理",
       "pain": "轮转科室排期、出科考试、带教老师评价",
-      "base": "RuoYi",
+      "base": "ILIAS",
       "domain_idx": 3,
       "oss": [
-        "RuoYi"
+        "ILIAS"
       ],
       "generic": [],
       "arch": "form",
@@ -931,24 +911,23 @@
       "no": 55,
       "name": "医疗设备预防性维护（PM）",
       "pain": "计量强检周期提醒、巡检扫码、故障报修",
-      "base": "Snipe-IT 改造 / GLPI",
+      "base": "Zabbix",
       "domain_idx": 3,
       "oss": [
-        "Snipe-IT",
-        "GLPI"
+        "Zabbix"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "055-医疗设备预防性维护PM"
     },
     {
       "no": 56,
       "name": "手术室高值耗材跟台登记",
       "pain": "供应商跟台证核验、术中扫码、术后补录核对",
-      "base": "Appsmith + 扫码模板",
+      "base": "Snipe-IT",
       "domain_idx": 3,
       "oss": [
-        "Appsmith"
+        "Snipe-IT"
       ],
       "generic": [
         "扫码/核销组件"
@@ -960,25 +939,23 @@
       "no": 57,
       "name": "医院不良事件匿名上报",
       "pain": "护理/用药/跌倒分类上报、根因分析（RCA）流",
-      "base": "Formbricks + Flowable",
+      "base": "Open Hospital",
       "domain_idx": 3,
       "oss": [
-        "Formbricks",
-        "Flowable"
+        "Open Hospital"
       ],
       "generic": [],
-      "arch": "form",
+      "arch": "admin",
       "dir": "057-医院不良事件匿名上报"
     },
     {
       "no": 58,
       "name": "科室质控指标与 DRG 看板",
       "pain": "各科病案首页指标监控、超支预警",
-      "base": "Metabase / Superset",
+      "base": "Grafana",
       "domain_idx": 3,
       "oss": [
-        "Metabase",
-        "Apache Superset"
+        "Grafana"
       ],
       "generic": [],
       "arch": "dashboard",
@@ -988,10 +965,10 @@
       "no": 59,
       "name": "院感监控与消毒监测台账",
       "pain": "空气/物表采样记录、超标整改闭环",
-      "base": "NocoBase",
+      "base": "JeeSite",
       "domain_idx": 3,
       "oss": [
-        "NocoBase"
+        "JeeSite"
       ],
       "generic": [],
       "arch": "admin",
@@ -1001,11 +978,10 @@
       "no": 60,
       "name": "多学科会诊（MDT）预约",
       "pain": "跨科专家时间协调、病历资料汇总、会诊纪要",
-      "base": "Cal.com + Next.js",
+      "base": "LibreHealth EHR",
       "domain_idx": 3,
       "oss": [
-        "Cal.com",
-        "Next.js"
+        "LibreHealth EHR"
       ],
       "generic": [],
       "arch": "booking",
@@ -1015,7 +991,7 @@
       "no": 61,
       "name": "医患沟通与知情同意书库",
       "pain": "各科室专科模板、电子签名留存与归档",
-      "base": "Documenso（开源电子签）",
+      "base": "Documenso",
       "domain_idx": 3,
       "oss": [
         "Documenso"
@@ -1028,10 +1004,10 @@
       "no": 62,
       "name": "医院科研伦理审查系统",
       "pain": "临床试验方案提交、伦理委员盲审投票、批件生成",
-      "base": "JeecgBoot + 工作流",
+      "base": "OpenClinica",
       "domain_idx": 3,
       "oss": [
-        "JeecgBoot"
+        "OpenClinica"
       ],
       "generic": [
         "流程引擎"
@@ -1043,11 +1019,10 @@
       "no": 63,
       "name": "民营专科诊所复诊提醒",
       "pain": "口腔/医美/眼科术后回访 SOP 与微信提醒",
-      "base": "NocoBase + n8n",
+      "base": "RuoYi",
       "domain_idx": 3,
       "oss": [
-        "NocoBase",
-        "n8n"
+        "RuoYi"
       ],
       "generic": [],
       "arch": "admin",
@@ -1057,10 +1032,10 @@
       "no": 64,
       "name": "体检中心团检定制报价单",
       "pain": "按企业预算动态组合体检项、自动算折扣与利润",
-      "base": "Next.js CPQ 报价模板",
+      "base": "Actual",
       "domain_idx": 3,
       "oss": [
-        "Next.js"
+        "Actual"
       ],
       "generic": [
         "公式/报价引擎"
@@ -1072,10 +1047,10 @@
       "no": 65,
       "name": "康复中心训练计划与打卡",
       "pain": "治疗师开具居家康复动作、患者视频打卡",
-      "base": "Strapi + H5 模板",
+      "base": "MediaCMS",
       "domain_idx": 3,
       "oss": [
-        "Strapi"
+        "MediaCMS"
       ],
       "generic": [
         "移动 H5 端"
@@ -1087,10 +1062,10 @@
       "no": 66,
       "name": "中医馆协定方与代煎追踪",
       "pain": "处方流转煎药室、浸泡/煎煮/配送节点扫码",
-      "base": "Appsmith + 状态机模板",
+      "base": "Fleetbase",
       "domain_idx": 3,
       "oss": [
-        "Appsmith"
+        "Fleetbase"
       ],
       "generic": [
         "状态机组件"
@@ -1102,23 +1077,23 @@
       "no": 67,
       "name": "医院后勤被服洗涤交接",
       "pain": "科室清点扫码、洗涤厂交接单、破损报废统计",
-      "base": "NocoBase",
+      "base": "Metabase",
       "domain_idx": 3,
       "oss": [
-        "NocoBase"
+        "Metabase"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "067-医院后勤被服洗涤交接"
     },
     {
       "no": 68,
       "name": "医废收集与转运联单台账",
       "pain": "科室称重扫码、暂存间入库、环保联单核对",
-      "base": "RuoYi 轻量版",
+      "base": "NetBox",
       "domain_idx": 3,
       "oss": [
-        "RuoYi"
+        "NetBox"
       ],
       "generic": [],
       "arch": "admin",
@@ -1128,10 +1103,10 @@
       "no": 69,
       "name": "医疗器械冷链温度监控台账",
       "pain": "冰箱温度每日录入/报警处理记录、药监迎检",
-      "base": "Directus + 告警模板",
+      "base": "NocoBase",
       "domain_idx": 3,
       "oss": [
-        "Directus"
+        "NocoBase"
       ],
       "generic": [
         "定制模块"
@@ -1143,10 +1118,10 @@
       "no": 70,
       "name": "医护人员三基三严考核",
       "pain": "题库练习、技能操作评分表、学分汇总",
-      "base": "Moodle / 考试模板",
+      "base": "TCExam",
       "domain_idx": 3,
       "oss": [
-        "Moodle"
+        "TCExam"
       ],
       "generic": [
         "在线考试组件"
@@ -1158,11 +1133,10 @@
       "no": 71,
       "name": "医院义诊与下乡活动管理",
       "pain": "报名排班、物资领用、居民建档与照片归档",
-      "base": "Next.js + Supabase",
+      "base": "eventyay",
       "domain_idx": 3,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "eventyay"
       ],
       "generic": [],
       "arch": "booking",
@@ -1172,10 +1146,10 @@
       "no": 72,
       "name": "养老院老人照护与交接班",
       "pain": "用药提醒、翻身/饮食记录、家属端每日简报",
-      "base": "NocoBase + H5 门户",
+      "base": "Halo",
       "domain_idx": 3,
       "oss": [
-        "NocoBase"
+        "Halo"
       ],
       "generic": [
         "门户/展示站点"
@@ -1187,11 +1161,10 @@
       "no": 73,
       "name": "月子中心房态与母婴护理",
       "pain": "房间预订、月嫂排班、宝宝黄疸/体重曲线",
-      "base": "Cal.com + Directus",
+      "base": "QloApps",
       "domain_idx": 3,
       "oss": [
-        "Cal.com",
-        "Directus"
+        "QloApps"
       ],
       "generic": [],
       "arch": "booking",
@@ -1201,11 +1174,10 @@
       "no": 74,
       "name": "宠物医院寄养与美容排班",
       "pain": "笼位占用视图、喂食/遛狗打卡、主子照片推送",
-      "base": "Next.js + Supabase",
+      "base": "Novu",
       "domain_idx": 3,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "Novu"
       ],
       "generic": [],
       "arch": "booking",
@@ -1215,25 +1187,25 @@
       "no": 75,
       "name": "基因检测样本接收与流转",
       "pain": "样本管扫码、质检退样、报告生成进度查询",
-      "base": "NocoBase + 门户模板",
+      "base": "Senaite",
       "domain_idx": 3,
       "oss": [
-        "NocoBase"
+        "Senaite"
       ],
       "generic": [
         "门户/展示站点"
       ],
-      "arch": "portal",
+      "arch": "admin",
       "dir": "075-基因检测样本接收与流转"
     },
     {
       "no": 76,
       "name": "医院图书馆文献传递请求",
       "pain": "医生提交文献求助、馆员代查回传",
-      "base": "GLPI / 工单模板",
+      "base": "Koha",
       "domain_idx": 3,
       "oss": [
-        "GLPI"
+        "Koha"
       ],
       "generic": [
         "工单组件"
@@ -1245,7 +1217,7 @@
       "no": 77,
       "name": "医疗代表院内拜访预约",
       "pain": "合规备案、接待时间限定、拜访纪要留痕",
-      "base": "Cal.com + 审批流",
+      "base": "Cal.com",
       "domain_idx": 3,
       "oss": [
         "Cal.com"
@@ -1258,10 +1230,9 @@
       "no": 78,
       "name": "非标自动化项目 BOM 变更",
       "pain": "研发频繁改图、版本比对、采购齐套缺料预警",
-      "base": "NocoBase / ERPNext",
+      "base": "ERPNext",
       "domain_idx": 4,
       "oss": [
-        "NocoBase",
         "ERPNext"
       ],
       "generic": [],
@@ -1272,11 +1243,10 @@
       "no": 79,
       "name": "车间工装夹具与模具履历",
       "pain": "模具寿命计数、保养提醒、领用归还与修模记录",
-      "base": "Snipe-IT 改造 / RuoYi",
+      "base": "Snipe-IT",
       "domain_idx": 4,
       "oss": [
-        "Snipe-IT",
-        "RuoYi"
+        "Snipe-IT"
       ],
       "generic": [],
       "arch": "admin",
@@ -1286,10 +1256,10 @@
       "no": 80,
       "name": "来料检验（IQC）抽检录入",
       "pain": "按物料定制 AQL 抽检项、拍照留证、特采审批",
-      "base": "Appsmith + 表单模板",
+      "base": "Flowable",
       "domain_idx": 4,
       "oss": [
-        "Appsmith"
+        "Flowable"
       ],
       "generic": [
         "动态表单引擎"
@@ -1301,10 +1271,10 @@
       "no": 81,
       "name": "首件检验（FAI）签核系统",
       "pain": "换线首件参数录入、质量/工程双签放行",
-      "base": "NocoBase",
+      "base": "Odoo",
       "domain_idx": 4,
       "oss": [
-        "NocoBase"
+        "Odoo"
       ],
       "generic": [],
       "arch": "admin",
@@ -1314,10 +1284,10 @@
       "no": 82,
       "name": "生产异常安灯（Andon）呼叫",
       "pain": "缺料/设备/品质一键呼叫、响应计时与升级推送",
-      "base": "Next.js + WebSocket 大屏",
+      "base": "ThingsBoard",
       "domain_idx": 4,
       "oss": [
-        "Next.js"
+        "ThingsBoard"
       ],
       "generic": [
         "实时大屏"
@@ -1329,11 +1299,10 @@
       "no": 83,
       "name": "委外加工发料与回货对账",
       "pain": "发料损耗率核算、外协厂进度填报、月结对账单",
-      "base": "ERPNext / NocoBase",
+      "base": "Akaunting",
       "domain_idx": 4,
       "oss": [
-        "ERPNext",
-        "NocoBase"
+        "Akaunting"
       ],
       "generic": [],
       "arch": "admin",
@@ -1343,25 +1312,25 @@
       "no": 84,
       "name": "设备点检与 TPM 保养日历",
       "pain": "扫码看点检标准、异常转维修工单、备件消耗",
-      "base": "RuoYi + 移动端 H5",
+      "base": "FreeScout",
       "domain_idx": 4,
       "oss": [
-        "RuoYi"
+        "FreeScout"
       ],
       "generic": [
         "移动 H5 端"
       ],
-      "arch": "mobile",
+      "arch": "admin",
       "dir": "084-设备点检与TPM保养日历"
     },
     {
       "no": 85,
       "name": "产线计件工资核算系统",
       "pain": "多工序单价、返工扣款、团队分摊系数各厂不同",
-      "base": "Directus + 计算模板",
+      "base": "ERPNext",
       "domain_idx": 4,
       "oss": [
-        "Directus"
+        "ERPNext"
       ],
       "generic": [
         "公式/报价引擎"
@@ -1373,10 +1342,10 @@
       "no": 86,
       "name": "客户定制报价（CPQ）计算器",
       "pain": "按材料/工艺/表面处理/工时自动核算报价单",
-      "base": "Next.js + 公式引擎",
+      "base": "Invoice Ninja",
       "domain_idx": 4,
       "oss": [
-        "Next.js"
+        "Invoice Ninja"
       ],
       "generic": [
         "公式/报价引擎"
@@ -1388,11 +1357,10 @@
       "no": 87,
       "name": "8D 质量改善报告追踪系统",
       "pain": "客诉立案、根因分析、纠正措施验证闭环",
-      "base": "Flowable + NocoBase",
+      "base": "Odoo",
       "domain_idx": 4,
       "oss": [
-        "Flowable",
-        "NocoBase"
+        "Odoo"
       ],
       "generic": [],
       "arch": "admin",
@@ -1402,11 +1370,10 @@
       "no": 88,
       "name": "车间能耗与水电抄表看板",
       "pain": "班组每日抄表、单件产品能耗对比分析",
-      "base": "Metabase + Supabase",
+      "base": "Focalboard",
       "domain_idx": 4,
       "oss": [
-        "Metabase",
-        "Supabase"
+        "Focalboard"
       ],
       "generic": [],
       "arch": "dashboard",
@@ -1416,11 +1383,10 @@
       "no": 89,
       "name": "计量器具（卡尺/千分尺）校验",
       "pain": "外校周期提醒、借用人追踪、不合格停用标识",
-      "base": "Snipe-IT / NocoBase",
+      "base": "ERPNext",
       "domain_idx": 4,
       "oss": [
-        "Snipe-IT",
-        "NocoBase"
+        "ERPNext"
       ],
       "generic": [],
       "arch": "admin",
@@ -1430,10 +1396,10 @@
       "no": 90,
       "name": "包装箱唛头与标签打印工具",
       "pain": "按不同客户格式动态生成条码/二维码/箱贴 PDF",
-      "base": "Next.js + 打印模板",
+      "base": "Krayin",
       "domain_idx": 4,
       "oss": [
-        "Next.js"
+        "Krayin"
       ],
       "generic": [
         "打印组件"
@@ -1445,11 +1411,10 @@
       "no": 91,
       "name": "样品打样进度与寄送追踪",
       "pain": "业务下单、工程打样、快递单号回传与客户反馈",
-      "base": "Teable / NocoBase",
+      "base": "SuiteCRM",
       "domain_idx": 4,
       "oss": [
-        "Teable",
-        "NocoBase"
+        "SuiteCRM"
       ],
       "generic": [],
       "arch": "admin",
@@ -1459,10 +1424,10 @@
       "no": 92,
       "name": "车间 5S/6S 巡检打分系统",
       "pain": "区域拍照扣分、整改前后对比、红黑榜公示",
-      "base": "Appsmith 移动端",
+      "base": "openMAINT",
       "domain_idx": 4,
       "oss": [
-        "Appsmith"
+        "openMAINT"
       ],
       "generic": [],
       "arch": "portal",
@@ -1472,10 +1437,10 @@
       "no": 93,
       "name": "废品与边角料称重回收台账",
       "pain": "分类过磅、财务核销、回收商结算单",
-      "base": "RuoYi 轻量版",
+      "base": "Odoo",
       "domain_idx": 4,
       "oss": [
-        "RuoYi"
+        "Odoo"
       ],
       "generic": [],
       "arch": "admin",
@@ -1485,10 +1450,10 @@
       "no": 94,
       "name": "工艺指导书（SOP）产线看板",
       "pain": "电视端按工单自动切换图文/视频作业指导书",
-      "base": "Strapi + TV 展示模板",
+      "base": "Kanboard",
       "domain_idx": 4,
       "oss": [
-        "Strapi"
+        "Kanboard"
       ],
       "generic": [
         "定制模块"
@@ -1500,10 +1465,10 @@
       "no": 95,
       "name": "供应商准入与年度绩效考评",
       "pain": "交期/品质/价格加权打分、整改通知书生成",
-      "base": "NocoBase",
+      "base": "listmonk",
       "domain_idx": 4,
       "oss": [
-        "NocoBase"
+        "listmonk"
       ],
       "generic": [],
       "arch": "admin",
@@ -1513,11 +1478,10 @@
       "no": 96,
       "name": "试产（NPI）问题清单追踪",
       "pain": "研发/工艺/生产跨部门拉通、问题关闭率统计",
-      "base": "Directus / Plane（开源项目管理）",
+      "base": "Kimai",
       "domain_idx": 4,
       "oss": [
-        "Directus",
-        "Plane"
+        "Kimai"
       ],
       "generic": [],
       "arch": "admin",
@@ -1527,24 +1491,23 @@
       "no": 97,
       "name": "产线换型（SMED）计时分析",
       "pain": "记录换模各步骤耗时、生成改善趋势图",
-      "base": "Next.js + ECharts",
+      "base": "ERPNext",
       "domain_idx": 4,
       "oss": [
-        "Next.js",
-        "Apache ECharts"
+        "ERPNext"
       ],
       "generic": [],
-      "arch": "dashboard",
+      "arch": "admin",
       "dir": "097-产线换型SMED计时分析"
     },
     {
       "no": 98,
       "name": "员工多能工技能矩阵看板",
       "pain": "工序认证等级、顶岗人员快速检索",
-      "base": "NocoBase + 矩阵视图",
+      "base": "Supabase",
       "domain_idx": 4,
       "oss": [
-        "NocoBase"
+        "Supabase"
       ],
       "generic": [
         "矩阵视图"
@@ -1556,10 +1519,10 @@
       "no": 99,
       "name": "厂区访客与送货车辆预约",
       "pain": "司机自助填报车牌/货单、门卫扫码放行",
-      "base": "Next.js H5 + 门禁模板",
+      "base": "Traccar",
       "domain_idx": 4,
       "oss": [
-        "Next.js"
+        "Traccar"
       ],
       "generic": [
         "移动 H5 端",
@@ -1572,11 +1535,10 @@
       "no": 100,
       "name": "售后设备远程维保与备件申请",
       "pain": "客户扫码报修、工程师派单、保内/保外核价",
-      "base": "GLPI / Appsmith",
+      "base": "Twenty",
       "domain_idx": 4,
       "oss": [
-        "GLPI",
-        "Appsmith"
+        "Twenty"
       ],
       "generic": [],
       "arch": "admin",
@@ -1586,7 +1548,7 @@
       "no": 101,
       "name": "研发实验室测试排期系统",
       "pain": "环境箱/老化炉/EMC 实验室机台预约与排队",
-      "base": "Cal.com 改造",
+      "base": "Cal.com",
       "domain_idx": 4,
       "oss": [
         "Cal.com"
@@ -1599,40 +1561,38 @@
       "no": 102,
       "name": "呆滞料内部调剂与处理平台",
       "pain": "各工厂呆滞库存展示、内部认领与折价处理",
-      "base": "Next.js 内部集市模板",
+      "base": "Odoo",
       "domain_idx": 4,
       "oss": [
-        "Next.js"
+        "Odoo"
       ],
       "generic": [
         "门户/展示站点"
       ],
-      "arch": "portal",
+      "arch": "admin",
       "dir": "102-呆滞料内部调剂与处理平台"
     },
     {
       "no": 103,
       "name": "安全生产隐患随手拍与整改",
       "pain": "员工匿名上报、EHS 派单整改、积分奖励",
-      "base": "Formbricks + NocoBase",
+      "base": "ERPNext",
       "domain_idx": 4,
       "oss": [
-        "Formbricks",
-        "NocoBase"
+        "ERPNext"
       ],
       "generic": [],
-      "arch": "form",
+      "arch": "mobile",
       "dir": "103-安全生产隐患随手拍与整改"
     },
     {
       "no": 104,
       "name": "化工特殊作业票审批系统",
       "pain": "动火/受限空间/高处作业电子票、气体检测录入",
-      "base": "RuoYi + Flowable",
+      "base": "Activiti",
       "domain_idx": 5,
       "oss": [
-        "RuoYi",
-        "Flowable"
+        "Activiti"
       ],
       "generic": [],
       "arch": "admin",
@@ -1642,10 +1602,10 @@
       "no": 105,
       "name": "化验室 LIMS 样品检测台账",
       "pain": "原料/中控/成品化验单录入、自动生成 COA 质检单",
-      "base": "NocoBase + PDF 模板",
+      "base": "Senaite",
       "domain_idx": 5,
       "oss": [
-        "NocoBase"
+        "Senaite"
       ],
       "generic": [
         "PDF/单据生成"
@@ -1657,49 +1617,49 @@
       "no": 106,
       "name": "危化品出入库双人核验台账",
       "pain": "易制毒/易制爆合规报表、实时库存预警",
-      "base": "RuoYi",
+      "base": "Apache Superset",
       "domain_idx": 5,
       "oss": [
-        "RuoYi"
+        "Apache Superset"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "106-危化品出入库双人核验台账"
     },
     {
       "no": 107,
       "name": "环保排污与三废处置台账",
       "pain": "废水/废气/固废监测数据登记、环保局迎检导出",
-      "base": "Directus",
+      "base": "openEMS",
       "domain_idx": 5,
       "oss": [
-        "Directus"
+        "openEMS"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "107-环保排污与三废处置台账"
     },
     {
       "no": 108,
       "name": "能源站/锅炉房交接班日志",
       "pain": "关键参数抄录、异常交接确认、班长审核",
-      "base": "Appsmith",
+      "base": "Sentry",
       "domain_idx": 5,
       "oss": [
-        "Appsmith"
+        "Sentry"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "108-能源站-锅炉房交接班日志"
     },
     {
       "no": 109,
       "name": "光伏/风电场站巡检工单",
       "pain": "逆变器/风机缺陷拍照、备件领用、发电量损失估算",
-      "base": "NocoBase + 地图组件",
+      "base": "Redmine",
       "domain_idx": 5,
       "oss": [
-        "NocoBase"
+        "Redmine"
       ],
       "generic": [
         "地图组件"
@@ -1711,41 +1671,41 @@
       "no": 110,
       "name": "矿山/采石场过磅与运单核对",
       "pain": "车牌/毛重/皮重记录、防作弊复核、运费结算",
-      "base": "RuoYi + 硬件接口模板",
+      "base": "openEMS",
       "domain_idx": 5,
       "oss": [
-        "RuoYi"
+        "openEMS"
       ],
       "generic": [
         "硬件接入层"
       ],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "110-矿山-采石场过磅与运单核对"
     },
     {
       "no": 111,
       "name": "管道与阀门巡线打卡系统",
       "pain": "GPS 轨迹打卡、泄漏隐患上报、抢修派单",
-      "base": "Next.js H5 + 地图模板",
+      "base": "Traccar",
       "domain_idx": 5,
       "oss": [
-        "Next.js"
+        "Traccar"
       ],
       "generic": [
         "移动 H5 端",
         "地图组件"
       ],
-      "arch": "mobile",
+      "arch": "dashboard",
       "dir": "111-管道与阀门巡线打卡系统"
     },
     {
       "no": 112,
       "name": "化工配方版本与保密管理",
       "pain": "配方配比加密存储、小试/中试批次对比",
-      "base": "Directus + 权限模板",
+      "base": "Activiti",
       "domain_idx": 5,
       "oss": [
-        "Directus"
+        "Activiti"
       ],
       "generic": [
         "权限组件"
@@ -1757,10 +1717,10 @@
       "no": 113,
       "name": "储罐液位与盘点损耗核算",
       "pain": "每日盘库、温压补偿计算、损耗率异常告警",
-      "base": "Next.js + 计算引擎",
+      "base": "OCS Inventory",
       "domain_idx": 5,
       "oss": [
-        "Next.js"
+        "OCS Inventory"
       ],
       "generic": [
         "公式/报价引擎"
@@ -1772,11 +1732,10 @@
       "no": 114,
       "name": "承包商入厂安全培训与黑名单",
       "pain": "外包人员资质审核、安全考试、违章扣分",
-      "base": "Moodle + NocoBase",
+      "base": "Moodle",
       "domain_idx": 5,
       "oss": [
-        "Moodle",
-        "NocoBase"
+        "Moodle"
       ],
       "generic": [],
       "arch": "form",
@@ -1786,39 +1745,38 @@
       "no": 115,
       "name": "应急预案演练与物资管理",
       "pain": "消防/防化物资效期预警、演练记录与评估",
-      "base": "Snipe-IT + Wiki.js",
+      "base": "openEMS",
       "domain_idx": 5,
       "oss": [
-        "Snipe-IT",
-        "Wiki.js"
+        "openEMS"
       ],
       "generic": [],
-      "arch": "knowledge",
+      "arch": "dashboard",
       "dir": "115-应急预案演练与物资管理"
     },
     {
       "no": 116,
       "name": "碳排放数据收集与核算台账",
       "pain": "范围1/2/3能耗录入、排放因子自动换算",
-      "base": "NocoBase + 计算模板",
+      "base": "openEMS",
       "domain_idx": 5,
       "oss": [
-        "NocoBase"
+        "openEMS"
       ],
       "generic": [
         "公式/报价引擎"
       ],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "116-碳排放数据收集与核算台账"
     },
     {
       "no": 117,
       "name": "煤质/矿石采样与留样管理",
       "pain": "样品编码盲样化、留样到期清理提醒",
-      "base": "Directus",
+      "base": "Senaite",
       "domain_idx": 5,
       "oss": [
-        "Directus"
+        "Senaite"
       ],
       "generic": [],
       "arch": "admin",
@@ -1828,11 +1786,10 @@
       "no": 118,
       "name": "电力交易与负荷预测复盘",
       "pain": "每日申报电量与实际偏差对比看板",
-      "base": "Metabase + Supabase",
+      "base": "Taiga",
       "domain_idx": 5,
       "oss": [
-        "Metabase",
-        "Supabase"
+        "Taiga"
       ],
       "generic": [],
       "arch": "dashboard",
@@ -1842,10 +1799,10 @@
       "no": 119,
       "name": "充电桩运营商站点运维工单",
       "pain": "离线故障派单、物业电费分摊核对",
-      "base": "Appsmith",
+      "base": "GLPI",
       "domain_idx": 5,
       "oss": [
-        "Appsmith"
+        "GLPI"
       ],
       "generic": [],
       "arch": "admin",
@@ -1855,10 +1812,10 @@
       "no": 120,
       "name": "工业气体钢瓶流转追踪",
       "pain": "气瓶扫码出厂、客户押金台账、超期未还催收",
-      "base": "NocoBase + 扫码模板",
+      "base": "JeeSite",
       "domain_idx": 5,
       "oss": [
-        "NocoBase"
+        "JeeSite"
       ],
       "generic": [
         "扫码/核销组件"
@@ -1870,24 +1827,23 @@
       "no": 121,
       "name": "特种设备（压力容器/起重机）台账",
       "pain": "年检到期预警、操作证关联、维护记录",
-      "base": "Snipe-IT 改造",
+      "base": "LibreNMS",
       "domain_idx": 5,
       "oss": [
-        "Snipe-IT"
+        "LibreNMS"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "121-特种设备压力容器-起重机台账"
     },
     {
       "no": 122,
       "name": "原料大宗期货套保敞口台账",
       "pain": "现货库存与期货头寸匹配、盈亏测算",
-      "base": "Teable / Next.js",
+      "base": "NetBox",
       "domain_idx": 5,
       "oss": [
-        "Teable",
-        "Next.js"
+        "NetBox"
       ],
       "generic": [],
       "arch": "admin",
@@ -1897,23 +1853,23 @@
       "no": 123,
       "name": "职业卫生与员工体检档案",
       "pain": "接害岗位清单、定期职业病体检提醒与复查",
-      "base": "RuoYi",
+      "base": "Omeka",
       "domain_idx": 5,
       "oss": [
-        "RuoYi"
+        "Omeka"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "portal",
       "dir": "123-职业卫生与员工体检档案"
     },
     {
       "no": 124,
       "name": "厂区装卸车排队叫号系统",
       "pain": "司机扫码报到、电子屏叫号、装车鹤位分配",
-      "base": "Next.js + 实时屏模板",
+      "base": "Activiti",
       "domain_idx": 5,
       "oss": [
-        "Next.js"
+        "Activiti"
       ],
       "generic": [
         "实时大屏"
@@ -1925,53 +1881,51 @@
       "no": 125,
       "name": "化工 MSDS 化学品安全库",
       "pain": "车间扫码查急救措施、理化性质与防护要求",
-      "base": "Wiki.js / Strapi",
+      "base": "Activiti",
       "domain_idx": 5,
       "oss": [
-        "Wiki.js",
-        "Strapi"
+        "Activiti"
       ],
       "generic": [],
-      "arch": "portal",
+      "arch": "admin",
       "dir": "125-化工MSDS化学品安全库"
     },
     {
       "no": 126,
       "name": "工艺变更（MOC）风险评估",
       "pain": "工艺参数调整申请、安全/环保/设备会签",
-      "base": "Flowable",
+      "base": "ThingsBoard",
       "domain_idx": 5,
       "oss": [
-        "Flowable"
+        "ThingsBoard"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "126-工艺变更MOC风险评估"
     },
     {
       "no": 127,
       "name": "备品备件联储共享查询",
       "pain": "集团内多家化工厂高价备件库存互查调拨",
-      "base": "Next.js + 检索模板",
+      "base": "openEMS",
       "domain_idx": 5,
       "oss": [
-        "Next.js"
+        "openEMS"
       ],
       "generic": [
         "检索组件"
       ],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "127-备品备件联储共享查询"
     },
     {
       "no": 128,
       "name": "供热/供水片区客服报修台",
       "pain": "停水/停暖公告、片区工单派发、回访满意率",
-      "base": "GLPI / Appsmith",
+      "base": "Zammad",
       "domain_idx": 5,
       "oss": [
-        "GLPI",
-        "Appsmith"
+        "Zammad"
       ],
       "generic": [],
       "arch": "admin",
@@ -1981,10 +1935,10 @@
       "no": 129,
       "name": "工程项目进度与产值月报",
       "pain": "分包商填报工程量、监理复核、进度款申请",
-      "base": "NocoBase",
+      "base": "OpenProject",
       "domain_idx": 6,
       "oss": [
-        "NocoBase"
+        "OpenProject"
       ],
       "generic": [],
       "arch": "admin",
@@ -1994,10 +1948,10 @@
       "no": 130,
       "name": "工地实名制与班组考勤核算",
       "pain": "劳务分包点工/包工记录、防欠薪工资表核对",
-      "base": "RuoYi",
+      "base": "Frappe HR",
       "domain_idx": 6,
       "oss": [
-        "RuoYi"
+        "Frappe HR"
       ],
       "generic": [],
       "arch": "admin",
@@ -2007,10 +1961,10 @@
       "no": 131,
       "name": "施工现场质量安全巡检（实测实量）",
       "pain": "图纸打点标缺陷、整改限期闭环、扣款单生成",
-      "base": "Appsmith + 标注模板",
+      "base": "openMAINT",
       "domain_idx": 6,
       "oss": [
-        "Appsmith"
+        "openMAINT"
       ],
       "generic": [
         "标注组件"
@@ -2022,7 +1976,7 @@
       "no": 132,
       "name": "工程签证与设计变更台账",
       "pain": "变更原因留证、造价增减测算、甲方签认追踪",
-      "base": "NocoBase + 工作流",
+      "base": "NocoBase",
       "domain_idx": 6,
       "oss": [
         "NocoBase"
@@ -2037,11 +1991,10 @@
       "no": 133,
       "name": "大宗建材（钢筋/商混）验收台账",
       "pain": "过磅单拍照、进场数量与预算量超耗对比",
-      "base": "Directus + Dify 识单",
+      "base": "Maybe",
       "domain_idx": 6,
       "oss": [
-        "Directus",
-        "Dify"
+        "Maybe"
       ],
       "generic": [],
       "arch": "admin",
@@ -2051,10 +2004,10 @@
       "no": 134,
       "name": "施工机械（塔吊/挖机）租赁结算",
       "pain": "台班打卡、停工扣减、燃油消耗与月结对账",
-      "base": "NocoBase",
+      "base": "openMAINT",
       "domain_idx": 6,
       "oss": [
-        "NocoBase"
+        "openMAINT"
       ],
       "generic": [],
       "arch": "mobile",
@@ -2064,24 +2017,23 @@
       "no": 135,
       "name": "工程竣工资料归档齐套检查",
       "pain": "按城建档案馆目录核对缺失文件、移交清单",
-      "base": "Teable / NocoBase",
+      "base": "Omeka",
       "domain_idx": 6,
       "oss": [
-        "Teable",
-        "NocoBase"
+        "Omeka"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "portal",
       "dir": "135-工程竣工资料归档齐套检查"
     },
     {
       "no": 136,
       "name": "商业地产招商与铺位落位图",
       "pain": "铺位状态可视化、租金递增测算、意向客户跟进",
-      "base": "Next.js + SVG 地图模板",
+      "base": "Twenty",
       "domain_idx": 6,
       "oss": [
-        "Next.js"
+        "Twenty"
       ],
       "generic": [
         "地图组件"
@@ -2093,10 +2045,10 @@
       "no": 137,
       "name": "写字楼/园区租赁合同与催缴",
       "pain": "免租期/递增率/物业费/水电公摊自定义算费",
-      "base": "NocoBase + 账单模板",
+      "base": "DocuSeal",
       "domain_idx": 6,
       "oss": [
-        "NocoBase"
+        "DocuSeal"
       ],
       "generic": [
         "账单组件"
@@ -2108,25 +2060,25 @@
       "no": 138,
       "name": "物业工程部设备房巡检系统",
       "pain": "配电房/水泵房/电梯机房二维码巡检与抄表",
-      "base": "RuoYi H5",
+      "base": "Zabbix",
       "domain_idx": 6,
       "oss": [
-        "RuoYi"
+        "Zabbix"
       ],
       "generic": [
         "移动 H5 端"
       ],
-      "arch": "mobile",
+      "arch": "dashboard",
       "dir": "138-物业工程部设备房巡检系统"
     },
     {
       "no": 139,
       "name": "业主装修报备与违规巡查",
       "pain": "装修押金、施工证办理、拆除承重墙巡查记录",
-      "base": "NocoBase",
+      "base": "openMAINT",
       "domain_idx": 6,
       "oss": [
-        "NocoBase"
+        "openMAINT"
       ],
       "generic": [],
       "arch": "admin",
@@ -2136,24 +2088,23 @@
       "no": 140,
       "name": "房产交付验房与整改闭环",
       "pain": "业主扫码报问题、地产/总包分责派单、销项率",
-      "base": "Appsmith 移动端",
+      "base": "PropertyWebBuilder",
       "domain_idx": 6,
       "oss": [
-        "Appsmith"
+        "PropertyWebBuilder"
       ],
       "generic": [],
-      "arch": "mobile",
+      "arch": "portal",
       "dir": "140-房产交付验房与整改闭环"
     },
     {
       "no": 141,
       "name": "售楼处案场接待与防飞单",
       "pain": "渠道带看报备、客户判客规则、置业顾问轮排",
-      "base": "Next.js + Supabase",
+      "base": "Krayin",
       "domain_idx": 6,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "Krayin"
       ],
       "generic": [],
       "arch": "admin",
@@ -2163,24 +2114,23 @@
       "no": 142,
       "name": "物业保洁与绿化外包考核",
       "pain": "每日巡检扣分、月度考核得分挂钩服务费结算",
-      "base": "Formbricks + NocoBase",
+      "base": "openMAINT",
       "domain_idx": 6,
       "oss": [
-        "Formbricks",
-        "NocoBase"
+        "openMAINT"
       ],
       "generic": [],
-      "arch": "form",
+      "arch": "admin",
       "dir": "142-物业保洁与绿化外包考核"
     },
     {
       "no": 143,
       "name": "社区车位租赁与临停月卡",
       "pain": "车位绑定多车、到期续费提醒、访客车放行",
-      "base": "Next.js + 微信模板",
+      "base": "Discourse",
       "domain_idx": 6,
       "oss": [
-        "Next.js"
+        "Discourse"
       ],
       "generic": [
         "定制模块"
@@ -2192,10 +2142,10 @@
       "no": 144,
       "name": "建筑设计院出图与晒图登记",
       "pain": "项目归属、图纸份数统计、内部成本分摊",
-      "base": "Directus",
+      "base": "Plane",
       "domain_idx": 6,
       "oss": [
-        "Directus"
+        "Plane"
       ],
       "generic": [],
       "arch": "admin",
@@ -2205,10 +2155,10 @@
       "no": 145,
       "name": "工程投标保证金与保函台账",
       "pain": "投标项目追踪、保证金退还逾期预警",
-      "base": "NocoBase",
+      "base": "Focalboard",
       "domain_idx": 6,
       "oss": [
-        "NocoBase"
+        "Focalboard"
       ],
       "generic": [],
       "arch": "admin",
@@ -2218,10 +2168,10 @@
       "no": 146,
       "name": "劳务分包商评价与黑名单库",
       "pain": "履约评分、安全事故记录、招标前准入查询",
-      "base": "RuoYi",
+      "base": "Admidio",
       "domain_idx": 6,
       "oss": [
-        "RuoYi"
+        "Admidio"
       ],
       "generic": [],
       "arch": "admin",
@@ -2231,54 +2181,54 @@
       "no": 147,
       "name": "园区会议室与共享空间预订",
       "pain": "租户免费额度扣减、超时计费、茶歇预订",
-      "base": "Cal.com 改造",
+      "base": "CMDBuild",
       "domain_idx": 6,
       "oss": [
-        "Cal.com"
+        "CMDBuild"
       ],
       "generic": [],
-      "arch": "booking",
+      "arch": "admin",
       "dir": "147-园区会议室与共享空间预订"
     },
     {
       "no": 148,
       "name": "长租公寓退房验房与押金结算",
       "pain": "水电读数、家具损坏扣款明细、一键生成结算单",
-      "base": "Next.js H5 + PDF 模板",
+      "base": "PropertyWebBuilder",
       "domain_idx": 6,
       "oss": [
-        "Next.js"
+        "PropertyWebBuilder"
       ],
       "generic": [
         "移动 H5 端",
         "PDF/单据生成"
       ],
-      "arch": "mobile",
+      "arch": "portal",
       "dir": "148-长租公寓退房验房与押金结算"
     },
     {
       "no": 149,
       "name": "装饰公司家装工地透明直播",
       "pain": "水电/泥瓦/木工节点拍照推送给业主确认",
-      "base": "Strapi + H5 门户",
+      "base": "Ant Media Server",
       "domain_idx": 6,
       "oss": [
-        "Strapi"
+        "Ant Media Server"
       ],
       "generic": [
         "门户/展示站点"
       ],
-      "arch": "portal",
+      "arch": "admin",
       "dir": "149-装饰公司家装工地透明直播"
     },
     {
       "no": 150,
       "name": "工程试验室试块送检台账",
       "pain": "混凝土试块养护到期提醒、送检报告关联",
-      "base": "NocoBase",
+      "base": "JeeSite",
       "domain_idx": 6,
       "oss": [
-        "NocoBase"
+        "JeeSite"
       ],
       "generic": [],
       "arch": "admin",
@@ -2288,26 +2238,25 @@
       "no": 151,
       "name": "商业综合体商户营业额上报",
       "pain": "联营扣点商户每日报数、抽成租金自动核算",
-      "base": "Directus + H5 表单",
+      "base": "Gin-Vue-Admin",
       "domain_idx": 6,
       "oss": [
-        "Directus"
+        "Gin-Vue-Admin"
       ],
       "generic": [
         "动态表单引擎"
       ],
-      "arch": "mobile",
+      "arch": "admin",
       "dir": "151-商业综合体商户营业额上报"
     },
     {
       "no": 152,
       "name": "园区班车预约与满载率统计",
       "pain": "员工预约座位、核销乘车、线路优化分析",
-      "base": "Next.js + Supabase",
+      "base": "Easy!Appointments",
       "domain_idx": 6,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "Easy!Appointments"
       ],
       "generic": [],
       "arch": "booking",
@@ -2317,10 +2266,10 @@
       "no": 153,
       "name": "物业突发事件（漏水/停电）应急单",
       "pain": "快速建单、通知受影响楼栋、处理进度播报",
-      "base": "Appsmith",
+      "base": "Novu",
       "domain_idx": 6,
       "oss": [
-        "Appsmith"
+        "Novu"
       ],
       "generic": [],
       "arch": "admin",
@@ -2330,10 +2279,10 @@
       "no": 154,
       "name": "房地产拿地测算与投拓模型",
       "pain": "地块参数录入、动态回款与 IRR 测算看板",
-      "base": "Next.js 计算器模板",
+      "base": "Wekan",
       "domain_idx": 6,
       "oss": [
-        "Next.js"
+        "Wekan"
       ],
       "generic": [
         "公式/报价引擎"
@@ -2345,11 +2294,10 @@
       "no": 155,
       "name": "仓库月台预约与车辆调度",
       "pain": "承运商预约装卸时段、防门口大排长龙",
-      "base": "Cal.com 改造 / Next.js",
+      "base": "Apache Airflow",
       "domain_idx": 7,
       "oss": [
-        "Cal.com",
-        "Next.js"
+        "Apache Airflow"
       ],
       "generic": [],
       "arch": "booking",
@@ -2359,10 +2307,10 @@
       "no": 156,
       "name": "零担/专线运费非标对账单",
       "pain": "泡重比、提送货费、上楼费等复杂杂费自动核对",
-      "base": "NocoBase + 计算引擎",
+      "base": "Akaunting",
       "domain_idx": 7,
       "oss": [
-        "NocoBase"
+        "Akaunting"
       ],
       "generic": [
         "公式/报价引擎"
@@ -2374,11 +2322,10 @@
       "no": 157,
       "name": "货损货差理赔与追责系统",
       "pain": "现场拍照定损、承运商扣款、保险理赔追踪",
-      "base": "Flowable + NocoBase",
+      "base": "Fleetbase",
       "domain_idx": 7,
       "oss": [
-        "Flowable",
-        "NocoBase"
+        "Fleetbase"
       ],
       "generic": [],
       "arch": "admin",
@@ -2388,11 +2335,10 @@
       "no": 158,
       "name": "循环周转箱/托盘押金与流转",
       "pain": "客户借出托盘计数、超期未还提醒与对账",
-      "base": "Snipe-IT / NocoBase",
+      "base": "SuiteCRM",
       "domain_idx": 7,
       "oss": [
-        "Snipe-IT",
-        "NocoBase"
+        "SuiteCRM"
       ],
       "generic": [],
       "arch": "admin",
@@ -2402,10 +2348,10 @@
       "no": 159,
       "name": "冷链车温湿度异常申诉处理",
       "pain": "温度超标报警留痕、客户签收异常确认",
-      "base": "Directus",
+      "base": "Fleetbase",
       "domain_idx": 7,
       "oss": [
-        "Directus"
+        "Fleetbase"
       ],
       "generic": [],
       "arch": "admin",
@@ -2415,11 +2361,10 @@
       "no": 160,
       "name": "货代订舱与单证齐套追踪",
       "pain": "报关单/提单/箱单进度看板、截关时间预警",
-      "base": "Teable / NocoBase",
+      "base": "DataEase",
       "domain_idx": 7,
       "oss": [
-        "Teable",
-        "NocoBase"
+        "DataEase"
       ],
       "generic": [],
       "arch": "dashboard",
@@ -2429,11 +2374,10 @@
       "no": 161,
       "name": "跨境集运小包合箱与核重",
       "pain": "客户认领包裹、拍照核验、计泡算运费",
-      "base": "Next.js + Supabase",
+      "base": "Fecmall",
       "domain_idx": 7,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "Fecmall"
       ],
       "generic": [],
       "arch": "admin",
@@ -2443,39 +2387,38 @@
       "no": 162,
       "name": "车队油耗与路桥费异常分析",
       "pain": "百公里油耗基线对比、加油卡与里程核对",
-      "base": "Metabase + Supabase",
+      "base": "Fleetbase",
       "domain_idx": 7,
       "oss": [
-        "Metabase",
-        "Supabase"
+        "Fleetbase"
       ],
       "generic": [],
-      "arch": "dashboard",
+      "arch": "admin",
       "dir": "162-车队油耗与路桥费异常分析"
     },
     {
       "no": 163,
       "name": "司机出车前安全检查打卡",
       "pain": "轮胎/刹车/灭火器拍照打卡、隐患拦截",
-      "base": "Formbricks / H5 模板",
+      "base": "Fleetbase",
       "domain_idx": 7,
       "oss": [
-        "Formbricks"
+        "Fleetbase"
       ],
       "generic": [
         "移动 H5 端"
       ],
-      "arch": "form",
+      "arch": "mobile",
       "dir": "163-司机出车前安全检查打卡"
     },
     {
       "no": 164,
       "name": "仓库临时工/小时工结算",
       "pain": "扫码上下班、按件/按时计薪、劳务公司对账",
-      "base": "RuoYi 轻量版",
+      "base": "JeecgBoot",
       "domain_idx": 7,
       "oss": [
-        "RuoYi"
+        "JeecgBoot"
       ],
       "generic": [],
       "arch": "admin",
@@ -2485,10 +2428,10 @@
       "no": 165,
       "name": "退货逆向物流质检分拣台",
       "pain": "退回包裹扫码、判责（良品/次品/报废）、入库",
-      "base": "Appsmith + 扫码模板",
+      "base": "JeecgBoot",
       "domain_idx": 7,
       "oss": [
-        "Appsmith"
+        "JeecgBoot"
       ],
       "generic": [
         "扫码/核销组件"
@@ -2500,24 +2443,23 @@
       "no": 166,
       "name": "危险品运输押运员资质管理",
       "pain": "证照年审预警、车辆危运资质绑定检查",
-      "base": "NocoBase",
+      "base": "Traccar",
       "domain_idx": 7,
       "oss": [
-        "NocoBase"
+        "Traccar"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "166-危险品运输押运员资质管理"
     },
     {
       "no": 167,
       "name": "供应链采购寻源与比价大厅",
       "pain": "多家供应商加密报价、自动生成比价矩阵",
-      "base": "Next.js + Supabase",
+      "base": "Invoice Ninja",
       "domain_idx": 7,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "Invoice Ninja"
       ],
       "generic": [],
       "arch": "portal",
@@ -2527,10 +2469,10 @@
       "no": 168,
       "name": "保税仓核注清单与账册核对",
       "pain": "海关账册与实物库存差异比对工具",
-      "base": "Directus + 脚本模板",
+      "base": "JeecgBoot",
       "domain_idx": 7,
       "oss": [
-        "Directus"
+        "JeecgBoot"
       ],
       "generic": [
         "数据导入/脚本"
@@ -2542,10 +2484,10 @@
       "no": 169,
       "name": "快递网点工单与罚款申诉",
       "pain": "拦截件/虚假签收申诉材料归集与时效追踪",
-      "base": "Appsmith",
+      "base": "UVdesk",
       "domain_idx": 7,
       "oss": [
-        "Appsmith"
+        "UVdesk"
       ],
       "generic": [],
       "arch": "admin",
@@ -2555,11 +2497,10 @@
       "no": 170,
       "name": "仓库库位热力图与呆滞预警",
       "pain": "可视化展示库位占用率与超期未动销货品",
-      "base": "Next.js + ECharts",
+      "base": "AJ-Report",
       "domain_idx": 7,
       "oss": [
-        "Next.js",
-        "Apache ECharts"
+        "AJ-Report"
       ],
       "generic": [],
       "arch": "dashboard",
@@ -2569,10 +2510,10 @@
       "no": 171,
       "name": "大件物流安装师傅派单回单",
       "pain": "预约上门、安装完工拍照、客户电子签收",
-      "base": "Next.js H5 + 电子签",
+      "base": "OpenSign",
       "domain_idx": 7,
       "oss": [
-        "Next.js"
+        "OpenSign"
       ],
       "generic": [
         "移动 H5 端",
@@ -2585,10 +2526,10 @@
       "no": 172,
       "name": "港口/堆场集装箱滞箱费预警",
       "pain": "免箱期倒计时提醒、超期费用自动预估",
-      "base": "NocoBase",
+      "base": "Invoice Ninja",
       "domain_idx": 7,
       "oss": [
-        "NocoBase"
+        "Invoice Ninja"
       ],
       "generic": [],
       "arch": "admin",
@@ -2598,10 +2539,10 @@
       "no": 173,
       "name": "航空货运打板配载辅助表",
       "pain": "货物体积/重量测算、集装器（ULD）匹配",
-      "base": "Next.js 工具模板",
+      "base": "JeecgBoot",
       "domain_idx": 7,
       "oss": [
-        "Next.js"
+        "JeecgBoot"
       ],
       "generic": [
         "轻量工具页"
@@ -2613,25 +2554,25 @@
       "no": 174,
       "name": "承运商 KPI 月度考核门户",
       "pain": "准点率/破损率/回单率自动打分与排名",
-      "base": "Metabase + 门户",
+      "base": "Hugo",
       "domain_idx": 7,
       "oss": [
-        "Metabase"
+        "Hugo"
       ],
       "generic": [
         "门户/展示站点"
       ],
-      "arch": "dashboard",
+      "arch": "portal",
       "dir": "174-承运商KPI月度考核门户"
     },
     {
       "no": 175,
       "name": "仓库耗材（纸箱/胶带）领用",
       "pain": "班组领用登记、单均包材成本监控",
-      "base": "NocoBase",
+      "base": "Snipe-IT",
       "domain_idx": 7,
       "oss": [
-        "NocoBase"
+        "Snipe-IT"
       ],
       "generic": [],
       "arch": "admin",
@@ -2641,10 +2582,10 @@
       "no": 176,
       "name": "异地调拨拼车匹配工具",
       "pain": "多门店/多仓零散调拨需求自动凑整车",
-      "base": "Next.js + 算法模板",
+      "base": "OSPOS",
       "domain_idx": 7,
       "oss": [
-        "Next.js"
+        "OSPOS"
       ],
       "generic": [
         "规则/算法组件"
@@ -2656,11 +2597,10 @@
       "no": 177,
       "name": "司乘人员回单拍照 OCR 归档",
       "pain": "纸质签收单拍照识别单号、自动关联运单",
-      "base": "Dify + Directus",
+      "base": "JeecgBoot",
       "domain_idx": 7,
       "oss": [
-        "Dify",
-        "Directus"
+        "JeecgBoot"
       ],
       "generic": [],
       "arch": "admin",
@@ -2670,10 +2610,10 @@
       "no": 178,
       "name": "叉车与搬运设备维保台账",
       "pain": "电瓶保养、年检提醒、故障报修",
-      "base": "Snipe-IT",
+      "base": "osTicket",
       "domain_idx": 7,
       "oss": [
-        "Snipe-IT"
+        "osTicket"
       ],
       "generic": [],
       "arch": "admin",
@@ -2683,11 +2623,10 @@
       "no": 179,
       "name": "供应链金融应收账款确权单",
       "pain": "供应商上传发票/送货单、核心企业在线确权",
-      "base": "Flowable + Documenso",
+      "base": "Dolibarr",
       "domain_idx": 7,
       "oss": [
-        "Flowable",
-        "Documenso"
+        "Dolibarr"
       ],
       "generic": [],
       "arch": "admin",
@@ -2697,11 +2636,10 @@
       "no": 180,
       "name": "物流园区招商与空置仓库看板",
       "pain": "库房面积/层高/月台参数展示与看库预约",
-      "base": "Strapi + Cal.com",
+      "base": "Grafana",
       "domain_idx": 7,
       "oss": [
-        "Strapi",
-        "Cal.com"
+        "Grafana"
       ],
       "generic": [],
       "arch": "booking",
@@ -2711,24 +2649,23 @@
       "no": 181,
       "name": "连锁门店巡店督导系统",
       "pain": "督导按区域巡店打分、陈列拍照、限期整改",
-      "base": "Appsmith 移动端",
+      "base": "Bagisto",
       "domain_idx": 8,
       "oss": [
-        "Appsmith"
+        "Bagisto"
       ],
       "generic": [],
-      "arch": "mobile",
+      "arch": "admin",
       "dir": "181-连锁门店巡店督导系统"
     },
     {
       "no": 182,
       "name": "新店筹建甘特图与验收系统",
       "pain": "选址/装修/证照/设备进场全流程节点追踪",
-      "base": "Plane / NocoBase",
+      "base": "CRMEB",
       "domain_idx": 8,
       "oss": [
-        "Plane",
-        "NocoBase"
+        "CRMEB"
       ],
       "generic": [],
       "arch": "admin",
@@ -2738,24 +2675,23 @@
       "no": 183,
       "name": "品牌加盟商准入与选址评估",
       "pain": "加盟商资质打分、商圈人流评估表、审批流",
-      "base": "Flowable + Formbricks",
+      "base": "Medusa",
       "domain_idx": 8,
       "oss": [
-        "Flowable",
-        "Formbricks"
+        "Medusa"
       ],
       "generic": [],
-      "arch": "form",
+      "arch": "admin",
       "dir": "183-品牌加盟商准入与选址评估"
     },
     {
       "no": 184,
       "name": "电商大促（双11/618）机制核对",
       "pain": "满减/赠品/优惠券叠加试算、防破价“薅羊毛”",
-      "base": "Next.js 计算器模板",
+      "base": "PrestaShop",
       "domain_idx": 8,
       "oss": [
-        "Next.js"
+        "PrestaShop"
       ],
       "generic": [
         "公式/报价引擎"
@@ -2767,11 +2703,10 @@
       "no": 185,
       "name": "达人寄样与带货 ROI 追踪",
       "pain": "寄样申请、物流签收、排期提醒、产出复盘",
-      "base": "NocoBase / Teable",
+      "base": "Saleor",
       "domain_idx": 8,
       "oss": [
-        "NocoBase",
-        "Teable"
+        "Saleor"
       ],
       "generic": [],
       "arch": "admin",
@@ -2781,10 +2716,10 @@
       "no": 186,
       "name": "电商客服差评挽回与赔付台",
       "pain": "支付宝小额打款审批、黑名单拦截、原因归类",
-      "base": "Appsmith",
+      "base": "Shopizer",
       "domain_idx": 8,
       "oss": [
-        "Appsmith"
+        "Shopizer"
       ],
       "generic": [],
       "arch": "admin",
@@ -2794,10 +2729,10 @@
       "no": 187,
       "name": "品牌防伪窜货扫码稽查系统",
       "pain": "经销商暗码追踪、异地扫码告警、罚单记录",
-      "base": "RuoYi + 扫码模板",
+      "base": "Vendure",
       "domain_idx": 8,
       "oss": [
-        "RuoYi"
+        "Vendure"
       ],
       "generic": [
         "扫码/核销组件"
@@ -2809,10 +2744,10 @@
       "no": 188,
       "name": "门店陈列道具与物料申领",
       "pain": "季度换季海报/灯箱/货架各门店尺寸统计与派发",
-      "base": "NocoBase",
+      "base": "likeshop",
       "domain_idx": 8,
       "oss": [
-        "NocoBase"
+        "likeshop"
       ],
       "generic": [],
       "arch": "admin",
@@ -2822,27 +2757,26 @@
       "no": 189,
       "name": "服装品牌订货会扫码下单",
       "pain": "代理商现场看样扫码、实时统计各款起订量",
-      "base": "Next.js H5 + 实时大屏",
+      "base": "nopCommerce",
       "domain_idx": 8,
       "oss": [
-        "Next.js"
+        "nopCommerce"
       ],
       "generic": [
         "移动 H5 端",
         "实时大屏"
       ],
-      "arch": "dashboard",
+      "arch": "admin",
       "dir": "189-服装品牌订货会扫码下单"
     },
     {
       "no": 190,
       "name": "食品/美妆临期品预警与调拨",
       "pain": "效期红黄绿灯、临期品自动推送折扣渠道",
-      "base": "Directus + n8n",
+      "base": "Bagisto",
       "domain_idx": 8,
       "oss": [
-        "Directus",
-        "n8n"
+        "Bagisto"
       ],
       "generic": [],
       "arch": "admin",
@@ -2852,10 +2786,10 @@
       "no": 191,
       "name": "商超促销员排班与试吃核销",
       "pain": "兼职促销打卡、试吃耗材领用、日销上报",
-      "base": "Next.js H5",
+      "base": "CRMEB",
       "domain_idx": 8,
       "oss": [
-        "Next.js"
+        "CRMEB"
       ],
       "generic": [
         "移动 H5 端"
@@ -2867,10 +2801,10 @@
       "no": 192,
       "name": "品牌联名/IP 授权素材审批",
       "pain": "合作方提交包装设计稿、法务/品牌部在线批注",
-      "base": "Directus + 审批流",
+      "base": "Fecmall",
       "domain_idx": 8,
       "oss": [
-        "Directus"
+        "Fecmall"
       ],
       "generic": [],
       "arch": "admin",
@@ -2880,11 +2814,10 @@
       "no": 193,
       "name": "直播间排班与货品手卡管理",
       "pain": "主播/助播排班、当场商品卖点/价格/库存手卡",
-      "base": "Notion 替代 / Outline",
+      "base": "Medusa",
       "domain_idx": 8,
       "oss": [
-        "AppFlowy",
-        "Outline"
+        "Medusa"
       ],
       "generic": [],
       "arch": "booking",
@@ -2894,10 +2827,10 @@
       "no": 194,
       "name": "电商多平台售后退款对账",
       "pain": "抖/淘/拼平台扣款与仓库实际退货差异核对",
-      "base": "NocoBase + 数据导入",
+      "base": "PrestaShop",
       "domain_idx": 8,
       "oss": [
-        "NocoBase"
+        "PrestaShop"
       ],
       "generic": [
         "数据导入/脚本"
@@ -2909,11 +2842,10 @@
       "no": 195,
       "name": "门店设备（咖啡机/冰柜）报修",
       "pain": "门店扫码报修、维保商接单、配件费用审核",
-      "base": "GLPI / Appsmith",
+      "base": "OSPOS",
       "domain_idx": 8,
       "oss": [
-        "GLPI",
-        "Appsmith"
+        "OSPOS"
       ],
       "generic": [],
       "arch": "admin",
@@ -2923,10 +2855,10 @@
       "no": 196,
       "name": "经销商返利与搭赠核算系统",
       "pain": "阶梯返点、季度目标达成率、返利池余额查询",
-      "base": "RuoYi + 计算模板",
+      "base": "Saleor",
       "domain_idx": 8,
       "oss": [
-        "RuoYi"
+        "Saleor"
       ],
       "generic": [
         "公式/报价引擎"
@@ -2938,11 +2870,10 @@
       "no": 197,
       "name": "新品研发（NPDI）试吃/盲测",
       "pain": "内部员工/种子用户盲测打分、风味雷达图汇总",
-      "base": "Formbricks + Metabase",
+      "base": "Shopizer",
       "domain_idx": 8,
       "oss": [
-        "Formbricks",
-        "Metabase"
+        "Shopizer"
       ],
       "generic": [],
       "arch": "dashboard",
@@ -2952,10 +2883,10 @@
       "no": 198,
       "name": "线下快闪店物料与排期管理",
       "pain": "巡展物料清单、搭建商对接、现场客流录入",
-      "base": "NocoBase",
+      "base": "Vendure",
       "domain_idx": 8,
       "oss": [
-        "NocoBase"
+        "Vendure"
       ],
       "generic": [],
       "arch": "admin",
@@ -2965,10 +2896,10 @@
       "no": 199,
       "name": "连锁门店水电房租台账预警",
       "pain": "几百家门店租约到期、涨租提醒、押金管理",
-      "base": "Directus",
+      "base": "likeshop",
       "domain_idx": 8,
       "oss": [
-        "Directus"
+        "likeshop"
       ],
       "generic": [],
       "arch": "admin",
@@ -2978,11 +2909,10 @@
       "no": 200,
       "name": "品牌违禁词与广告法自检工具",
       "pain": "详情页/直播话术上传、AI 标注极限词与修改建议",
-      "base": "Dify + Next.js",
+      "base": "nopCommerce",
       "domain_idx": 8,
       "oss": [
-        "Dify",
-        "Next.js"
+        "nopCommerce"
       ],
       "generic": [],
       "arch": "admin",
@@ -2992,10 +2922,10 @@
       "no": 201,
       "name": "电商视觉拍摄排期与样衣追踪",
       "pain": "样衣借出给摄影棚、修图进度、成片入库归档",
-      "base": "NocoBase",
+      "base": "Bagisto",
       "domain_idx": 8,
       "oss": [
-        "NocoBase"
+        "Bagisto"
       ],
       "generic": [],
       "arch": "admin",
@@ -3005,11 +2935,10 @@
       "no": 202,
       "name": "门店神秘顾客暗访报告系统",
       "pain": "第三方暗访问卷录入、录音上传、门店申诉流",
-      "base": "Formbricks + Directus",
+      "base": "CRMEB",
       "domain_idx": 8,
       "oss": [
-        "Formbricks",
-        "Directus"
+        "CRMEB"
       ],
       "generic": [],
       "arch": "form",
@@ -3019,10 +2948,10 @@
       "no": 203,
       "name": "商超进场费与堆头费核销台",
       "pain": "拍照核验堆头陈列是否达标、触发费用支付",
-      "base": "Appsmith",
+      "base": "Fecmall",
       "domain_idx": 8,
       "oss": [
-        "Appsmith"
+        "Fecmall"
       ],
       "generic": [],
       "arch": "admin",
@@ -3032,26 +2961,25 @@
       "no": 204,
       "name": "会员私域社群 SOP 素材库",
       "pain": "导购每日一键复制早安/活动文案与海报",
-      "base": "Strapi + H5 素材库",
+      "base": "Tendenci",
       "domain_idx": 8,
       "oss": [
-        "Strapi"
+        "Tendenci"
       ],
       "generic": [
         "移动 H5 端"
       ],
-      "arch": "portal",
+      "arch": "knowledge",
       "dir": "204-会员私域社群SOP素材库"
     },
     {
       "no": 205,
       "name": "品牌客服知识库与话术检索",
       "pain": "新品参数/售后政策快速检索、AI 辅助生成回复",
-      "base": "Wiki.js + Dify",
+      "base": "Medusa",
       "domain_idx": 8,
       "oss": [
-        "Wiki.js",
-        "Dify"
+        "Medusa"
       ],
       "generic": [],
       "arch": "knowledge",
@@ -3061,11 +2989,10 @@
       "no": 206,
       "name": "连锁门店证照（食品/消防）预警",
       "pain": "几百家店营业执照/健康证到期自动提醒店长",
-      "base": "NocoBase + n8n",
+      "base": "OSPOS",
       "domain_idx": 8,
       "oss": [
-        "NocoBase",
-        "n8n"
+        "OSPOS"
       ],
       "generic": [],
       "arch": "admin",
@@ -3075,25 +3002,23 @@
       "no": 207,
       "name": "VC/PE 投资项目库（Deal Flow）",
       "pain": "项目来源追踪、BP 归档、投决会投票记录",
-      "base": "NocoBase / Teable",
+      "base": "Consul",
       "domain_idx": 9,
       "oss": [
-        "NocoBase",
-        "Teable"
+        "Consul"
       ],
       "generic": [],
-      "arch": "form",
+      "arch": "portal",
       "dir": "207-VC-PE投资项目库DealFlow"
     },
     {
       "no": 208,
       "name": "被投企业投后季度数据采集",
       "pain": "被投公司 CFO 定时填报财报、自动生成组合看板",
-      "base": "Directus + Metabase",
+      "base": "Apache Superset",
       "domain_idx": 9,
       "oss": [
-        "Directus",
-        "Metabase"
+        "Apache Superset"
       ],
       "generic": [],
       "arch": "dashboard",
@@ -3103,10 +3028,10 @@
       "no": 209,
       "name": "LP 投资者门户与季报分发",
       "pain": "不同 LP 仅见所投基金净值、带水印 PDF 下载",
-      "base": "Next.js + 权限/水印模板",
+      "base": "Joomla",
       "domain_idx": 9,
       "oss": [
-        "Next.js"
+        "Joomla"
       ],
       "generic": [
         "权限组件",
@@ -3119,24 +3044,23 @@
       "no": 210,
       "name": "券商/基金研报合规审核流",
       "pain": "分析师提交研报、质控/合规批注留痕、发布归档",
-      "base": "Flowable + Wiki",
+      "base": "Dify",
       "domain_idx": 9,
       "oss": [
-        "Flowable",
-        "Wiki.js"
+        "Dify"
       ],
       "generic": [],
-      "arch": "knowledge",
+      "arch": "admin",
       "dir": "210-券商-基金研报合规审核流"
     },
     {
       "no": 211,
       "name": "银行对公信贷尽调清单管理",
       "pain": "客户经理资料收集进度、缺失件提醒、底稿归档",
-      "base": "NocoBase",
+      "base": "Krayin",
       "domain_idx": 9,
       "oss": [
-        "NocoBase"
+        "Krayin"
       ],
       "generic": [],
       "arch": "admin",
@@ -3146,26 +3070,26 @@
       "no": 212,
       "name": "保险经纪非标团险询报价",
       "pain": "收集企业员工年龄/职业表、向多家保司比价",
-      "base": "Next.js + 表单/比价模板",
+      "base": "OhMyForm",
       "domain_idx": 9,
       "oss": [
-        "Next.js"
+        "OhMyForm"
       ],
       "generic": [
         "动态表单引擎",
         "定制模块"
       ],
-      "arch": "admin",
+      "arch": "form",
       "dir": "212-保险经纪非标团险询报价"
     },
     {
       "no": 213,
       "name": "金融机构员工证券交易报备",
       "pain": "从业人员直系亲属账户申报、敏感期交易拦截",
-      "base": "RuoYi + 审批流",
+      "base": "Yudao",
       "domain_idx": 9,
       "oss": [
-        "RuoYi"
+        "Yudao"
       ],
       "generic": [],
       "arch": "admin",
@@ -3175,10 +3099,10 @@
       "no": 214,
       "name": "金融反洗钱（AML）可疑案例库",
       "pain": "预警工单分派、人工核查记录、上报材料归档",
-      "base": "Appsmith",
+      "base": "FreeScout",
       "domain_idx": 9,
       "oss": [
-        "Appsmith"
+        "FreeScout"
       ],
       "generic": [],
       "arch": "admin",
@@ -3188,26 +3112,25 @@
       "no": 215,
       "name": "融资租赁租后资产巡检系统",
       "pain": "设备实地拍照定位、运行状态评估、风险预警",
-      "base": "Next.js H5 + NocoBase",
+      "base": "Zabbix",
       "domain_idx": 9,
       "oss": [
-        "Next.js",
-        "NocoBase"
+        "Zabbix"
       ],
       "generic": [
         "移动 H5 端"
       ],
-      "arch": "mobile",
+      "arch": "dashboard",
       "dir": "215-融资租赁租后资产巡检系统"
     },
     {
       "no": 216,
       "name": "不良资产（AMC）处置进度台账",
       "pain": "诉讼/查封/拍卖/回款全周期节点追踪",
-      "base": "NocoBase",
+      "base": "NetBox",
       "domain_idx": 9,
       "oss": [
-        "NocoBase"
+        "NetBox"
       ],
       "generic": [],
       "arch": "admin",
@@ -3217,10 +3140,10 @@
       "no": 217,
       "name": "基金募集适当性双录资料库",
       "pain": "合格投资者证明核验、冷静期回访记录",
-      "base": "Directus",
+      "base": "Yudao",
       "domain_idx": 9,
       "oss": [
-        "Directus"
+        "Yudao"
       ],
       "generic": [],
       "arch": "admin",
@@ -3230,11 +3153,10 @@
       "no": 218,
       "name": "银行网点营销物料与积分礼品",
       "pain": "支行礼品领用、大客户赠送审批与核销",
-      "base": "Snipe-IT 改造 / RuoYi",
+      "base": "Mautic",
       "domain_idx": 9,
       "oss": [
-        "Snipe-IT",
-        "RuoYi"
+        "Mautic"
       ],
       "generic": [],
       "arch": "admin",
@@ -3244,11 +3166,10 @@
       "no": 219,
       "name": "量化私募策略回测结果看板",
       "pain": "内部研究员提交策略绩效、参数对比与归档",
-      "base": "Metabase / Next.js",
+      "base": "Horilla",
       "domain_idx": 9,
       "oss": [
-        "Metabase",
-        "Next.js"
+        "Horilla"
       ],
       "generic": [],
       "arch": "dashboard",
@@ -3258,10 +3179,10 @@
       "no": 220,
       "name": "保险理赔公估查勘工单系统",
       "pain": "查勘员现场拍照、定损单生成、审核流转",
-      "base": "Appsmith",
+      "base": "Redmine",
       "domain_idx": 9,
       "oss": [
-        "Appsmith"
+        "Redmine"
       ],
       "generic": [],
       "arch": "admin",
@@ -3271,25 +3192,23 @@
       "no": 221,
       "name": "金融监管发文与合规自查库",
       "pain": "监管新规拆解到部门、整改落实进度追踪",
-      "base": "Wiki.js + NocoBase",
+      "base": "Yudao",
       "domain_idx": 9,
       "oss": [
-        "Wiki.js",
-        "NocoBase"
+        "Yudao"
       ],
       "generic": [],
-      "arch": "knowledge",
+      "arch": "admin",
       "dir": "221-金融监管发文与合规自查库"
     },
     {
       "no": 222,
       "name": "投资机构专家访谈预约与结算",
       "pain": "专家库标签、访谈纪要归档、合规时长与费用结算",
-      "base": "Cal.com + NocoBase",
+      "base": "Easy!Appointments",
       "domain_idx": 9,
       "oss": [
-        "Cal.com",
-        "NocoBase"
+        "Easy!Appointments"
       ],
       "generic": [],
       "arch": "booking",
@@ -3299,10 +3218,10 @@
       "no": 223,
       "name": "信托/资管产品兑付日历看板",
       "pain": "存续产品付息/到期日提醒、流动性备付测算",
-      "base": "Next.js + 日历组件",
+      "base": "Kanboard",
       "domain_idx": 9,
       "oss": [
-        "Next.js"
+        "Kanboard"
       ],
       "generic": [],
       "arch": "dashboard",
@@ -3312,10 +3231,10 @@
       "no": 224,
       "name": "银行同业授信额度监控台账",
       "pain": "同业对手方额度占用、到期复评提醒",
-      "base": "Directus",
+      "base": "eladmin",
       "domain_idx": 9,
       "oss": [
-        "Directus"
+        "eladmin"
       ],
       "generic": [],
       "arch": "admin",
@@ -3325,10 +3244,10 @@
       "no": 225,
       "name": "期货居间人合规与返佣核算",
       "pain": "居间协议管理、客户归属核对、月度返佣计算",
-      "base": "RuoYi",
+      "base": "SuiteCRM",
       "domain_idx": 9,
       "oss": [
-        "RuoYi"
+        "SuiteCRM"
       ],
       "generic": [],
       "arch": "admin",
@@ -3338,7 +3257,7 @@
       "no": 226,
       "name": "财务顾问（FA）路演日程管理",
       "pain": "创业者与多家投资机构 1v1 路演排期表",
-      "base": "Cal.com 改造",
+      "base": "Cal.com",
       "domain_idx": 9,
       "oss": [
         "Cal.com"
@@ -3351,11 +3270,10 @@
       "no": 227,
       "name": "金融机构 IT 变更与发布审批",
       "pain": "生产环境变更窗口申请、回滚预案审核",
-      "base": "Flowable / GLPI",
+      "base": "Camunda",
       "domain_idx": 9,
       "oss": [
-        "Flowable",
-        "GLPI"
+        "Camunda"
       ],
       "generic": [],
       "arch": "admin",
@@ -3365,10 +3283,10 @@
       "no": 228,
       "name": "消费金融委外催收质检台账",
       "pain": "抽检录音违规打分、外包机构月度考核扣款",
-      "base": "Appsmith",
+      "base": "NocoBase",
       "domain_idx": 9,
       "oss": [
-        "Appsmith"
+        "NocoBase"
       ],
       "generic": [],
       "arch": "admin",
@@ -3378,25 +3296,23 @@
       "no": 229,
       "name": "家族办公室（FO）多资产台账",
       "pain": "房产/股权/艺术品/海外保单非标资产汇总",
-      "base": "NocoBase + Metabase",
+      "base": "NetBox",
       "domain_idx": 9,
       "oss": [
-        "NocoBase",
-        "Metabase"
+        "NetBox"
       ],
       "generic": [],
-      "arch": "dashboard",
+      "arch": "admin",
       "dir": "229-家族办公室FO多资产台账"
     },
     {
       "no": 230,
       "name": "商业保理发票真伪与确权台",
       "pain": "批量导入发票、应收账款转让通知书追踪",
-      "base": "Directus + Dify",
+      "base": "Dolibarr",
       "domain_idx": 9,
       "oss": [
-        "Directus",
-        "Dify"
+        "Dolibarr"
       ],
       "generic": [],
       "arch": "admin",
@@ -3406,25 +3322,23 @@
       "no": 231,
       "name": "银行内部培训与资格证管理",
       "pain": "基金/银行从业资格证登记、继续教育提醒",
-      "base": "RuoYi",
+      "base": "Open edX",
       "domain_idx": 9,
       "oss": [
-        "RuoYi"
+        "Open edX"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "form",
       "dir": "231-银行内部培训与资格证管理"
     },
     {
       "no": 232,
       "name": "金融舆情与债券违约预警台",
       "pain": "抓取持仓主体负面新闻、AI 摘要推送风控群",
-      "base": "n8n + Dify + Next.js",
+      "base": "Novu",
       "domain_idx": 9,
       "oss": [
-        "n8n",
-        "Dify",
-        "Next.js"
+        "Novu"
       ],
       "generic": [],
       "arch": "admin",
@@ -3434,11 +3348,10 @@
       "no": 233,
       "name": "产业园区政策匹配与申报台",
       "pain": "政策条款标签化、企业自测匹配度、在线提交申报",
-      "base": "Next.js + Dify 匹配",
+      "base": "JeeSite",
       "domain_idx": 10,
       "oss": [
-        "Next.js",
-        "Dify"
+        "JeeSite"
       ],
       "generic": [],
       "arch": "admin",
@@ -3448,10 +3361,10 @@
       "no": 234,
       "name": "招商引资项目线索与落地追踪",
       "pain": "洽谈/签约/拿地/投产全周期看板、领导督办",
-      "base": "NocoBase",
+      "base": "Taiga",
       "domain_idx": 10,
       "oss": [
-        "NocoBase"
+        "Taiga"
       ],
       "generic": [],
       "arch": "dashboard",
@@ -3461,10 +3374,10 @@
       "no": 235,
       "name": "街道/社区网格员事件上报",
       "pain": "占道/环保/安全随手拍、派单处理与销号",
-      "base": "Appsmith 移动端",
+      "base": "DiscuzX",
       "domain_idx": 10,
       "oss": [
-        "Appsmith"
+        "DiscuzX"
       ],
       "generic": [],
       "arch": "portal",
@@ -3474,10 +3387,10 @@
       "no": 236,
       "name": "政务大厅/园区办事预约叫号",
       "pain": "分业务窗口预约、材料预审清单、排队叫号",
-      "base": "Cal.com + 叫号模板",
+      "base": "Easy!Appointments",
       "domain_idx": 10,
       "oss": [
-        "Cal.com"
+        "Easy!Appointments"
       ],
       "generic": [
         "预约/叫号组件"
@@ -3489,11 +3402,10 @@
       "no": 237,
       "name": "产业园区企业入驻与退租审批",
       "pain": "工商注册地址挂靠、装修/消防/物业多部门联审",
-      "base": "Flowable + RuoYi",
+      "base": "Flowable",
       "domain_idx": 10,
       "oss": [
-        "Flowable",
-        "RuoYi"
+        "Flowable"
       ],
       "generic": [],
       "arch": "admin",
@@ -3503,10 +3415,10 @@
       "no": 238,
       "name": "政府引导基金返投进度台账",
       "pain": "子基金返投认定、项目落地园区税收统计",
-      "base": "NocoBase",
+      "base": "JeeSite",
       "domain_idx": 10,
       "oss": [
-        "NocoBase"
+        "JeeSite"
       ],
       "generic": [],
       "arch": "admin",
@@ -3516,10 +3428,10 @@
       "no": 239,
       "name": "企事业单位公务用车派车系统",
       "pain": "用车申请、司机调度、里程油费与维保核算",
-      "base": "RuoYi 派车模板",
+      "base": "Rundeck",
       "domain_idx": 10,
       "oss": [
-        "RuoYi"
+        "Rundeck"
       ],
       "generic": [
         "派车组件"
@@ -3531,13 +3443,13 @@
       "no": 240,
       "name": "单位食堂餐补与包厢接待预订",
       "pain": "内部公务接待审批、包厢排期、标准控费",
-      "base": "Cal.com + 审批流",
+      "base": "TastyIgniter",
       "domain_idx": 10,
       "oss": [
-        "Cal.com"
+        "TastyIgniter"
       ],
       "generic": [],
-      "arch": "booking",
+      "arch": "admin",
       "dir": "240-单位食堂餐补与包厢接待预订"
     },
     {
@@ -3557,11 +3469,10 @@
       "no": 242,
       "name": "人才公寓申请与轮候打分系统",
       "pain": "学历/社保/紧缺工种自动算分、房源选房",
-      "base": "Next.js + Supabase",
+      "base": "PropertyWebBuilder",
       "domain_idx": 10,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "PropertyWebBuilder"
       ],
       "generic": [],
       "arch": "booking",
@@ -3571,10 +3482,10 @@
       "no": 243,
       "name": "社区老年食堂助餐补贴核销",
       "pain": "老人身份核验、每日餐补限额、民政对账单",
-      "base": "RuoYi 轻量版",
+      "base": "Flarum",
       "domain_idx": 10,
       "oss": [
-        "RuoYi"
+        "Flarum"
       ],
       "generic": [],
       "arch": "portal",
@@ -3584,10 +3495,10 @@
       "no": 244,
       "name": "公共文化场馆/展厅团队预约",
       "pain": "讲解员排班、团体限流控制、入馆核销码",
-      "base": "Cal.com + 核销模板",
+      "base": "MRBS",
       "domain_idx": 10,
       "oss": [
-        "Cal.com"
+        "MRBS"
       ],
       "generic": [
         "扫码/核销组件"
@@ -3599,10 +3510,10 @@
       "no": 245,
       "name": "城市绿化/路灯养护巡检台账",
       "pain": "资产编号扫码、维修派单、养护单位考核",
-      "base": "Appsmith + 地图",
+      "base": "NetBox",
       "domain_idx": 10,
       "oss": [
-        "Appsmith"
+        "NetBox"
       ],
       "generic": [
         "地图组件"
@@ -3614,11 +3525,10 @@
       "no": 246,
       "name": "事业单位固定资产盘点系统",
       "pain": "扫码盘点、部门调拨、报废审批与财政报表",
-      "base": "Snipe-IT 改造 / RuoYi",
+      "base": "Ralph",
       "domain_idx": 10,
       "oss": [
-        "Snipe-IT",
-        "RuoYi"
+        "Ralph"
       ],
       "generic": [],
       "arch": "admin",
@@ -3628,10 +3538,10 @@
       "no": 247,
       "name": "党建活动与三会一课记录台",
       "pain": "支部活动拍照打卡、党费收缴台账、学习统计",
-      "base": "NocoBase",
+      "base": "alf.io",
       "domain_idx": 10,
       "oss": [
-        "NocoBase"
+        "alf.io"
       ],
       "generic": [],
       "arch": "mobile",
@@ -3641,24 +3551,23 @@
       "no": 248,
       "name": "政务热线（12345）转办工单台",
       "pain": "工单分派科室、超期预警、回复模板与满意度",
-      "base": "GLPI / Appsmith",
+      "base": "Formbricks",
       "domain_idx": 10,
       "oss": [
-        "GLPI",
-        "Appsmith"
+        "Formbricks"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "form",
       "dir": "248-政务热线12345转办工单台"
     },
     {
       "no": 249,
       "name": "园区孵化器工位租赁与服务单",
       "pain": "创业团队工位图、法务/财税服务券核销",
-      "base": "Next.js + SVG 图",
+      "base": "Yudao",
       "domain_idx": 10,
       "oss": [
-        "Next.js"
+        "Yudao"
       ],
       "generic": [
         "平面图/网格交互"
@@ -3670,10 +3579,10 @@
       "no": 250,
       "name": "国企招采评审专家随机抽取",
       "pain": "按专业回避规则随机抽专家、短信通知与签到",
-      "base": "Next.js + 算法模板",
+      "base": "listmonk",
       "domain_idx": 10,
       "oss": [
-        "Next.js"
+        "listmonk"
       ],
       "generic": [
         "规则/算法组件"
@@ -3698,11 +3607,10 @@
       "no": 252,
       "name": "基层减负表单统一填报门户",
       "pain": "多部门报表合并填报、一次录入多表复用",
-      "base": "Directus + Formbricks",
+      "base": "Next.js",
       "domain_idx": 10,
       "oss": [
-        "Directus",
-        "Formbricks"
+        "Next.js"
       ],
       "generic": [],
       "arch": "portal",
@@ -3712,24 +3620,23 @@
       "no": 253,
       "name": "园区企业高新/专精特新培育库",
       "pain": "梯队企业档案、研发占比/专利数达标预警",
-      "base": "Teable / NocoBase",
+      "base": "Omeka",
       "domain_idx": 10,
       "oss": [
-        "Teable",
-        "NocoBase"
+        "Omeka"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "portal",
       "dir": "253-园区企业高新-专精特新培育库"
     },
     {
       "no": 254,
       "name": "事业单位值班排班与应急点名",
       "pain": "节假日带班领导/值班员排班、换班审批",
-      "base": "NocoBase + 日历",
+      "base": "Camunda",
       "domain_idx": 10,
       "oss": [
-        "NocoBase"
+        "Camunda"
       ],
       "generic": [],
       "arch": "booking",
@@ -3739,10 +3646,10 @@
       "no": 255,
       "name": "市政工程占道施工审批台账",
       "pain": "施工路段地图标注、工期到期预警、恢复验收",
-      "base": "Next.js + 地图模板",
+      "base": "Flowable",
       "domain_idx": 10,
       "oss": [
-        "Next.js"
+        "Flowable"
       ],
       "generic": [
         "地图组件"
@@ -3754,11 +3661,10 @@
       "no": 256,
       "name": "政务新媒体发布“三审三校”",
       "pain": "稿件提交、错敏词检测、三级领导签发留痕",
-      "base": "Flowable + Dify",
+      "base": "Senaite",
       "domain_idx": 10,
       "oss": [
-        "Flowable",
-        "Dify"
+        "Senaite"
       ],
       "generic": [],
       "arch": "admin",
@@ -3768,11 +3674,10 @@
       "no": 257,
       "name": "园区共享实验室/中试平台预约",
       "pain": "设备机时预约、测试费补贴券抵扣",
-      "base": "Cal.com + NocoBase",
+      "base": "LibreNMS",
       "domain_idx": 10,
       "oss": [
-        "Cal.com",
-        "NocoBase"
+        "LibreNMS"
       ],
       "generic": [],
       "arch": "booking",
@@ -3782,10 +3687,10 @@
       "no": 258,
       "name": "工会文体比赛报名与对阵表",
       "pain": "篮球/羽毛球赛报名、自动生成淘汰赛对阵图",
-      "base": "Next.js 赛事模板",
+      "base": "pretix",
       "domain_idx": 10,
       "oss": [
-        "Next.js"
+        "pretix"
       ],
       "generic": [
         "赛事对阵组件"
@@ -3797,26 +3702,25 @@
       "no": 259,
       "name": "农场农事作业与农资施用台账",
       "pain": "地块施肥/打药记录、安全间隔期倒计时提醒",
-      "base": "NocoBase + 移动端",
+      "base": "farmOS",
       "domain_idx": 11,
       "oss": [
-        "NocoBase"
+        "farmOS"
       ],
       "generic": [
         "移动 H5 端"
       ],
-      "arch": "mobile",
+      "arch": "admin",
       "dir": "259-农场农事作业与农资施用台账"
     },
     {
       "no": 260,
       "name": "农产品“一物一码”溯源门户",
       "pain": "消费者扫码看种植基地、检测报告与采收批次",
-      "base": "Strapi + Next.js 溯源模板",
+      "base": "farmOS",
       "domain_idx": 11,
       "oss": [
-        "Strapi",
-        "Next.js"
+        "farmOS"
       ],
       "generic": [
         "溯源页"
@@ -3828,10 +3732,10 @@
       "no": 261,
       "name": "合作社农户收购过磅与结算",
       "pain": "按品级/含水率折价、农户欠款抵扣、打款单",
-      "base": "RuoYi 轻量版",
+      "base": "FISCO BCOS",
       "domain_idx": 11,
       "oss": [
-        "RuoYi"
+        "FISCO BCOS"
       ],
       "generic": [],
       "arch": "admin",
@@ -3841,10 +3745,10 @@
       "no": 262,
       "name": "养殖场（猪/牛/禽）免疫台账",
       "pain": "批次疫苗接种提醒、兽药休药期管控",
-      "base": "NocoBase",
+      "base": "farmOS",
       "domain_idx": 11,
       "oss": [
-        "NocoBase"
+        "farmOS"
       ],
       "generic": [],
       "arch": "admin",
@@ -3854,10 +3758,10 @@
       "no": 263,
       "name": "农机合作社跨区作业调度",
       "pain": "农机手派单、作业亩数核定、油补与结算",
-      "base": "Appsmith + 地图",
+      "base": "Rundeck",
       "domain_idx": 11,
       "oss": [
-        "Appsmith"
+        "Rundeck"
       ],
       "generic": [
         "地图组件"
@@ -3869,38 +3773,36 @@
       "no": 264,
       "name": "温室大棚环境与巡检日志",
       "pain": "棚长每日记录温湿度/病虫害拍照、农艺师诊断",
-      "base": "Formbricks + Directus",
+      "base": "FISCO BCOS",
       "domain_idx": 11,
       "oss": [
-        "Formbricks",
-        "Directus"
+        "FISCO BCOS"
       ],
       "generic": [],
-      "arch": "form",
+      "arch": "admin",
       "dir": "264-温室大棚环境与巡检日志"
     },
     {
       "no": 265,
       "name": "水产养殖投喂与水质监测台",
       "pain": "塘口溶氧/pH 录入、饵料系数自动测算",
-      "base": "NocoBase + Metabase",
+      "base": "farmOS",
       "domain_idx": 11,
       "oss": [
-        "NocoBase",
-        "Metabase"
+        "farmOS"
       ],
       "generic": [],
-      "arch": "dashboard",
+      "arch": "admin",
       "dir": "265-水产养殖投喂与水质监测台"
     },
     {
       "no": 266,
       "name": "食品加工厂 CCP 关键控制点",
       "pain": "杀菌温度/金属探测定时记录、超标拦截",
-      "base": "Appsmith",
+      "base": "FISCO BCOS",
       "domain_idx": 11,
       "oss": [
-        "Appsmith"
+        "FISCO BCOS"
       ],
       "generic": [],
       "arch": "admin",
@@ -3910,10 +3812,10 @@
       "no": 267,
       "name": "种业公司田间育种性状记录",
       "pain": "手机端田间录入株高/抗病性/产量、照片关联",
-      "base": "Directus 移动端",
+      "base": "FISCO BCOS",
       "domain_idx": 11,
       "oss": [
-        "Directus"
+        "FISCO BCOS"
       ],
       "generic": [],
       "arch": "mobile",
@@ -3923,11 +3825,10 @@
       "no": 268,
       "name": "采摘园/生态农庄分时预约",
       "pain": "团体采摘预约、入园核销、当季果蔬成熟度公示",
-      "base": "Cal.com + Strapi",
+      "base": "Decidim",
       "domain_idx": 11,
       "oss": [
-        "Cal.com",
-        "Strapi"
+        "Decidim"
       ],
       "generic": [],
       "arch": "booking",
@@ -3937,10 +3838,10 @@
       "no": 269,
       "name": "饲料厂配方微调与原料批次",
       "pain": "原料价格波动下动态算成本、批次留样追踪",
-      "base": "Next.js 计算模板",
+      "base": "FISCO BCOS",
       "domain_idx": 11,
       "oss": [
-        "Next.js"
+        "FISCO BCOS"
       ],
       "generic": [
         "公式/报价引擎"
@@ -3952,10 +3853,10 @@
       "no": 270,
       "name": "农产品地理标志授权用标管理",
       "pain": "合作企业申领防伪标数量审批、防超量印制",
-      "base": "RuoYi",
+      "base": "Camunda",
       "domain_idx": 11,
       "oss": [
-        "RuoYi"
+        "Camunda"
       ],
       "generic": [],
       "arch": "admin",
@@ -3965,24 +3866,23 @@
       "no": 271,
       "name": "畜牧场死淘与无害化处理台",
       "pain": "耳标核销、无害化收集车交接拍照、保险理赔",
-      "base": "NocoBase",
+      "base": "OhMyForm",
       "domain_idx": 11,
       "oss": [
-        "NocoBase"
+        "OhMyForm"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "form",
       "dir": "271-畜牧场死淘与无害化处理台"
     },
     {
       "no": 272,
       "name": "茶园/酒庄定制认养门户",
       "pain": "客户认养茶树/酒桶、定期推送生长/陈酿照片",
-      "base": "Next.js + Supabase",
+      "base": "Orchard Core",
       "domain_idx": 11,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "Orchard Core"
       ],
       "generic": [],
       "arch": "portal",
@@ -3992,10 +3892,10 @@
       "no": 273,
       "name": "农资经销商赊销与秋后算账",
       "pain": "农户赊账台账、签字留证、到期催收",
-      "base": "NocoBase",
+      "base": "farmOS",
       "domain_idx": 11,
       "oss": [
-        "NocoBase"
+        "farmOS"
       ],
       "generic": [],
       "arch": "admin",
@@ -4005,10 +3905,10 @@
       "no": 274,
       "name": "食品厂原料索证索票管理系统",
       "pain": "供应商营业执照/检验报告到期预警、批次关联",
-      "base": "Directus",
+      "base": "Senaite",
       "domain_idx": 11,
       "oss": [
-        "Directus"
+        "Senaite"
       ],
       "generic": [],
       "arch": "admin",
@@ -4018,38 +3918,38 @@
       "no": 275,
       "name": "农产品分级分选计件统计",
       "pain": "分拣工按果径/重量计件、每日工资核对",
-      "base": "Appsmith",
+      "base": "Metabase",
       "domain_idx": 11,
       "oss": [
-        "Appsmith"
+        "Metabase"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "275-农产品分级分选计件统计"
     },
     {
       "no": 276,
       "name": "智慧渔业/林业护林员巡山打卡",
       "pain": "离线 GPS 打卡、火情/盗伐上报",
-      "base": "Next.js PWA 模板",
+      "base": "Traccar",
       "domain_idx": 11,
       "oss": [
-        "Next.js"
+        "Traccar"
       ],
       "generic": [
         "定制模块"
       ],
-      "arch": "mobile",
+      "arch": "dashboard",
       "dir": "276-智慧渔业-林业护林员巡山打卡"
     },
     {
       "no": 277,
       "name": "农批市场摊位租赁与检测公示",
       "pain": "摊位费催缴、每日农残快检结果大屏公示",
-      "base": "RuoYi + 大屏模板",
+      "base": "Apache ECharts",
       "domain_idx": 11,
       "oss": [
-        "RuoYi"
+        "Apache ECharts"
       ],
       "generic": [
         "实时大屏"
@@ -4061,24 +3961,23 @@
       "no": 278,
       "name": "宠物食品/零食代工打样管理",
       "pain": "配方适口性测试反馈、包材打样进度",
-      "base": "Teable / NocoBase",
+      "base": "Formbricks",
       "domain_idx": 11,
       "oss": [
-        "Teable",
-        "NocoBase"
+        "Formbricks"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "form",
       "dir": "278-宠物食品-零食代工打样管理"
     },
     {
       "no": 279,
       "name": "畜禽调运检疫证明归档台账",
       "pain": "跨省调运车辆洗消记录、检疫证拍照留存",
-      "base": "Directus",
+      "base": "Yudao",
       "domain_idx": 11,
       "oss": [
-        "Directus"
+        "Yudao"
       ],
       "generic": [],
       "arch": "admin",
@@ -4088,53 +3987,53 @@
       "no": 280,
       "name": "农业无人机飞防植保派单",
       "pain": "飞手接单、地块面积核对、药剂配比记录",
-      "base": "Next.js H5",
+      "base": "Gin-Vue-Admin",
       "domain_idx": 11,
       "oss": [
-        "Next.js"
+        "Gin-Vue-Admin"
       ],
       "generic": [
         "移动 H5 端"
       ],
-      "arch": "mobile",
+      "arch": "admin",
       "dir": "280-农业无人机飞防植保派单"
     },
     {
       "no": 281,
       "name": "食品研发配料表与营养成分算",
       "pain": "按原料国标数据自动计算包装营养成分表",
-      "base": "Next.js 计算器模板",
+      "base": "Apache Superset",
       "domain_idx": 11,
       "oss": [
-        "Next.js"
+        "Apache Superset"
       ],
       "generic": [
         "公式/报价引擎"
       ],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "281-食品研发配料表与营养成分算"
     },
     {
       "no": 282,
       "name": "粮食烘干塔与粮仓测温台账",
       "pain": "仓位水分/温度定时记录、熏蒸作业记录",
-      "base": "NocoBase",
+      "base": "Sakai",
       "domain_idx": 11,
       "oss": [
-        "NocoBase"
+        "Sakai"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "form",
       "dir": "282-粮食烘干塔与粮仓测温台账"
     },
     {
       "no": 283,
       "name": "农业科普基地研学课程预约",
       "pain": "学校团体排期、导师分配、物资准备单",
-      "base": "Cal.com",
+      "base": "Chamilo",
       "domain_idx": 11,
       "oss": [
-        "Cal.com"
+        "Chamilo"
       ],
       "generic": [],
       "arch": "booking",
@@ -4144,39 +4043,38 @@
       "no": 284,
       "name": "会展主办方展位图与招商台",
       "pain": "CAD 展位图可视化点选、已售/预留状态同步",
-      "base": "Next.js + SVG 交互模板",
+      "base": "AJ-Report",
       "domain_idx": 12,
       "oss": [
-        "Next.js"
+        "AJ-Report"
       ],
       "generic": [
         "平面图/网格交互"
       ],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "284-会展主办方展位图与招商台"
     },
     {
       "no": 285,
       "name": "参展商证件办理与特装报馆",
       "pain": "展商提交搭建图纸、安全审核、施工证核发",
-      "base": "RuoYi + Flowable",
+      "base": "QloApps",
       "domain_idx": 12,
       "oss": [
-        "RuoYi",
-        "Flowable"
+        "QloApps"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "booking",
       "dir": "285-参展商证件办理与特装报馆"
     },
     {
       "no": 286,
       "name": "演出/音乐节艺人统筹与行程",
       "pain": "艺人航班/酒店/接送机/试音/后台需求（Rider）",
-      "base": "NocoBase",
+      "base": "Guns",
       "domain_idx": 12,
       "oss": [
-        "NocoBase"
+        "Guns"
       ],
       "generic": [],
       "arch": "admin",
@@ -4186,11 +4084,10 @@
       "no": 287,
       "name": "演出场馆志愿者招募与排班",
       "pain": "岗位分配、签到核销、志愿时长证书自动生成",
-      "base": "Next.js + Supabase",
+      "base": "pretix",
       "domain_idx": 12,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "pretix"
       ],
       "generic": [],
       "arch": "booking",
@@ -4200,25 +4097,25 @@
       "no": 288,
       "name": "定制旅行社行程单与报价器",
       "pain": "机酒/车导/门票组合报价、一键生成精美 H5 路书",
-      "base": "Next.js 路书模板",
+      "base": "QloApps",
       "domain_idx": 12,
       "oss": [
-        "Next.js"
+        "QloApps"
       ],
       "generic": [
         "行程/路书生成"
       ],
-      "arch": "mobile",
+      "arch": "booking",
       "dir": "288-定制旅行社行程单与报价器"
     },
     {
       "no": 289,
       "name": "导游/领队排团与带团报账",
       "pain": "团期日历、备用金领用、回团票据核销",
-      "base": "NocoBase",
+      "base": "QloApps",
       "domain_idx": 12,
       "oss": [
-        "NocoBase"
+        "QloApps"
       ],
       "generic": [],
       "arch": "booking",
@@ -4228,10 +4125,10 @@
       "no": 290,
       "name": "精品民宿/营地非标活动预约",
       "pain": "露营天幕/围炉煮茶/桨板分时段预订与核销",
-      "base": "Cal.com 改造",
+      "base": "QloApps",
       "domain_idx": 12,
       "oss": [
-        "Cal.com"
+        "QloApps"
       ],
       "generic": [],
       "arch": "booking",
@@ -4241,10 +4138,10 @@
       "no": 291,
       "name": "景区演艺/游乐设备安全日检",
       "pain": "开园前设备试运行打卡、维护日志、停运公告",
-      "base": "Appsmith 移动端",
+      "base": "o2oa",
       "domain_idx": 12,
       "oss": [
-        "Appsmith"
+        "o2oa"
       ],
       "generic": [],
       "arch": "mobile",
@@ -4254,10 +4151,10 @@
       "no": 292,
       "name": "酒店宴会厅档期与 BEO 统筹单",
       "pain": "婚宴/会议档期冲突检测、餐饮/工程/AV 协同单",
-      "base": "NocoBase + 日历",
+      "base": "OSEM",
       "domain_idx": 12,
       "oss": [
-        "NocoBase"
+        "OSEM"
       ],
       "generic": [],
       "arch": "booking",
@@ -4267,10 +4164,10 @@
       "no": 293,
       "name": "剧本杀/密室逃脱 DM 排班与本库",
       "pain": "DM 擅长剧本标签、场次排班、道具损耗补货",
-      "base": "Directus",
+      "base": "MRBS",
       "domain_idx": 12,
       "oss": [
-        "Directus"
+        "MRBS"
       ],
       "generic": [],
       "arch": "booking",
@@ -4280,10 +4177,10 @@
       "no": 294,
       "name": "博物馆/美术馆策展与借展台",
       "pain": "展品保险估值、温湿度要求、借展合同与物流",
-      "base": "NocoBase",
+      "base": "DocuSeal",
       "domain_idx": 12,
       "oss": [
-        "NocoBase"
+        "DocuSeal"
       ],
       "generic": [],
       "arch": "admin",
@@ -4293,11 +4190,10 @@
       "no": 295,
       "name": "滑雪场/潜水店教练排课预约",
       "pain": "教练等级定价、时段预约、装备租借归还",
-      "base": "Cal.com + Snipe-IT",
+      "base": "MRBS",
       "domain_idx": 12,
       "oss": [
-        "Cal.com",
-        "Snipe-IT"
+        "MRBS"
       ],
       "generic": [],
       "arch": "booking",
@@ -4307,10 +4203,10 @@
       "no": 296,
       "name": "会议活动现场签到与胸卡打印",
       "pain": "扫码秒打胸卡、VIP 到场大屏/企微实时通知",
-      "base": "Next.js + 打印模板",
+      "base": "Indico",
       "domain_idx": 12,
       "oss": [
-        "Next.js"
+        "Indico"
       ],
       "generic": [
         "打印组件"
@@ -4322,10 +4218,10 @@
       "no": 297,
       "name": "景区失物招领与游客投诉闭环",
       "pain": "游客扫码上报、片区负责人处理、满意回访",
-      "base": "Appsmith",
+      "base": "Zammad",
       "domain_idx": 12,
       "oss": [
-        "Appsmith"
+        "Zammad"
       ],
       "generic": [],
       "arch": "admin",
@@ -4335,10 +4231,10 @@
       "no": 298,
       "name": "酒店客房布草洗涤与损耗台账",
       "pain": "每日送洗/回收清点、布草报废统计",
-      "base": "NocoBase",
+      "base": "Kimai",
       "domain_idx": 12,
       "oss": [
-        "NocoBase"
+        "Kimai"
       ],
       "generic": [],
       "arch": "admin",
@@ -4348,10 +4244,10 @@
       "no": 299,
       "name": "研学营地/夏令营家长照片墙",
       "pain": "领队传图、AI 人脸识别按孩子自动分类推送",
-      "base": "Next.js + 视觉识别",
+      "base": "Dify",
       "domain_idx": 12,
       "oss": [
-        "Next.js"
+        "Dify"
       ],
       "generic": [
         "视觉识别"
@@ -4363,27 +4259,26 @@
       "no": 300,
       "name": "体育赛事（马拉松）领物核销",
       "pain": "参赛包尺码核对、芯片检测、代领委托书审核",
-      "base": "Next.js H5 + 扫码",
+      "base": "Dify",
       "domain_idx": 12,
       "oss": [
-        "Next.js"
+        "Dify"
       ],
       "generic": [
         "移动 H5 端",
         "扫码/核销组件"
       ],
-      "arch": "mobile",
+      "arch": "admin",
       "dir": "300-体育赛事马拉松领物核销"
     },
     {
       "no": 301,
       "name": "剧团/乐团排练厅预约与乐谱库",
       "pain": "排练室排期、演出服/乐器借用、电子乐谱分发",
-      "base": "Cal.com + Directus",
+      "base": "Indico",
       "domain_idx": 12,
       "oss": [
-        "Cal.com",
-        "Directus"
+        "Indico"
       ],
       "generic": [],
       "arch": "booking",
@@ -4393,11 +4288,10 @@
       "no": 302,
       "name": "高尔夫/马术俱乐部会员订场",
       "pain": "球童/马匹配对、果岭费记账、赛事成绩榜",
-      "base": "Next.js + Supabase",
+      "base": "Galette",
       "domain_idx": 12,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "Galette"
       ],
       "generic": [],
       "arch": "booking",
@@ -4407,24 +4301,23 @@
       "no": 303,
       "name": "酒店工程部能耗与客房报修",
       "pain": "客房扫码报修、维修工抢单、配件库存扣减",
-      "base": "GLPI / Appsmith",
+      "base": "Home Assistant",
       "domain_idx": 12,
       "oss": [
-        "GLPI",
-        "Appsmith"
+        "Home Assistant"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "303-酒店工程部能耗与客房报修"
     },
     {
       "no": 304,
       "name": "会展主办方特邀买家（Hosted Buyer）",
       "pain": "买家与展商 1v1 商贸配对日程自动生成",
-      "base": "Next.js 配对模板",
+      "base": "OSEM",
       "domain_idx": 12,
       "oss": [
-        "Next.js"
+        "OSEM"
       ],
       "generic": [
         "配对组件"
@@ -4436,10 +4329,10 @@
       "no": 305,
       "name": "旅游大巴车队调度与路单管理",
       "pain": "车辆/司机匹配、旅游包车电子路单",
-      "base": "RuoYi",
+      "base": "Apache Airflow",
       "domain_idx": 12,
       "oss": [
-        "RuoYi"
+        "Apache Airflow"
       ],
       "generic": [],
       "arch": "admin",
@@ -4449,24 +4342,23 @@
       "no": 306,
       "name": "景区商户抽成与合规巡检",
       "pain": "园内小吃/文创摊位卫生打分、月度营业额核对",
-      "base": "NocoBase",
+      "base": "Zabbix",
       "domain_idx": 12,
       "oss": [
-        "NocoBase"
+        "Zabbix"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "306-景区商户抽成与合规巡检"
     },
     {
       "no": 307,
       "name": "影院/Livehouse 包场询价与排期",
       "pain": "企业包场/粉丝应援档期查询与自助报价",
-      "base": "Next.js + Cal.com",
+      "base": "Invoice Ninja",
       "domain_idx": 12,
       "oss": [
-        "Next.js",
-        "Cal.com"
+        "Invoice Ninja"
       ],
       "generic": [],
       "arch": "booking",
@@ -4476,10 +4368,10 @@
       "no": 308,
       "name": "温泉/水疗中心技师排钟系统",
       "pain": "技师轮钟/点钟排班、提成自动统计",
-      "base": "Appsmith",
+      "base": "Metabase",
       "domain_idx": 12,
       "oss": [
-        "Appsmith"
+        "Metabase"
       ],
       "generic": [],
       "arch": "booking",
@@ -4489,10 +4381,10 @@
       "no": 309,
       "name": "艺术品画廊藏品库与私洽单",
       "pain": "作品高清图/尺寸/ provenance、一键生成报价 PDF",
-      "base": "Strapi + PDF 模板",
+      "base": "Invoice Ninja",
       "domain_idx": 12,
       "oss": [
-        "Strapi"
+        "Invoice Ninja"
       ],
       "generic": [
         "PDF/单据生成"
@@ -4504,10 +4396,10 @@
       "no": 310,
       "name": "MCN 达人档案与刊例报价库",
       "pain": "达人粉丝画像、最新报价、档期查询、一键导出 PPT",
-      "base": "NocoBase + 导出模板",
+      "base": "Omeka",
       "domain_idx": 13,
       "oss": [
-        "NocoBase"
+        "Omeka"
       ],
       "generic": [
         "定制模块"
@@ -4519,11 +4411,10 @@
       "no": 311,
       "name": "广告商单全流程执行追踪",
       "pain": "客户需求/脚本/初剪/终剪/发布/结案回款",
-      "base": "Plane / NocoBase",
+      "base": "Rundeck",
       "domain_idx": 13,
       "oss": [
-        "Plane",
-        "NocoBase"
+        "Rundeck"
       ],
       "generic": [],
       "arch": "admin",
@@ -4533,10 +4424,10 @@
       "no": 312,
       "name": "影视/广告拍摄通告单生成器",
       "pain": "录入场次/演员/服装/道具/天气，自动生成通告单",
-      "base": "Next.js + PDF 模板",
+      "base": "Guns",
       "domain_idx": 13,
       "oss": [
-        "Next.js"
+        "Guns"
       ],
       "generic": [
         "PDF/单据生成"
@@ -4548,10 +4439,10 @@
       "no": 313,
       "name": "影视器材库（相机/灯光）借还",
       "pain": "剧组扫码借出、归还验收、损坏定责与外租对账",
-      "base": "Snipe-IT 改造",
+      "base": "Guns",
       "domain_idx": 13,
       "oss": [
-        "Snipe-IT"
+        "Guns"
       ],
       "generic": [],
       "arch": "admin",
@@ -4561,10 +4452,10 @@
       "no": 314,
       "name": "广告投放素材审片与批注系统",
       "pain": "视频时间轴打点评论、客户免登录在线确认",
-      "base": "Next.js + 视频批注模板",
+      "base": "Directus",
       "domain_idx": 13,
       "oss": [
-        "Next.js"
+        "Directus"
       ],
       "generic": [
         "视频批注组件"
@@ -4576,23 +4467,23 @@
       "no": 315,
       "name": "版权音乐/字体/图库合规台账",
       "pain": "记录商单使用的素材授权范围，防版权律师函",
-      "base": "Directus",
+      "base": "Strapi",
       "domain_idx": 13,
       "oss": [
-        "Directus"
+        "Strapi"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "portal",
       "dir": "315-版权音乐-字体-图库合规台账"
     },
     {
       "no": 316,
       "name": "公关公司媒体记者库与发稿台",
       "pain": "记者口线标签、发稿链接回收、传播声量汇总",
-      "base": "NocoBase",
+      "base": "Guns",
       "domain_idx": 13,
       "oss": [
-        "NocoBase"
+        "Guns"
       ],
       "generic": [],
       "arch": "admin",
@@ -4602,11 +4493,10 @@
       "no": 317,
       "name": "播客/访谈节目嘉宾预约与提纲",
       "pain": "嘉宾档期确认、采访提纲协作、授权书签署",
-      "base": "Cal.com + Documenso",
+      "base": "Huly",
       "domain_idx": 13,
       "oss": [
-        "Cal.com",
-        "Documenso"
+        "Huly"
       ],
       "generic": [],
       "arch": "booking",
@@ -4616,10 +4506,10 @@
       "no": 318,
       "name": "MCN 达人分成与税务结算单",
       "pain": "阶梯分成比例、代扣成本、自动生成月度对账单",
-      "base": "RuoYi + 计算模板",
+      "base": "Akaunting",
       "domain_idx": 13,
       "oss": [
-        "RuoYi"
+        "Akaunting"
       ],
       "generic": [
         "公式/报价引擎"
@@ -4631,10 +4521,10 @@
       "no": 319,
       "name": "品牌 PR 危机公关舆情值班台",
       "pain": "负面信息分级、响应口径库、处置进度追踪",
-      "base": "Appsmith",
+      "base": "Guns",
       "domain_idx": 13,
       "oss": [
-        "Appsmith"
+        "Guns"
       ],
       "generic": [],
       "arch": "admin",
@@ -4644,10 +4534,10 @@
       "no": 320,
       "name": "户外广告（大屏/梯媒）上刊监测",
       "pain": "监播人员实地拍照打卡、自动生成客户结案报告",
-      "base": "Next.js H5 + PDF",
+      "base": "GoView",
       "domain_idx": 13,
       "oss": [
-        "Next.js"
+        "GoView"
       ],
       "generic": [
         "移动 H5 端",
@@ -4660,10 +4550,10 @@
       "no": 321,
       "name": "影视后期外包（特效/配音）派单",
       "pain": "按镜头拆分任务、外包商交片审核与按秒结算",
-      "base": "NocoBase",
+      "base": "Plane",
       "domain_idx": 13,
       "oss": [
-        "NocoBase"
+        "Plane"
       ],
       "generic": [],
       "arch": "admin",
@@ -4673,11 +4563,10 @@
       "no": 322,
       "name": "出版/杂志社选题与审稿流",
       "pain": "作者投稿、三审三校进度、稿费标准自动核算",
-      "base": "Flowable + Directus",
+      "base": "pig",
       "domain_idx": 13,
       "oss": [
-        "Flowable",
-        "Directus"
+        "pig"
       ],
       "generic": [],
       "arch": "admin",
@@ -4687,11 +4576,10 @@
       "no": 323,
       "name": "信息流投放账户消耗日报看板",
       "pain": "巨量/腾讯/小红书消耗汇总、投手 ROI 排名",
-      "base": "Metabase + n8n",
+      "base": "Wekan",
       "domain_idx": 13,
       "oss": [
-        "Metabase",
-        "n8n"
+        "Wekan"
       ],
       "generic": [],
       "arch": "dashboard",
@@ -4701,11 +4589,10 @@
       "no": 324,
       "name": "网红打卡/探店置换合作报名",
       "pain": "商家发置换需求、达人报名筛选、交稿核销",
-      "base": "Next.js + Supabase",
+      "base": "Attendize",
       "domain_idx": 13,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "Attendize"
       ],
       "generic": [],
       "arch": "mobile",
@@ -4715,51 +4602,49 @@
       "no": 325,
       "name": "演播室/摄影棚排期与计费",
       "pain": "影棚时段预订、置景费/电费/器材费合并结算",
-      "base": "Cal.com + NocoBase",
+      "base": "pig",
       "domain_idx": 13,
       "oss": [
-        "Cal.com",
-        "NocoBase"
+        "pig"
       ],
       "generic": [],
-      "arch": "booking",
+      "arch": "admin",
       "dir": "325-演播室-摄影棚排期与计费"
     },
     {
       "no": 326,
       "name": "广告公司比稿（Pitch）复盘库",
       "pain": "历史比稿方案归档、输赢原因分析、创意检索",
-      "base": "Wiki.js / Strapi",
+      "base": "pig",
       "domain_idx": 13,
       "oss": [
-        "Wiki.js",
-        "Strapi"
+        "pig"
       ],
       "generic": [],
-      "arch": "portal",
+      "arch": "admin",
       "dir": "326-广告公司比稿Pitch复盘库"
     },
     {
       "no": 327,
       "name": "短剧制作剧本评估与选角库",
       "pain": "演员资料/试戏视频库、剧本集数与卡点评估",
-      "base": "Directus",
+      "base": "PeerTube",
       "domain_idx": 13,
       "oss": [
-        "Directus"
+        "PeerTube"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "portal",
       "dir": "327-短剧制作剧本评估与选角库"
     },
     {
       "no": 328,
       "name": "线上活动/抽奖黑产防刷后台",
       "pain": "中奖名单核验、收货地址去重、奖品发放追踪",
-      "base": "Appsmith",
+      "base": "RuoYi-Vue-Plus",
       "domain_idx": 13,
       "oss": [
-        "Appsmith"
+        "RuoYi-Vue-Plus"
       ],
       "generic": [],
       "arch": "admin",
@@ -4769,24 +4654,23 @@
       "no": 329,
       "name": "品牌内容日历（Editorial Calendar）",
       "pain": "跨平台（公众号/小红书/抖音）排期与审批",
-      "base": "Teable / NocoBase",
+      "base": "Payload CMS",
       "domain_idx": 13,
       "oss": [
-        "Teable",
-        "NocoBase"
+        "Payload CMS"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "portal",
       "dir": "329-品牌内容日历EditorialCalendar"
     },
     {
       "no": 330,
       "name": "翻译/字幕组协同与审校系统",
       "pain": "视频轴拆分、初翻/校对状态流、按字数计费",
-      "base": "Next.js 协同模板",
+      "base": "Teable",
       "domain_idx": 13,
       "oss": [
-        "Next.js"
+        "Teable"
       ],
       "generic": [
         "协同编辑"
@@ -4798,11 +4682,10 @@
       "no": 331,
       "name": "活动公关礼仪/模特通告预约",
       "pain": "模卡展示、身高形象筛选、通告确认与结算",
-      "base": "Strapi + Next.js",
+      "base": "Tendenci",
       "domain_idx": 13,
       "oss": [
-        "Strapi",
-        "Next.js"
+        "Tendenci"
       ],
       "generic": [],
       "arch": "booking",
@@ -4812,10 +4695,10 @@
       "no": 332,
       "name": "媒体广告位排期与冲突检测",
       "pain": "报纸/电视/App 开屏资源位锁位与释放",
-      "base": "NocoBase + 日历",
+      "base": "pig",
       "domain_idx": 13,
       "oss": [
-        "NocoBase"
+        "pig"
       ],
       "generic": [],
       "arch": "admin",
@@ -4825,11 +4708,10 @@
       "no": 333,
       "name": "创作者灵感到成片素材库",
       "pain": "爆款拆解标签、分镜脚本库、AI 辅助改写",
-      "base": "Outline + Dify",
+      "base": "Directus",
       "domain_idx": 13,
       "oss": [
-        "Outline",
-        "Dify"
+        "Directus"
       ],
       "generic": [],
       "arch": "knowledge",
@@ -4839,11 +4721,10 @@
       "no": 334,
       "name": "客户满意度（NPS）结案回访",
       "pain": "项目结束自动发匿名问卷、低分预警给合伙人",
-      "base": "Formbricks + n8n",
+      "base": "LimeSurvey",
       "domain_idx": 13,
       "oss": [
-        "Formbricks",
-        "n8n"
+        "LimeSurvey"
       ],
       "generic": [],
       "arch": "form",
@@ -4853,10 +4734,10 @@
       "no": 335,
       "name": "印刷品（画册/礼盒）打样核价",
       "pain": "纸张/工艺/印数自动询价、色差签样留档",
-      "base": "Next.js 表单模板",
+      "base": "pig",
       "domain_idx": 13,
       "oss": [
-        "Next.js"
+        "pig"
       ],
       "generic": [
         "动态表单引擎"
@@ -4868,10 +4749,10 @@
       "no": 336,
       "name": "律所利益冲突（利冲）检索系统",
       "pain": "案源立案前全所检索原被告/关联方、合规留痕",
-      "base": "RuoYi + 全文检索",
+      "base": "Akaunting",
       "domain_idx": 14,
       "oss": [
-        "RuoYi"
+        "Akaunting"
       ],
       "generic": [
         "检索组件"
@@ -4883,11 +4764,10 @@
       "no": 337,
       "name": "诉讼案件开庭与时效提醒台",
       "pain": "举证期/上诉期/执行期倒计时、防重大执业事故",
-      "base": "NocoBase + n8n",
+      "base": "Akaunting",
       "domain_idx": 14,
       "oss": [
-        "NocoBase",
-        "n8n"
+        "Akaunting"
       ],
       "generic": [],
       "arch": "admin",
@@ -4897,10 +4777,10 @@
       "no": 338,
       "name": "律师/咨询师工时填报与账单",
       "pain": "按小时费率记录工时、一键生成英文/中文账单",
-      "base": "Directus + PDF 模板",
+      "base": "Chatwoot",
       "domain_idx": 14,
       "oss": [
-        "Directus"
+        "Chatwoot"
       ],
       "generic": [
         "PDF/单据生成"
@@ -4925,10 +4805,10 @@
       "no": 340,
       "name": "会计师事务所审计底稿进度台",
       "pain": "按科目分配审计员、三级复核状态、缺失件追踪",
-      "base": "NocoBase",
+      "base": "lamp-cloud",
       "domain_idx": 14,
       "oss": [
-        "NocoBase"
+        "lamp-cloud"
       ],
       "generic": [],
       "arch": "admin",
@@ -4938,11 +4818,10 @@
       "no": 341,
       "name": "代理记账公司客户报税状态墙",
       "pain": "几百家小微企业零申报/个税/年报进度一键监控",
-      "base": "Teable / Appsmith",
+      "base": "Actual",
       "domain_idx": 14,
       "oss": [
-        "Teable",
-        "Appsmith"
+        "Actual"
       ],
       "generic": [],
       "arch": "admin",
@@ -4952,24 +4831,23 @@
       "no": 342,
       "name": "知识产权代理专利年费监控",
       "pain": "几千件专利缴费日倒计时、自动发邮件催客户",
-      "base": "NocoBase + n8n",
+      "base": "AppFlowy",
       "domain_idx": 14,
       "oss": [
-        "NocoBase",
-        "n8n"
+        "AppFlowy"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "knowledge",
       "dir": "342-知识产权代理专利年费监控"
     },
     {
       "no": 343,
       "name": "商标近似查询与异议监控台账",
       "pain": "客户商标库、公告期异议提醒、驳回复审进度",
-      "base": "Directus",
+      "base": "eladmin",
       "domain_idx": 14,
       "oss": [
-        "Directus"
+        "eladmin"
       ],
       "generic": [],
       "arch": "admin",
@@ -4979,11 +4857,10 @@
       "no": 344,
       "name": "猎头公司候选人推荐报告生成",
       "pain": "简历解析、去敏感信息、一键生成统一格式推荐信",
-      "base": "Dify + Next.js",
+      "base": "OpenCATS",
       "domain_idx": 14,
       "oss": [
-        "Dify",
-        "Next.js"
+        "OpenCATS"
       ],
       "generic": [],
       "arch": "admin",
@@ -4993,10 +4870,10 @@
       "no": 345,
       "name": "猎头保证期（Offer）追踪与回款",
       "pain": "候选人入职满 3 个月提醒、尾款开票催收",
-      "base": "NocoBase",
+      "base": "OpenCATS",
       "domain_idx": 14,
       "oss": [
-        "NocoBase"
+        "OpenCATS"
       ],
       "generic": [],
       "arch": "admin",
@@ -5006,11 +4883,10 @@
       "no": 346,
       "name": "咨询公司项目交付物与知识库",
       "pain": "脱敏行业报告归档、按标签检索复用框架",
-      "base": "Wiki.js / Outline",
+      "base": "BookStack",
       "domain_idx": 14,
       "oss": [
-        "Wiki.js",
-        "Outline"
+        "BookStack"
       ],
       "generic": [],
       "arch": "knowledge",
@@ -5020,24 +4896,23 @@
       "no": 347,
       "name": "律所非诉尽调（DD）资料室",
       "pain": "客户按目录上传文件、律师标注缺失与审阅意见",
-      "base": "Next.js + Supabase",
+      "base": "Consul",
       "domain_idx": 14,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "Consul"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "portal",
       "dir": "347-律所非诉尽调DD资料室"
     },
     {
       "no": 348,
       "name": "破产管理人债权申报与审核",
       "pain": "债权人在线申报、管理人初审/复核、债权表导出",
-      "base": "RuoYi + 门户模板",
+      "base": "Halo",
       "domain_idx": 14,
       "oss": [
-        "RuoYi"
+        "Halo"
       ],
       "generic": [
         "门户/展示站点"
@@ -5049,23 +4924,23 @@
       "no": 349,
       "name": "税务师事务所汇算清缴资料台",
       "pain": "企业纳税调整项收集、风险点提示与报告归档",
-      "base": "NocoBase",
+      "base": "OhMyForm",
       "domain_idx": 14,
       "oss": [
-        "NocoBase"
+        "OhMyForm"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "form",
       "dir": "349-税务师事务所汇算清缴资料台"
     },
     {
       "no": 350,
       "name": "建筑造价咨询审价进度追踪",
       "pain": "送审金额/审定金额/核减率统计、绩效提成核算",
-      "base": "Directus",
+      "base": "Chatwoot",
       "domain_idx": 14,
       "oss": [
-        "Directus"
+        "Chatwoot"
       ],
       "generic": [],
       "arch": "admin",
@@ -5075,10 +4950,10 @@
       "no": 351,
       "name": "认证咨询（ISO/高新）辅导台",
       "pain": "企业体系文件准备度打分、审核老师排期",
-      "base": "NocoBase",
+      "base": "Supabase",
       "domain_idx": 14,
       "oss": [
-        "NocoBase"
+        "Supabase"
       ],
       "generic": [],
       "arch": "admin",
@@ -5088,10 +4963,10 @@
       "no": 352,
       "name": "律所案卷归档与借阅管理系统",
       "pain": "纸质卷宗编号、库房位置、调卷归还提醒",
-      "base": "Snipe-IT 改造",
+      "base": "SLiMS",
       "domain_idx": 14,
       "oss": [
-        "Snipe-IT"
+        "SLiMS"
       ],
       "generic": [],
       "arch": "admin",
@@ -5101,10 +4976,10 @@
       "no": 353,
       "name": "专业机构合伙人绩效与分润算",
       "pain": "案源提成/办案提成/公共成本分摊复杂公式",
-      "base": "Next.js 计算引擎",
+      "base": "OrangeHRM",
       "domain_idx": 14,
       "oss": [
-        "Next.js"
+        "OrangeHRM"
       ],
       "generic": [
         "公式/报价引擎"
@@ -5116,10 +4991,10 @@
       "no": 354,
       "name": "翻译公司稿件派发与术语库",
       "pain": "客户专属术语表、译员接单与字数结算",
-      "base": "Directus",
+      "base": "MediaWiki",
       "domain_idx": 14,
       "oss": [
-        "Directus"
+        "MediaWiki"
       ],
       "generic": [],
       "arch": "knowledge",
@@ -5129,10 +5004,10 @@
       "no": 355,
       "name": "评估机构（资产/房产）勘察单",
       "pain": "现场拍照、周边案例录入、自动套模板出报告",
-      "base": "Appsmith + 文档生成",
+      "base": "CMDBuild",
       "domain_idx": 14,
       "oss": [
-        "Appsmith"
+        "CMDBuild"
       ],
       "generic": [
         "PDF/单据生成"
@@ -5144,26 +5019,25 @@
       "no": 356,
       "name": "律所常年法律顾问（常法）服务台",
       "pain": "客户提交合同审核请求、年度服务小时数扣减",
-      "base": "GLPI / Next.js 门户",
+      "base": "Documenso",
       "domain_idx": 14,
       "oss": [
-        "GLPI",
-        "Next.js"
+        "Documenso"
       ],
       "generic": [
         "门户/展示站点"
       ],
-      "arch": "portal",
+      "arch": "admin",
       "dir": "356-律所常年法律顾问常法服务台"
     },
     {
       "no": 357,
       "name": "留学中介文书修改与申请进度",
       "pain": "选校清单、网申截止日提醒、文书版本对比",
-      "base": "NocoBase + 门户",
+      "base": "Halo",
       "domain_idx": 14,
       "oss": [
-        "NocoBase"
+        "Halo"
       ],
       "generic": [
         "门户/展示站点"
@@ -5175,11 +5049,10 @@
       "no": 358,
       "name": "心理/婚姻咨询机构个案记录",
       "pain": "严格权限隔离的咨询笔记、督导记录与排班",
-      "base": "Directus + Cal.com",
+      "base": "go-admin",
       "domain_idx": 14,
       "oss": [
-        "Directus",
-        "Cal.com"
+        "go-admin"
       ],
       "generic": [],
       "arch": "booking",
@@ -5189,10 +5062,10 @@
       "no": 359,
       "name": "验厂/验货（QA）机构报告台",
       "pain": "验货员现场录入缺陷数、自动生成中英文验货单",
-      "base": "Appsmith + PDF",
+      "base": "Redmine",
       "domain_idx": 14,
       "oss": [
-        "Appsmith"
+        "Redmine"
       ],
       "generic": [
         "PDF/单据生成"
@@ -5204,10 +5077,10 @@
       "no": 360,
       "name": "移民中介客户资料齐套与进度",
       "pain": "签证材料清单打卡、公证认证有效期预警",
-      "base": "NocoBase",
+      "base": "Supabase",
       "domain_idx": 14,
       "oss": [
-        "NocoBase"
+        "Supabase"
       ],
       "generic": [],
       "arch": "mobile",
@@ -5217,11 +5090,10 @@
       "no": 361,
       "name": "商业调查/背调公司核验工单",
       "pain": "学历/工作履历/诉讼核验分派、背调报告生成",
-      "base": "Flowable + NocoBase",
+      "base": "UVdesk",
       "domain_idx": 14,
       "oss": [
-        "Flowable",
-        "NocoBase"
+        "UVdesk"
       ],
       "generic": [],
       "arch": "admin",
@@ -5231,26 +5103,25 @@
       "no": 362,
       "name": "4S 店试驾车调度与合规留痕",
       "pain": "驾照拍照核验、试驾协议电子签、试驾路线记录",
-      "base": "Next.js H5 + Documenso",
+      "base": "OpenSign",
       "domain_idx": 15,
       "oss": [
-        "Next.js",
-        "Documenso"
+        "OpenSign"
       ],
       "generic": [
         "移动 H5 端"
       ],
-      "arch": "mobile",
+      "arch": "admin",
       "dir": "362-4S店试驾车调度与合规留痕"
     },
     {
       "no": 363,
       "name": "新能源车企门店展车调拨台",
       "pain": "展车配置/颜色/电池健康度追踪、跨店调拨审批",
-      "base": "NocoBase",
+      "base": "OSPOS",
       "domain_idx": 15,
       "oss": [
-        "NocoBase"
+        "OSPOS"
       ],
       "generic": [],
       "arch": "admin",
@@ -5260,10 +5131,10 @@
       "no": 364,
       "name": "汽车改装/贴膜门店工位排期",
       "pain": "贴膜/改色工位预约、施工进度拍照发车主",
-      "base": "Cal.com + H5 门户",
+      "base": "OSPOS",
       "domain_idx": 15,
       "oss": [
-        "Cal.com"
+        "OSPOS"
       ],
       "generic": [
         "门户/展示站点"
@@ -5275,11 +5146,10 @@
       "no": 365,
       "name": "二手车收车评估与整备追踪",
       "pain": "车况检测打分、整备费用归集、单车毛利测算",
-      "base": "Appsmith + NocoBase",
+      "base": "lamp-cloud",
       "domain_idx": 15,
       "oss": [
-        "Appsmith",
-        "NocoBase"
+        "lamp-cloud"
       ],
       "generic": [],
       "arch": "admin",
@@ -5289,10 +5159,10 @@
       "no": 366,
       "name": "汽车租赁公司违章处理与押金",
       "pain": "租车期间违章查询提醒、押金扣减与退还",
-      "base": "Directus",
+      "base": "lamp-cloud",
       "domain_idx": 15,
       "oss": [
-        "Directus"
+        "lamp-cloud"
       ],
       "generic": [],
       "arch": "admin",
@@ -5302,10 +5172,10 @@
       "no": 367,
       "name": "汽配城/汽配商非标退换货台",
       "pain": "错发/装车不匹配退货审核、供应商索赔核销",
-      "base": "NocoBase",
+      "base": "lamp-cloud",
       "domain_idx": 15,
       "oss": [
-        "NocoBase"
+        "lamp-cloud"
       ],
       "generic": [],
       "arch": "admin",
@@ -5315,11 +5185,10 @@
       "no": 368,
       "name": "汽车研发测试车队借用与路试",
       "pain": "工程样车借还、路试故障录入、临时牌照到期预警",
-      "base": "Snipe-IT + NocoBase",
+      "base": "lamp-cloud",
       "domain_idx": 15,
       "oss": [
-        "Snipe-IT",
-        "NocoBase"
+        "lamp-cloud"
       ],
       "generic": [],
       "arch": "admin",
@@ -5329,10 +5198,10 @@
       "no": 369,
       "name": "4S 店钣喷车间进度看板",
       "pain": "拆检/钣金/底漆/面漆/抛光节点扫码、交车预警",
-      "base": "Next.js + 车间大屏",
+      "base": "DataEase",
       "domain_idx": 15,
       "oss": [
-        "Next.js"
+        "DataEase"
       ],
       "generic": [
         "实时大屏"
@@ -5344,10 +5213,10 @@
       "no": 370,
       "name": "网约车租赁公司司机租金催缴",
       "pain": "司机周租/月租账单、逾期锁车提醒、事故定责",
-      "base": "RuoYi",
+      "base": "go-admin",
       "domain_idx": 15,
       "oss": [
-        "RuoYi"
+        "go-admin"
       ],
       "generic": [],
       "arch": "admin",
@@ -5357,10 +5226,10 @@
       "no": 371,
       "name": "汽车美容/洗车会员次卡核销",
       "pain": "定制套餐、技师提成核算、到期唤醒",
-      "base": "Next.js 轻量版",
+      "base": "CiviCRM",
       "domain_idx": 15,
       "oss": [
-        "Next.js"
+        "CiviCRM"
       ],
       "generic": [],
       "arch": "admin",
@@ -5370,24 +5239,23 @@
       "no": 372,
       "name": "汽车俱乐部/车友会自驾游报名",
       "pain": "车辆编队、手台频率分配、保险与免责协议签署",
-      "base": "Formbricks + Documenso",
+      "base": "eventyay",
       "domain_idx": 15,
       "oss": [
-        "Formbricks",
-        "Documenso"
+        "eventyay"
       ],
       "generic": [],
-      "arch": "form",
+      "arch": "admin",
       "dir": "372-汽车俱乐部-车友会自驾游报名"
     },
     {
       "no": 373,
       "name": "商用车（重卡）服务站三包索赔",
       "pain": "故障件拍照、旧件返厂追踪、主机厂索赔核销",
-      "base": "Appsmith",
+      "base": "go-admin",
       "domain_idx": 15,
       "oss": [
-        "Appsmith"
+        "go-admin"
       ],
       "generic": [],
       "arch": "admin",
@@ -5397,11 +5265,10 @@
       "no": 374,
       "name": "驾校教练车排班与约考进度",
       "pain": "学员科目二/三练车预约、教练通过率考核",
-      "base": "Cal.com + NocoBase",
+      "base": "Indico",
       "domain_idx": 15,
       "oss": [
-        "Cal.com",
-        "NocoBase"
+        "Indico"
       ],
       "generic": [],
       "arch": "booking",
@@ -5411,10 +5278,10 @@
       "no": 375,
       "name": "汽车零部件主机厂 PPAP 资料库",
       "pain": "供应商提交生产件批准资料、质量工程师审核",
-      "base": "Directus",
+      "base": "go-admin",
       "domain_idx": 15,
       "oss": [
-        "Directus"
+        "go-admin"
       ],
       "generic": [],
       "arch": "admin",
@@ -5424,10 +5291,10 @@
       "no": 376,
       "name": "电池回收/梯次利用检测台账",
       "pain": "退役电池扫码建档、容量分选、去向合规追溯",
-      "base": "RuoYi",
+      "base": "go-admin",
       "domain_idx": 15,
       "oss": [
-        "RuoYi"
+        "go-admin"
       ],
       "generic": [],
       "arch": "admin",
@@ -5437,54 +5304,52 @@
       "no": 377,
       "name": "停车场设备巡检与异常放行审",
       "pain": "抬杆异常拍照、免费放行原因复核、防跑冒滴漏",
-      "base": "Appsmith",
+      "base": "Zabbix",
       "domain_idx": 15,
       "oss": [
-        "Appsmith"
+        "Zabbix"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "377-停车场设备巡检与异常放行审"
     },
     {
       "no": 378,
       "name": "拖车/道路救援调度与核销单",
       "pain": "救援里程核对、现场照片留证、保险公司结算",
-      "base": "Next.js H5 + 地图",
+      "base": "Apache Airflow",
       "domain_idx": 15,
       "oss": [
-        "Next.js"
+        "Apache Airflow"
       ],
       "generic": [
         "移动 H5 端",
         "地图组件"
       ],
-      "arch": "mobile",
+      "arch": "admin",
       "dir": "378-拖车-道路救援调度与核销单"
     },
     {
       "no": 379,
       "name": "房车租赁交接验车单",
       "pain": "水电/燃气/厨具 50 项清单核对、电子签确认",
-      "base": "Formbricks + Documenso",
+      "base": "DocuSeal",
       "domain_idx": 15,
       "oss": [
-        "Formbricks",
-        "Documenso"
+        "DocuSeal"
       ],
       "generic": [],
-      "arch": "form",
+      "arch": "admin",
       "dir": "379-房车租赁交接验车单"
     },
     {
       "no": 380,
       "name": "汽车媒体/评测机构试驾车档期",
       "pain": "厂商媒体车借还日历、违章/油费/损伤交接",
-      "base": "Cal.com + Directus",
+      "base": "Indico",
       "domain_idx": 15,
       "oss": [
-        "Cal.com",
-        "Directus"
+        "Indico"
       ],
       "generic": [],
       "arch": "booking",
@@ -5494,10 +5359,10 @@
       "no": 381,
       "name": "4S 店金融按揭与保险返佣台",
       "pain": "银行/保司返点政策多变、销售顾问提成核算",
-      "base": "NocoBase",
+      "base": "SuiteCRM",
       "domain_idx": 15,
       "oss": [
-        "NocoBase"
+        "SuiteCRM"
       ],
       "generic": [],
       "arch": "admin",
@@ -5507,10 +5372,10 @@
       "no": 382,
       "name": "汽车检测站（年检）预约与引流",
       "pain": "分时段预约免排队、环保/安检复检提醒",
-      "base": "Cal.com",
+      "base": "ABP Framework",
       "domain_idx": 15,
       "oss": [
-        "Cal.com"
+        "ABP Framework"
       ],
       "generic": [],
       "arch": "booking",
@@ -5520,10 +5385,10 @@
       "no": 383,
       "name": "两轮电动车换电柜运维工单",
       "pain": "电池异常/柜门卡死派单、巡检换电",
-      "base": "Appsmith",
+      "base": "GLPI",
       "domain_idx": 15,
       "oss": [
-        "Appsmith"
+        "GLPI"
       ],
       "generic": [],
       "arch": "admin",
@@ -5533,10 +5398,10 @@
       "no": 384,
       "name": "汽车报废拆解企业车辆进场台",
       "pain": "车主证件核验、五大总成拆解拍照、补贴申领",
-      "base": "RuoYi",
+      "base": "Gin-Vue-Admin",
       "domain_idx": 15,
       "oss": [
-        "RuoYi"
+        "Gin-Vue-Admin"
       ],
       "generic": [],
       "arch": "admin",
@@ -5546,10 +5411,10 @@
       "no": 385,
       "name": "车联网/智驾路测数据采集排班",
       "pain": "测试员/安全员排班、采集路线覆盖率看板",
-      "base": "NocoBase + 地图",
+      "base": "Focalboard",
       "domain_idx": 15,
       "oss": [
-        "NocoBase"
+        "Focalboard"
       ],
       "generic": [
         "地图组件"
@@ -5561,10 +5426,10 @@
       "no": 386,
       "name": "轮胎翻新/大车队轮胎全周期",
       "pain": "轮胎编号追踪、换位/修补/磨耗深度记录",
-      "base": "Directus",
+      "base": "Gin-Vue-Admin",
       "domain_idx": 15,
       "oss": [
-        "Directus"
+        "Gin-Vue-Admin"
       ],
       "generic": [],
       "arch": "admin",
@@ -5574,10 +5439,10 @@
       "no": 387,
       "name": "汽车音响/越野改装方案报价单",
       "pain": "配件组合推荐、工时费核算、客户确认单",
-      "base": "Next.js CPQ 模板",
+      "base": "Twenty",
       "domain_idx": 15,
       "oss": [
-        "Next.js"
+        "Twenty"
       ],
       "generic": [
         "公式/报价引擎"
@@ -5589,38 +5454,38 @@
       "no": 388,
       "name": "生物样本库（Biobank）冻存盒图",
       "pain": "-80℃ 冰箱/液氮罐架位可视化、样本出入库",
-      "base": "Next.js + 网格交互模板",
+      "base": "Apache ECharts",
       "domain_idx": 16,
       "oss": [
-        "Next.js"
+        "Apache ECharts"
       ],
       "generic": [
         "平面图/网格交互"
       ],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "388-生物样本库Biobank冻存盒图"
     },
     {
       "no": 389,
       "name": "实验室试剂与耗材效期管理",
       "pain": "抗体/酶/培养基库存预警、开瓶效期追踪",
-      "base": "NocoBase",
+      "base": "eLabFTW",
       "domain_idx": 16,
       "oss": [
-        "NocoBase"
+        "eLabFTW"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "knowledge",
       "dir": "389-实验室试剂与耗材效期管理"
     },
     {
       "no": 390,
       "name": "实验动物房笼位与繁殖台账",
       "pain": "小鼠品系/基因型/出生日期记录、笼位费核算",
-      "base": "Directus",
+      "base": "OpenClinica",
       "domain_idx": 16,
       "oss": [
-        "Directus"
+        "OpenClinica"
       ],
       "generic": [],
       "arch": "admin",
@@ -5630,11 +5495,10 @@
       "no": 391,
       "name": "临床试验（CRA）监查访视报告",
       "pain": "中心访视打卡、问题清单（Action Items）闭环",
-      "base": "NocoBase + Flowable",
+      "base": "OpenClinica",
       "domain_idx": 16,
       "oss": [
-        "NocoBase",
-        "Flowable"
+        "OpenClinica"
       ],
       "generic": [],
       "arch": "mobile",
@@ -5644,11 +5508,10 @@
       "no": 392,
       "name": "临床试验受试者招募筛选门户",
       "pain": "纳排标准问卷初筛、自动分配至最近研究中心",
-      "base": "Formbricks + Next.js",
+      "base": "OpenClinica",
       "domain_idx": 16,
       "oss": [
-        "Formbricks",
-        "Next.js"
+        "OpenClinica"
       ],
       "generic": [],
       "arch": "portal",
@@ -5658,11 +5521,10 @@
       "no": 393,
       "name": "药企学术会议（卫星会）合规审",
       "pain": "讲者劳务费标准校验、签到表核验、防商业贿赂",
-      "base": "Flowable + RuoYi",
+      "base": "OpenProject",
       "domain_idx": 16,
       "oss": [
-        "Flowable",
-        "RuoYi"
+        "OpenProject"
       ],
       "generic": [],
       "arch": "admin",
@@ -5672,10 +5534,10 @@
       "no": 394,
       "name": "临床试验药物（IMP）温控交接",
       "pain": "冷链运输温度曲线上传、超温偏差（Deviation）处理",
-      "base": "Appsmith",
+      "base": "Mattermost",
       "domain_idx": 16,
       "oss": [
-        "Appsmith"
+        "Mattermost"
       ],
       "generic": [],
       "arch": "dashboard",
@@ -5685,11 +5547,10 @@
       "no": 395,
       "name": "药企 GMP 培训与 SOP 签收台",
       "pain": "新版 SOP 发布、员工强制阅读考试与电子签",
-      "base": "Moodle + Documenso",
+      "base": "Moodle",
       "domain_idx": 16,
       "oss": [
-        "Moodle",
-        "Documenso"
+        "Moodle"
       ],
       "generic": [],
       "arch": "form",
@@ -5699,24 +5560,23 @@
       "no": 396,
       "name": "药物警戒（PV）不良反应收集",
       "pain": "病例报告录入、24 小时上报时限倒计时",
-      "base": "Formbricks + n8n",
+      "base": "Gin-Vue-Admin",
       "domain_idx": 16,
       "oss": [
-        "Formbricks",
-        "n8n"
+        "Gin-Vue-Admin"
       ],
       "generic": [],
-      "arch": "form",
+      "arch": "admin",
       "dir": "396-药物警戒PV不良反应收集"
     },
     {
       "no": 397,
       "name": "医疗器械注册证与检测进度台",
       "pain": "型检/临床/发补/取证全周期节点与资料归档",
-      "base": "NocoBase",
+      "base": "RuoYi-Cloud",
       "domain_idx": 16,
       "oss": [
-        "NocoBase"
+        "RuoYi-Cloud"
       ],
       "generic": [],
       "arch": "admin",
@@ -5726,11 +5586,10 @@
       "no": 398,
       "name": "实验室电子实验记录本（ELN）",
       "pain": "轻量级实验步骤模板、数据附件归档、防篡改",
-      "base": "Outline / Directus",
+      "base": "eLabFTW",
       "domain_idx": 16,
       "oss": [
-        "Outline",
-        "Directus"
+        "eLabFTW"
       ],
       "generic": [],
       "arch": "knowledge",
@@ -5740,23 +5599,23 @@
       "no": 399,
       "name": "药企质量偏差与 CAPA 纠正台",
       "pain": "偏差分级、根因调查、预防措施到期提醒",
-      "base": "Flowable",
+      "base": "LimeSurvey",
       "domain_idx": 16,
       "oss": [
-        "Flowable"
+        "LimeSurvey"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "form",
       "dir": "399-药企质量偏差与CAPA纠正台"
     },
     {
       "no": 400,
       "name": "医疗器械 UDI 赋码与标签管理",
       "pain": "按药监局规则生成 UDI 条码、包装标签审核",
-      "base": "Next.js + 条码模板",
+      "base": "RuoYi-Cloud",
       "domain_idx": 16,
       "oss": [
-        "Next.js"
+        "RuoYi-Cloud"
       ],
       "generic": [
         "条码组件"
@@ -5768,11 +5627,10 @@
       "no": 401,
       "name": "药企临床试验中心（Site）筛选库",
       "pain": "全国医院科室床位数、伦理周期、历史入组率",
-      "base": "Teable / NocoBase",
+      "base": "Open Hospital",
       "domain_idx": 16,
       "oss": [
-        "Teable",
-        "NocoBase"
+        "Open Hospital"
       ],
       "generic": [],
       "arch": "admin",
@@ -5782,11 +5640,10 @@
       "no": 402,
       "name": "生物制药洁净室环境监测台账",
       "pain": "尘埃粒子/浮游菌定时录入、警戒限/行动限告警",
-      "base": "Directus + Metabase",
+      "base": "Sentry",
       "domain_idx": 16,
       "oss": [
-        "Directus",
-        "Metabase"
+        "Sentry"
       ],
       "generic": [],
       "arch": "dashboard",
@@ -5796,10 +5653,10 @@
       "no": 403,
       "name": "药企研发化合物/菌种保藏库",
       "pain": "化合物结构式/编号检索、领用审批",
-      "base": "NocoBase",
+      "base": "Camunda",
       "domain_idx": 16,
       "oss": [
-        "NocoBase"
+        "Camunda"
       ],
       "generic": [],
       "arch": "admin",
@@ -5809,10 +5666,10 @@
       "no": 404,
       "name": "医药代表学术拜访资料分发库",
       "pain": "仅限合规审核通过的 PPT/文献、禁止随意修改",
-      "base": "Strapi + 权限门户",
+      "base": "Halo",
       "domain_idx": 16,
       "oss": [
-        "Strapi"
+        "Halo"
       ],
       "generic": [
         "门户/展示站点"
@@ -5824,10 +5681,10 @@
       "no": 405,
       "name": "临床试验受试者交通补贴发放",
       "pain": "访视核销、补贴金额审核、银行卡信息加密核对",
-      "base": "RuoYi",
+      "base": "RuoYi-Cloud",
       "domain_idx": 16,
       "oss": [
-        "RuoYi"
+        "RuoYi-Cloud"
       ],
       "generic": [],
       "arch": "admin",
@@ -5837,10 +5694,10 @@
       "no": 406,
       "name": "CRO 项目里程碑与开票追踪",
       "pain": "首例入组/锁库/总结报告节点触发财务开票",
-      "base": "NocoBase",
+      "base": "Leantime",
       "domain_idx": 16,
       "oss": [
-        "NocoBase"
+        "Leantime"
       ],
       "generic": [],
       "arch": "admin",
@@ -5850,25 +5707,23 @@
       "no": 407,
       "name": "医疗器械售后装机与临床培训",
       "pain": "设备装机验收单、医院操作人员培训签到留档",
-      "base": "Appsmith + Documenso",
+      "base": "Forma LMS",
       "domain_idx": 16,
       "oss": [
-        "Appsmith",
-        "Documenso"
+        "Forma LMS"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "form",
       "dir": "407-医疗器械售后装机与临床培训"
     },
     {
       "no": 408,
       "name": "基因测序仪上机排班与生信队列",
       "pain": "测序芯片凑单、上机排期、下机数据交付通知",
-      "base": "Cal.com + NocoBase",
+      "base": "n8n",
       "domain_idx": 16,
       "oss": [
-        "Cal.com",
-        "NocoBase"
+        "n8n"
       ],
       "generic": [],
       "arch": "booking",
@@ -5878,11 +5733,10 @@
       "no": 409,
       "name": "药企稳定性考察箱取样提醒",
       "pain": "3/6/9/12/24 个月留样取样日历、防漏检",
-      "base": "NocoBase + n8n",
+      "base": "RuoYi-Cloud",
       "domain_idx": 16,
       "oss": [
-        "NocoBase",
-        "n8n"
+        "RuoYi-Cloud"
       ],
       "generic": [],
       "arch": "admin",
@@ -5892,10 +5746,10 @@
       "no": 410,
       "name": "药企供应链审计（QA）整改追踪",
       "pain": "原料药/包材供应商现场审计缺陷项整改闭环",
-      "base": "Flowable",
+      "base": "Redmine",
       "domain_idx": 16,
       "oss": [
-        "Flowable"
+        "Redmine"
       ],
       "generic": [],
       "arch": "admin",
@@ -5905,37 +5759,36 @@
       "no": 411,
       "name": "医学事务部（MSL）专家洞察库",
       "pain": "收集 KOL 对新药的临床反馈、按疾病领域归类",
-      "base": "Directus",
+      "base": "Formbricks",
       "domain_idx": 16,
       "oss": [
-        "Directus"
+        "Formbricks"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "form",
       "dir": "411-医学事务部MSL专家洞察库"
     },
     {
       "no": 412,
       "name": "化妆品功效测试志愿者招募台",
       "pain": "肤质筛选、回访仪器测试排期、报酬核销",
-      "base": "Formbricks + Cal.com",
+      "base": "RuoYi-Cloud",
       "domain_idx": 16,
       "oss": [
-        "Formbricks",
-        "Cal.com"
+        "RuoYi-Cloud"
       ],
       "generic": [],
-      "arch": "booking",
+      "arch": "admin",
       "dir": "412-化妆品功效测试志愿者招募台"
     },
     {
       "no": 413,
       "name": "游戏版本发版检查清单（Checklist）",
       "pain": "策划/美术/程序/运维发版前逐项签核、防线上事故",
-      "base": "Next.js + 审批流",
+      "base": "Appsmith",
       "domain_idx": 17,
       "oss": [
-        "Next.js"
+        "Appsmith"
       ],
       "generic": [],
       "arch": "admin",
@@ -5945,10 +5798,10 @@
       "no": 414,
       "name": "游戏测试机（真机）借用管理",
       "pain": "几百台安卓/iOS 测试机扫码借还、系统版本标注",
-      "base": "Snipe-IT 改造",
+      "base": "Budibase",
       "domain_idx": 17,
       "oss": [
-        "Snipe-IT"
+        "Budibase"
       ],
       "generic": [],
       "arch": "admin",
@@ -5958,10 +5811,10 @@
       "no": 415,
       "name": "SaaS 客户私有化部署台账",
       "pain": "记录各客户版本号、License 到期日、专属补丁",
-      "base": "NocoBase",
+      "base": "ToolJet",
       "domain_idx": 17,
       "oss": [
-        "NocoBase"
+        "ToolJet"
       ],
       "generic": [],
       "arch": "admin",
@@ -5971,11 +5824,10 @@
       "no": 416,
       "name": "研发云资源（GPU/服务器）申请",
       "pain": "按项目组审批算力额度、闲置机器自动回收提醒",
-      "base": "Appsmith + n8n",
+      "base": "Appsmith",
       "domain_idx": 17,
       "oss": [
-        "Appsmith",
-        "n8n"
+        "Appsmith"
       ],
       "generic": [],
       "arch": "admin",
@@ -5985,10 +5837,10 @@
       "no": 417,
       "name": "游戏外包美术资产验收与结算",
       "pain": "原画/3D 模型/动作交付审阅、按件核价与结算",
-      "base": "Directus",
+      "base": "Budibase",
       "domain_idx": 17,
       "oss": [
-        "Directus"
+        "Budibase"
       ],
       "generic": [],
       "arch": "admin",
@@ -5998,10 +5850,10 @@
       "no": 418,
       "name": "内部开源组件与三方库合规库",
       "pain": "排查 GPL 等传染性协议、漏洞版本预警",
-      "base": "NocoBase",
+      "base": "ToolJet",
       "domain_idx": 17,
       "oss": [
-        "NocoBase"
+        "ToolJet"
       ],
       "generic": [],
       "arch": "admin",
@@ -6011,11 +5863,10 @@
       "no": 419,
       "name": "客户工单升级与产研排期池",
       "pain": "客服收集客户吐槽、关联需求池、自动同步进展",
-      "base": "Plane / GLPI",
+      "base": "osTicket",
       "domain_idx": 17,
       "oss": [
-        "Plane",
-        "GLPI"
+        "osTicket"
       ],
       "generic": [],
       "arch": "admin",
@@ -6025,25 +5876,23 @@
       "no": 420,
       "name": "线上故障复盘（Postmortem）库",
       "pain": "故障定级、时间线、Action Item 整改追踪",
-      "base": "Wiki.js + NocoBase",
+      "base": "Appsmith",
       "domain_idx": 17,
       "oss": [
-        "Wiki.js",
-        "NocoBase"
+        "Appsmith"
       ],
       "generic": [],
-      "arch": "knowledge",
+      "arch": "admin",
       "dir": "420-线上故障复盘Postmortem库"
     },
     {
       "no": 421,
       "name": "数据权限与敏感表查询审批",
       "pain": "临时申请查生产库脱敏数据、到期自动收回",
-      "base": "Flowable + Appsmith",
+      "base": "RuoYi-Vue-Plus",
       "domain_idx": 17,
       "oss": [
-        "Flowable",
-        "Appsmith"
+        "RuoYi-Vue-Plus"
       ],
       "generic": [],
       "arch": "admin",
@@ -6053,25 +5902,23 @@
       "no": 422,
       "name": "软件产品多语言（i18n）翻译台",
       "pain": "词条增量同步、AI 预翻译、母语校对与导出 JSON",
-      "base": "Next.js + Dify",
+      "base": "Docusaurus",
       "domain_idx": 17,
       "oss": [
-        "Next.js",
-        "Dify"
+        "Docusaurus"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "portal",
       "dir": "422-软件产品多语言i18n翻译台"
     },
     {
       "no": 423,
       "name": "游戏社区玩家反馈与 Bug 悬赏",
       "pain": "玩家提交 Bug 录屏、核实后自动发游戏内礼包码",
-      "base": "Next.js + Supabase",
+      "base": "NodeBB",
       "domain_idx": 17,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "NodeBB"
       ],
       "generic": [],
       "arch": "portal",
@@ -6081,26 +5928,25 @@
       "no": 424,
       "name": "企业内部 AI Prompt 与 Agent 市集",
       "pain": "各部门沉淀好用的提示词与工作流、内部共享",
-      "base": "Dify + 门户模板",
+      "base": "Budibase",
       "domain_idx": 17,
       "oss": [
-        "Dify"
+        "Budibase"
       ],
       "generic": [
         "门户/展示站点"
       ],
-      "arch": "portal",
+      "arch": "admin",
       "dir": "424-企业内部AIPrompt与Agent市集"
     },
     {
       "no": 425,
       "name": "研发效能与 DORA 指标看板",
       "pain": "聚合 Git/Jira 数据、展示发布频率与故障恢复率",
-      "base": "Metabase / Superset",
+      "base": "Grafana",
       "domain_idx": 17,
       "oss": [
-        "Metabase",
-        "Apache Superset"
+        "Grafana"
       ],
       "generic": [],
       "arch": "dashboard",
@@ -6110,24 +5956,23 @@
       "no": 426,
       "name": "客户成功（CSM）健康度预警台",
       "pain": "监控大客户登录频次/功能使用率、续费风险告警",
-      "base": "NocoBase + n8n",
+      "base": "Sentry",
       "domain_idx": 17,
       "oss": [
-        "NocoBase",
-        "n8n"
+        "Sentry"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "426-客户成功CSM健康度预警台"
     },
     {
       "no": 427,
       "name": "游戏本地化（LQA）截图标注台",
       "pain": "测试员传界面爆框/错译截图、直接关联研发修复",
-      "base": "Appsmith",
+      "base": "ToolJet",
       "domain_idx": 17,
       "oss": [
-        "Appsmith"
+        "ToolJet"
       ],
       "generic": [],
       "arch": "admin",
@@ -6137,11 +5982,10 @@
       "no": 428,
       "name": "内部域名、SSL 证书与账号台账",
       "pain": "几百个域名/第三方 API Key 到期自动提醒续费",
-      "base": "Directus + n8n",
+      "base": "Appsmith",
       "domain_idx": 17,
       "oss": [
-        "Directus",
-        "n8n"
+        "Appsmith"
       ],
       "generic": [],
       "arch": "admin",
@@ -6151,10 +5995,10 @@
       "no": 429,
       "name": "软件渠道代理商报备与保护台",
       "pain": "防止代理商撞单、商机报备审核与有效期倒计时",
-      "base": "NocoBase",
+      "base": "Budibase",
       "domain_idx": 17,
       "oss": [
-        "NocoBase"
+        "Budibase"
       ],
       "generic": [],
       "arch": "admin",
@@ -6164,24 +6008,23 @@
       "no": 430,
       "name": "内部技术分享与沙龙报名系统",
       "pain": "讲师投稿、员工报名、录屏与 PPT 归档",
-      "base": "Strapi + Next.js",
+      "base": "Attendize",
       "domain_idx": 17,
       "oss": [
-        "Strapi",
-        "Next.js"
+        "Attendize"
       ],
       "generic": [],
-      "arch": "portal",
+      "arch": "admin",
       "dir": "430-内部技术分享与沙龙报名系统"
     },
     {
       "no": 431,
       "name": "产品灰度发布与白名单配置台",
       "pain": "运营手动增删灰度用户 ID、开关控制与操作日志",
-      "base": "Appsmith",
+      "base": "Admidio",
       "domain_idx": 17,
       "oss": [
-        "Appsmith"
+        "Admidio"
       ],
       "generic": [],
       "arch": "admin",
@@ -6191,26 +6034,23 @@
       "no": 432,
       "name": "竞品动态与发版日志追踪墙",
       "pain": "自动抓取竞品更新日志/定价变更、AI 生成周报",
-      "base": "n8n + Dify + Next.js",
+      "base": "Sentry",
       "domain_idx": 17,
       "oss": [
-        "n8n",
-        "Dify",
-        "Next.js"
+        "Sentry"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "432-竞品动态与发版日志追踪墙"
     },
     {
       "no": 433,
       "name": "程序员面试题库与笔试阅卷台",
       "pain": "内部定制业务场景题、面试官评分表汇总",
-      "base": "Formbricks + Directus",
+      "base": "TCExam",
       "domain_idx": 17,
       "oss": [
-        "Formbricks",
-        "Directus"
+        "TCExam"
       ],
       "generic": [],
       "arch": "form",
@@ -6220,10 +6060,10 @@
       "no": 434,
       "name": "软件著作权与专利交底书管理",
       "pain": "研发提交技术交底、代理所进度、奖金发放",
-      "base": "NocoBase",
+      "base": "ToolJet",
       "domain_idx": 17,
       "oss": [
-        "NocoBase"
+        "ToolJet"
       ],
       "generic": [],
       "arch": "admin",
@@ -6233,10 +6073,10 @@
       "no": 435,
       "name": "游戏合服/开服计划与公告台",
       "pain": "定时发布停服公告、补偿邮件配置审核",
-      "base": "Appsmith",
+      "base": "o2oa",
       "domain_idx": 17,
       "oss": [
-        "Appsmith"
+        "o2oa"
       ],
       "generic": [],
       "arch": "admin",
@@ -6246,11 +6086,10 @@
       "no": 436,
       "name": "内部 Design System 组件规范站",
       "pain": "设计规范、图标库、品牌色值下载门户",
-      "base": "Strapi / Next.js",
+      "base": "VuePress",
       "domain_idx": 17,
       "oss": [
-        "Strapi",
-        "Next.js"
+        "VuePress"
       ],
       "generic": [],
       "arch": "portal",
@@ -6260,10 +6099,10 @@
       "no": 437,
       "name": "客户 POC（概念验证）进度管理",
       "pain": "售前定制需求记录、测试环境到期清理提醒",
-      "base": "NocoBase",
+      "base": "Krayin",
       "domain_idx": 17,
       "oss": [
-        "NocoBase"
+        "Krayin"
       ],
       "generic": [],
       "arch": "admin",
@@ -6273,11 +6112,10 @@
       "no": 438,
       "name": "安全漏洞赏金（SRC）内部响应台",
       "pain": "白帽子提交漏洞、安全团队定级定损与发奖金",
-      "base": "Next.js + Supabase",
+      "base": "Appsmith",
       "domain_idx": 17,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "Appsmith"
       ],
       "generic": [],
       "arch": "admin",
@@ -6287,10 +6125,10 @@
       "no": 439,
       "name": "外贸报价与多币种利润测算器",
       "pain": "汇率波动、退税率、海运费、FOB/CIF 自动换算",
-      "base": "Next.js 计算引擎",
+      "base": "PrestaShop",
       "domain_idx": 18,
       "oss": [
-        "Next.js"
+        "PrestaShop"
       ],
       "generic": [
         "公式/报价引擎"
@@ -6302,26 +6140,25 @@
       "no": 440,
       "name": "广交会/海外展现场名片与询盘",
       "pain": "扫码录客户、拍展品图关联、展后一键发跟进信",
-      "base": "Next.js H5 + Dify",
+      "base": "Twenty",
       "domain_idx": 18,
       "oss": [
-        "Next.js",
-        "Dify"
+        "Twenty"
       ],
       "generic": [
         "移动 H5 端"
       ],
-      "arch": "mobile",
+      "arch": "admin",
       "dir": "440-广交会-海外展现场名片与询盘"
     },
     {
       "no": 441,
       "name": "外贸单证（箱单/发票/产地证）生成",
       "pain": "录入一次订单信息、自动套打多套报关/清关单据",
-      "base": "NocoBase + PDF 模板",
+      "base": "Dolibarr",
       "domain_idx": 18,
       "oss": [
-        "NocoBase"
+        "Dolibarr"
       ],
       "generic": [
         "PDF/单据生成"
@@ -6333,11 +6170,10 @@
       "no": 442,
       "name": "跨境电商亚马逊/独立站选品库",
       "pain": "竞品数据/毛利测算/专利排查、老板审批立项",
-      "base": "Teable / NocoBase",
+      "base": "Fecmall",
       "domain_idx": 18,
       "oss": [
-        "Teable",
-        "NocoBase"
+        "Fecmall"
       ],
       "generic": [],
       "arch": "admin",
@@ -6347,10 +6183,10 @@
       "no": 443,
       "name": "跨境电商海外仓头程补货计算",
       "pain": "结合海运时效/日销/安全库存、自动算补货量",
-      "base": "Next.js 计算模板",
+      "base": "PrestaShop",
       "domain_idx": 18,
       "oss": [
-        "Next.js"
+        "PrestaShop"
       ],
       "generic": [
         "公式/报价引擎"
@@ -6362,24 +6198,23 @@
       "no": 444,
       "name": "外贸信用证（L/C）审单核对表",
       "pain": "逐条核对不符点、交单期倒计时、防银行拒付",
-      "base": "Formbricks + NocoBase",
+      "base": "Fecmall",
       "domain_idx": 18,
       "oss": [
-        "Formbricks",
-        "NocoBase"
+        "Fecmall"
       ],
       "generic": [],
-      "arch": "form",
+      "arch": "admin",
       "dir": "444-外贸信用证L-C审单核对表"
     },
     {
       "no": 445,
       "name": "海外红人（Influencer）建联与寄样",
       "pain": "批量跟进邮件、寄样物流追踪、佣金/固定费结算",
-      "base": "NocoBase",
+      "base": "listmonk",
       "domain_idx": 18,
       "oss": [
-        "NocoBase"
+        "listmonk"
       ],
       "generic": [],
       "arch": "admin",
@@ -6389,11 +6224,10 @@
       "no": 446,
       "name": "跨境独立站售后工单与补发台",
       "pain": "英语/小语种工单 AI 辅助回复、海外仓补发审核",
-      "base": "Appsmith + Dify",
+      "base": "FreeScout",
       "domain_idx": 18,
       "oss": [
-        "Appsmith",
-        "Dify"
+        "FreeScout"
       ],
       "generic": [],
       "arch": "admin",
@@ -6403,11 +6237,10 @@
       "no": 447,
       "name": "外贸验货预约与质检报告库",
       "pain": "客户指定第三方验货排期、验货问题整改留档",
-      "base": "Cal.com + Directus",
+      "base": "Krayin",
       "domain_idx": 18,
       "oss": [
-        "Cal.com",
-        "Directus"
+        "Krayin"
       ],
       "generic": [],
       "arch": "booking",
@@ -6417,24 +6250,23 @@
       "no": 448,
       "name": "跨境电商多店铺资金与汇率台",
       "pain": "汇总各收款工具余额、结汇汇率损益核算",
-      "base": "Directus + Metabase",
+      "base": "PrestaShop",
       "domain_idx": 18,
       "oss": [
-        "Directus",
-        "Metabase"
+        "PrestaShop"
       ],
       "generic": [],
-      "arch": "dashboard",
+      "arch": "admin",
       "dir": "448-跨境电商多店铺资金与汇率台"
     },
     {
       "no": 449,
       "name": "出口退税单证备案齐套检查",
       "pain": "报关单/进项发票/提单/收汇水单四单比对",
-      "base": "NocoBase",
+      "base": "Dolibarr",
       "domain_idx": 18,
       "oss": [
-        "NocoBase"
+        "Dolibarr"
       ],
       "generic": [],
       "arch": "admin",
@@ -6444,11 +6276,10 @@
       "no": 450,
       "name": "外贸样品间管理与寄样收费",
       "pain": "样品扫码借出、DHL/FedEx 到付账号核对",
-      "base": "Snipe-IT + NocoBase",
+      "base": "ABP Framework",
       "domain_idx": 18,
       "oss": [
-        "Snipe-IT",
-        "NocoBase"
+        "ABP Framework"
       ],
       "generic": [],
       "arch": "admin",
@@ -6458,11 +6289,10 @@
       "no": 451,
       "name": "跨境电商侵权（TRO）风险自查",
       "pain": "关键词/外观专利库比对、上架前合规审核",
-      "base": "Dify + Next.js",
+      "base": "Solidus",
       "domain_idx": 18,
       "oss": [
-        "Dify",
-        "Next.js"
+        "Solidus"
       ],
       "generic": [],
       "arch": "admin",
@@ -6472,24 +6302,23 @@
       "no": 452,
       "name": "跨境物流货代比价与时效复盘",
       "pain": "美森/以星/空派不同渠道报价对比、实际妥投复盘",
-      "base": "NocoBase + Metabase",
+      "base": "ABP Framework",
       "domain_idx": 18,
       "oss": [
-        "NocoBase",
-        "Metabase"
+        "ABP Framework"
       ],
       "generic": [],
-      "arch": "dashboard",
+      "arch": "admin",
       "dir": "452-跨境物流货代比价与时效复盘"
     },
     {
       "no": 453,
       "name": "外贸客户分级与公海回收规则",
       "pain": "长期未跟进客户自动掉公海、撞单查重",
-      "base": "RuoYi 轻量 CRM",
+      "base": "Twenty",
       "domain_idx": 18,
       "oss": [
-        "RuoYi"
+        "Twenty"
       ],
       "generic": [],
       "arch": "admin",
@@ -6499,10 +6328,10 @@
       "no": 454,
       "name": "出口产品认证（CE/FCC/UL）台账",
       "pain": "各国认证证书归档、型号关联、年费提醒",
-      "base": "Directus",
+      "base": "Supabase",
       "domain_idx": 18,
       "oss": [
-        "Directus"
+        "Supabase"
       ],
       "generic": [],
       "arch": "admin",
@@ -6512,11 +6341,10 @@
       "no": 455,
       "name": "跨境电商测评与明信片返现台",
       "pain": "买家扫码核验订单号、PayPal 返现审核防刷",
-      "base": "Next.js + Supabase",
+      "base": "Sylius",
       "domain_idx": 18,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "Sylius"
       ],
       "generic": [],
       "arch": "form",
@@ -6526,10 +6354,10 @@
       "no": 456,
       "name": "外贸工厂大货产前样确认门户",
       "pain": "在线发产前样高清图/细节视频给海外买家签字",
-      "base": "Strapi + 门户模板",
+      "base": "WordPress",
       "domain_idx": 18,
       "oss": [
-        "Strapi"
+        "WordPress"
       ],
       "generic": [
         "门户/展示站点"
@@ -6541,10 +6369,10 @@
       "no": 457,
       "name": "跨境社媒（TikTok/IG）矩阵账号库",
       "pain": "几百个海外账号/手机/IP/代理对应关系台账",
-      "base": "NocoBase",
+      "base": "ABP Framework",
       "domain_idx": 18,
       "oss": [
-        "NocoBase"
+        "ABP Framework"
       ],
       "generic": [],
       "arch": "admin",
@@ -6554,10 +6382,10 @@
       "no": 458,
       "name": "跨境独立站促销活动日历",
       "pain": "黑五/网一/圣诞等海外节日倒计时与物料准备",
-      "base": "Teable",
+      "base": "alf.io",
       "domain_idx": 18,
       "oss": [
-        "Teable"
+        "alf.io"
       ],
       "generic": [],
       "arch": "admin",
@@ -6567,11 +6395,10 @@
       "no": 459,
       "name": "外贸海运订舱与截单提醒看板",
       "pain": "截港/截关/截 VGM 时间节点红绿灯预警",
-      "base": "NocoBase + n8n",
+      "base": "Kanboard",
       "domain_idx": 18,
       "oss": [
-        "NocoBase",
-        "n8n"
+        "Kanboard"
       ],
       "generic": [],
       "arch": "dashboard",
@@ -6581,10 +6408,10 @@
       "no": 460,
       "name": "进口贸易商清关与中文标签库",
       "pain": "进口食品/美妆中文背标审核与印刷管理",
-      "base": "Directus",
+      "base": "ABP Framework",
       "domain_idx": 18,
       "oss": [
-        "Directus"
+        "ABP Framework"
       ],
       "generic": [],
       "arch": "admin",
@@ -6594,10 +6421,10 @@
       "no": 461,
       "name": "跨境电商滞销库存清理决策台",
       "pain": "核算弃置费 vs 移仓费 vs 清仓价、辅助决策",
-      "base": "Next.js 计算器",
+      "base": "Solidus",
       "domain_idx": 18,
       "oss": [
-        "Next.js"
+        "Solidus"
       ],
       "generic": [
         "公式/报价引擎"
@@ -6609,10 +6436,10 @@
       "no": 462,
       "name": "外贸业务员提成与回款核销表",
       "pain": "按实际收汇金额与利润率核算阶梯提成",
-      "base": "RuoYi",
+      "base": "eladmin",
       "domain_idx": 18,
       "oss": [
-        "RuoYi"
+        "eladmin"
       ],
       "generic": [],
       "arch": "admin",
@@ -6622,10 +6449,10 @@
       "no": 463,
       "name": "海外展会搭建与展品回运追踪",
       "pain": "ATA 单证册管理、展品装箱清单与回运核对",
-      "base": "NocoBase",
+      "base": "eladmin",
       "domain_idx": 18,
       "oss": [
-        "NocoBase"
+        "eladmin"
       ],
       "generic": [],
       "arch": "admin",
@@ -6635,10 +6462,10 @@
       "no": 464,
       "name": "多语种产品目录（Catalog）生成",
       "pain": "勾选产品自动生成英/西/阿/俄语 PDF 电子画册",
-      "base": "Next.js + PDF 模板",
+      "base": "eladmin",
       "domain_idx": 18,
       "oss": [
-        "Next.js"
+        "eladmin"
       ],
       "generic": [
         "PDF/单据生成"
@@ -6650,26 +6477,25 @@
       "no": 465,
       "name": "行业协会会员名录与会费催缴",
       "pain": "理事/副会长/普通会员分级、年度会费提醒与开票",
-      "base": "NocoBase + 门户",
+      "base": "Galette",
       "domain_idx": 19,
       "oss": [
-        "NocoBase"
+        "Galette"
       ],
       "generic": [
         "门户/展示站点"
       ],
-      "arch": "portal",
+      "arch": "admin",
       "dir": "465-行业协会会员名录与会费催缴"
     },
     {
       "no": 466,
       "name": "行业协会评奖与专家评审系统",
       "pain": "企业在线申报材料、专家盲审打分、公示投票",
-      "base": "Next.js + Supabase",
+      "base": "Decidim",
       "domain_idx": 19,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "Decidim"
       ],
       "generic": [],
       "arch": "portal",
@@ -6679,26 +6505,25 @@
       "no": 467,
       "name": "公益基金会受助人申请与回访",
       "pain": "困难证明审核、善款拨付记录、定期回访照片",
-      "base": "RuoYi + 移动端",
+      "base": "CiviCRM",
       "domain_idx": 19,
       "oss": [
-        "RuoYi"
+        "CiviCRM"
       ],
       "generic": [
         "移动 H5 端"
       ],
-      "arch": "mobile",
+      "arch": "admin",
       "dir": "467-公益基金会受助人申请与回访"
     },
     {
       "no": 468,
       "name": "公益项目善款透明度公示墙",
       "pain": "每一笔捐赠与支出明细可查、自动生成项目进展",
-      "base": "Strapi + Next.js",
+      "base": "CiviCRM",
       "domain_idx": 19,
       "oss": [
-        "Strapi",
-        "Next.js"
+        "CiviCRM"
       ],
       "generic": [],
       "arch": "portal",
@@ -6708,10 +6533,10 @@
       "no": 469,
       "name": "志愿者招募、排班与时长认证",
       "pain": "活动报名、现场签到签退、一键导出志愿证明",
-      "base": "Next.js + PDF 模板",
+      "base": "Tendenci",
       "domain_idx": 19,
       "oss": [
-        "Next.js"
+        "Tendenci"
       ],
       "generic": [
         "PDF/单据生成"
@@ -6723,10 +6548,10 @@
       "no": 470,
       "name": "行业标准（团标）起草征求意见",
       "pain": "标准草案发布、成员单位逐条提修改意见汇总",
-      "base": "Directus + 表单",
+      "base": "Admidio",
       "domain_idx": 19,
       "oss": [
-        "Directus"
+        "Admidio"
       ],
       "generic": [
         "动态表单引擎"
@@ -6738,10 +6563,10 @@
       "no": 471,
       "name": "商会资源对接与供需发布大厅",
       "pain": "仅限会员可见的内部采购/合作需求墙",
-      "base": "Next.js 社区模板",
+      "base": "Galette",
       "domain_idx": 19,
       "oss": [
-        "Next.js"
+        "Galette"
       ],
       "generic": [
         "门户/展示站点"
@@ -6753,10 +6578,10 @@
       "no": 472,
       "name": "公益物资（衣物/图书）捐赠追踪",
       "pain": "捐赠人填写物流、仓库验收拍照、受助地签收",
-      "base": "Appsmith",
+      "base": "CiviCRM",
       "domain_idx": 19,
       "oss": [
-        "Appsmith"
+        "CiviCRM"
       ],
       "generic": [],
       "arch": "admin",
@@ -6766,25 +6591,24 @@
       "no": 473,
       "name": "协会年度论坛与理事会签到表",
       "pain": "扫码签到、现场电子投票表决、会议纪要归档",
-      "base": "Next.js + 投票模板",
+      "base": "Discourse",
       "domain_idx": 19,
       "oss": [
-        "Next.js"
+        "Discourse"
       ],
       "generic": [
         "投票/抽奖组件"
       ],
-      "arch": "form",
+      "arch": "portal",
       "dir": "473-协会年度论坛与理事会签到表"
     },
     {
       "no": 474,
       "name": "动物救助站领养申请与回访",
       "pain": "领养人问卷筛选、领养协议电子签、定期打卡",
-      "base": "Formbricks + Documenso",
+      "base": "Documenso",
       "domain_idx": 19,
       "oss": [
-        "Formbricks",
         "Documenso"
       ],
       "generic": [],
@@ -6795,53 +6619,51 @@
       "no": 475,
       "name": "公益支教老师招募与行程管理",
       "pain": "简历筛选、面试排期、支教点物资与安全打卡",
-      "base": "Cal.com + NocoBase",
+      "base": "Galette",
       "domain_idx": 19,
       "oss": [
-        "Cal.com",
-        "NocoBase"
+        "Galette"
       ],
       "generic": [],
-      "arch": "booking",
+      "arch": "mobile",
       "dir": "475-公益支教老师招募与行程管理"
     },
     {
       "no": 476,
       "name": "行业白皮书调研问卷与数据台",
       "pain": "面向会员企业发深度调研、自动生成统计图表",
-      "base": "Formbricks + Metabase",
+      "base": "Tendenci",
       "domain_idx": 19,
       "oss": [
-        "Formbricks",
-        "Metabase"
+        "Tendenci"
       ],
       "generic": [],
-      "arch": "dashboard",
+      "arch": "form",
       "dir": "476-行业白皮书调研问卷与数据台"
     },
     {
       "no": 477,
       "name": "校友会/同乡会企业互访报名",
       "pain": "走进名企活动报名、名额审核、车位与餐位统计",
-      "base": "Next.js H5",
+      "base": "Tendenci",
       "domain_idx": 19,
       "oss": [
-        "Next.js"
+        "Tendenci"
       ],
       "generic": [
         "移动 H5 端"
       ],
-      "arch": "mobile",
+      "arch": "admin",
       "dir": "477-校友会-同乡会企业互访报名"
     },
     {
       "no": 478,
       "name": "环保公益净滩/植树活动打卡",
       "pain": "地图标记清理点、称重统计垃圾量、生成公益海报",
-      "base": "Next.js + 地图模板",
+      "base": "alf.io",
       "domain_idx": 19,
       "oss": [
-        "Next.js"
+        "alf.io"
       ],
       "generic": [
         "地图组件"
@@ -6853,10 +6675,10 @@
       "no": 479,
       "name": "基金会大额捐赠人（VIP）维护",
       "pain": "捐赠意向跟进、定制感谢信、年度税务抵扣证明",
-      "base": "NocoBase",
+      "base": "Galette",
       "domain_idx": 19,
       "oss": [
-        "NocoBase"
+        "Galette"
       ],
       "generic": [],
       "arch": "admin",
@@ -6866,11 +6688,10 @@
       "no": 480,
       "name": "行业协会投诉与纠纷调解台",
       "pain": "消费者/企业提交调解申请、调解员派单与结案",
-      "base": "GLPI / Flowable",
+      "base": "Zammad",
       "domain_idx": 19,
       "oss": [
-        "GLPI",
-        "Flowable"
+        "Zammad"
       ],
       "generic": [],
       "arch": "admin",
@@ -6880,11 +6701,10 @@
       "no": 481,
       "name": "社区互助时间银行系统",
       "pain": "邻里互助积分记录、服务兑换核销",
-      "base": "Next.js + Supabase",
+      "base": "DiscuzX",
       "domain_idx": 19,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "DiscuzX"
       ],
       "generic": [],
       "arch": "portal",
@@ -6894,10 +6714,10 @@
       "no": 482,
       "name": "体育协会裁判员/教练员注册库",
       "pain": "证照年审、执裁场次记录、赛事指派",
-      "base": "RuoYi",
+      "base": "RuoYi-Vue-Plus",
       "domain_idx": 19,
       "oss": [
-        "RuoYi"
+        "RuoYi-Vue-Plus"
       ],
       "generic": [],
       "arch": "admin",
@@ -6907,11 +6727,10 @@
       "no": 483,
       "name": "公益科普讲座预约进校园/社区",
       "pain": "学校点单选主题、讲师接单、课后反馈收集",
-      "base": "Cal.com + Formbricks",
+      "base": "Flarum",
       "domain_idx": 19,
       "oss": [
-        "Cal.com",
-        "Formbricks"
+        "Flarum"
       ],
       "generic": [],
       "arch": "booking",
@@ -6921,10 +6740,10 @@
       "no": 484,
       "name": "慈善拍卖会拍品展示与竞价",
       "pain": "线下/线上同步出价、成交确认单生成",
-      "base": "Next.js 实时模板",
+      "base": "n8n",
       "domain_idx": 19,
       "oss": [
-        "Next.js"
+        "n8n"
       ],
       "generic": [
         "定制模块"
@@ -6936,10 +6755,10 @@
       "no": 485,
       "name": "行业协会专家智库与媒体约访",
       "pain": "专家擅长领域标签、媒体采访对接记录",
-      "base": "Directus",
+      "base": "RuoYi-Vue-Plus",
       "domain_idx": 19,
       "oss": [
-        "Directus"
+        "RuoYi-Vue-Plus"
       ],
       "generic": [],
       "arch": "admin",
@@ -6949,23 +6768,23 @@
       "no": 486,
       "name": "应急救援队（蓝天等）队员备勤",
       "pain": "队员技能/装备台账、突发灾情一键集结报备",
-      "base": "Appsmith 移动端",
+      "base": "Blitz.js",
       "domain_idx": 19,
       "oss": [
-        "Appsmith"
+        "Blitz.js"
       ],
       "generic": [],
-      "arch": "mobile",
+      "arch": "admin",
       "dir": "486-应急救援队蓝天等队员备勤"
     },
     {
       "no": 487,
       "name": "艺术/文学协会会员作品展厅",
       "pain": "会员上传书画/摄影作品、在线策展与点赞",
-      "base": "Strapi + 画廊模板",
+      "base": "WordPress",
       "domain_idx": 19,
       "oss": [
-        "Strapi"
+        "WordPress"
       ],
       "generic": [
         "门户/展示站点"
@@ -6977,10 +6796,10 @@
       "no": 488,
       "name": "公益组织年检材料筹备台账",
       "pain": "民政局年检清单逐项落实、审计报告归档",
-      "base": "NocoBase",
+      "base": "RuoYi-Vue-Plus",
       "domain_idx": 19,
       "oss": [
-        "NocoBase"
+        "RuoYi-Vue-Plus"
       ],
       "generic": [],
       "arch": "admin",
@@ -6990,10 +6809,10 @@
       "no": 489,
       "name": "行业培训班考勤与结业证书",
       "pain": "线下培训扫码打卡、结业考试与电子证书防伪查询",
-      "base": "Next.js + 证书模板",
+      "base": "Chamilo",
       "domain_idx": 19,
       "oss": [
-        "Next.js"
+        "Chamilo"
       ],
       "generic": [
         "证书生成"
@@ -7005,10 +6824,10 @@
       "no": 490,
       "name": "企业 IT 固定资产全周期管理",
       "pain": "电脑/显示器入库、领用签字、离职交还核销",
-      "base": "Snipe-IT（开源标杆）",
+      "base": "Maybe",
       "domain_idx": 20,
       "oss": [
-        "Snipe-IT"
+        "Maybe"
       ],
       "generic": [],
       "arch": "admin",
@@ -7018,25 +6837,25 @@
       "no": 491,
       "name": "企业内部工位图与工位预订",
       "pain": "混合办公模式下可视化选座、新员工工位分配",
-      "base": "Next.js + SVG 平面图",
+      "base": "AJ-Report",
       "domain_idx": 20,
       "oss": [
-        "Next.js"
+        "AJ-Report"
       ],
       "generic": [
         "平面图/网格交互"
       ],
-      "arch": "admin",
+      "arch": "dashboard",
       "dir": "491-企业内部工位图与工位预订"
     },
     {
       "no": 492,
       "name": "公司内部二手闲置/福利集市",
       "pain": "淘汰电脑/闲置物品内部竞拍或低价认领",
-      "base": "Next.js 集市模板",
+      "base": "WordPress",
       "domain_idx": 20,
       "oss": [
-        "Next.js"
+        "WordPress"
       ],
       "generic": [
         "门户/展示站点"
@@ -7048,11 +6867,10 @@
       "no": 493,
       "name": "企业印章与证照外借审批台",
       "pain": "营业执照原件/公章外带申请、归还倒计时",
-      "base": "Flowable + NocoBase",
+      "base": "Flowable",
       "domain_idx": 20,
       "oss": [
-        "Flowable",
-        "NocoBase"
+        "Flowable"
       ],
       "generic": [],
       "arch": "admin",
@@ -7062,10 +6880,10 @@
       "no": 494,
       "name": "行政礼品与商务伴手礼库存",
       "pain": "采购入库、按客户等级审批领用、防流失",
-      "base": "NocoBase",
+      "base": "SuiteCRM",
       "domain_idx": 20,
       "oss": [
-        "NocoBase"
+        "SuiteCRM"
       ],
       "generic": [],
       "arch": "admin",
@@ -7075,11 +6893,10 @@
       "no": 495,
       "name": "新员工入职（Onboarding）任务墙",
       "pain": "跨 HR/IT/行政/导师的自动化入职清单追踪",
-      "base": "Plane / NocoBase",
+      "base": "OrangeHRM",
       "domain_idx": 20,
       "oss": [
-        "Plane",
-        "NocoBase"
+        "OrangeHRM"
       ],
       "generic": [],
       "arch": "admin",
@@ -7089,10 +6906,10 @@
       "no": 496,
       "name": "员工离职交接单（Offboarding）",
       "pain": "账号回收/资产归还/工作交接/财务结算多方签核",
-      "base": "Flowable",
+      "base": "Firefly III",
       "domain_idx": 20,
       "oss": [
-        "Flowable"
+        "Firefly III"
       ],
       "generic": [],
       "arch": "admin",
@@ -7102,11 +6919,10 @@
       "no": 497,
       "name": "公司内部图书馆与书籍借阅",
       "pain": "扫码借书、逾期提醒、新书采购投票",
-      "base": "Next.js + Supabase",
+      "base": "Koha",
       "domain_idx": 20,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "Koha"
       ],
       "generic": [],
       "arch": "form",
@@ -7116,10 +6932,10 @@
       "no": 498,
       "name": "员工内推简历追踪与奖金核算",
       "pain": "内推码生成、面试进度透明、过试用期提醒发奖",
-      "base": "NocoBase",
+      "base": "OpenCATS",
       "domain_idx": 20,
       "oss": [
-        "NocoBase"
+        "OpenCATS"
       ],
       "generic": [],
       "arch": "admin",
@@ -7129,10 +6945,10 @@
       "no": 499,
       "name": "企业年会/团建节目投票与抽奖",
       "pain": "现场大屏弹幕、实时投票、防作弊抽奖",
-      "base": "Next.js + WebSocket",
+      "base": "GoView",
       "domain_idx": 20,
       "oss": [
-        "Next.js"
+        "GoView"
       ],
       "generic": [],
       "arch": "dashboard",
@@ -7142,40 +6958,38 @@
       "no": 500,
       "name": "员工匿名吐槽箱与合理化建议",
       "pain": "匿名提交、管理层公开回复、采纳建议发积分",
-      "base": "Formbricks + Next.js",
+      "base": "ToolJet",
       "domain_idx": 20,
       "oss": [
-        "Formbricks",
-        "Next.js"
+        "ToolJet"
       ],
       "generic": [],
-      "arch": "form",
+      "arch": "admin",
       "dir": "500-员工匿名吐槽箱与合理化建议"
     },
     {
       "no": 501,
       "name": "公司班车/拼车互助平台",
       "pain": "员工发布顺风车路线、公司班车实时位置与满载率",
-      "base": "Next.js H5",
+      "base": "NodeBB",
       "domain_idx": 20,
       "oss": [
-        "Next.js"
+        "NodeBB"
       ],
       "generic": [
         "移动 H5 端"
       ],
-      "arch": "mobile",
+      "arch": "portal",
       "dir": "501-公司班车-拼车互助平台"
     },
     {
       "no": 502,
       "name": "企业内部荣誉勋章与同事互赞",
       "pain": "价值观积分互赠、月底兑换公司周边或调休券",
-      "base": "Next.js + Supabase",
+      "base": "Budibase",
       "domain_idx": 20,
       "oss": [
-        "Next.js",
-        "Supabase"
+        "Budibase"
       ],
       "generic": [],
       "arch": "admin",
@@ -7185,10 +6999,10 @@
       "no": 503,
       "name": "行政采购比价与供应商台账",
       "pain": "办公用品/保洁/绿植/团建供应商比价与评价",
-      "base": "NocoBase",
+      "base": "Directus",
       "domain_idx": 20,
       "oss": [
-        "NocoBase"
+        "Directus"
       ],
       "generic": [],
       "arch": "admin",
@@ -7198,39 +7012,38 @@
       "no": 504,
       "name": "会议室大屏状态与扫码抢占",
       "pain": "门外平板显示占用状态、超时未签到自动释放",
-      "base": "Cal.com + 平板模板",
+      "base": "JimuReport",
       "domain_idx": 20,
       "oss": [
-        "Cal.com"
+        "JimuReport"
       ],
       "generic": [
         "平板终端页"
       ],
-      "arch": "booking",
+      "arch": "dashboard",
       "dir": "504-会议室大屏状态与扫码抢占"
     },
     {
       "no": 505,
       "name": "企业合同到期与续约预警台",
       "pain": "房租/软件订阅/服务外包合同提前 60 天预警",
-      "base": "Directus + n8n",
+      "base": "Ghost",
       "domain_idx": 20,
       "oss": [
-        "Directus",
-        "n8n"
+        "Ghost"
       ],
       "generic": [],
-      "arch": "admin",
+      "arch": "portal",
       "dir": "505-企业合同到期与续约预警台"
     },
     {
       "no": 506,
       "name": "内部知识竞赛与合规考试系统",
       "pain": "信息安全/反舞弊/消防年度必修考试与未考催办",
-      "base": "Moodle / 考试模板",
+      "base": "AppFlowy",
       "domain_idx": 20,
       "oss": [
-        "Moodle"
+        "AppFlowy"
       ],
       "generic": [
         "在线考试组件"
@@ -7242,24 +7055,23 @@
       "no": 507,
       "name": "员工体检与补充医疗理赔指引",
       "pain": "体检套餐自选、理赔材料自查清单与问答",
-      "base": "Strapi + Formbricks",
+      "base": "Directus",
       "domain_idx": 20,
       "oss": [
-        "Strapi",
-        "Formbricks"
+        "Directus"
       ],
       "generic": [],
-      "arch": "portal",
+      "arch": "admin",
       "dir": "507-员工体检与补充医疗理赔指引"
     },
     {
       "no": 508,
       "name": "差旅超标特批与协议酒店库",
       "pain": "合作酒店协议价查询、旺季超标申请留痕",
-      "base": "NocoBase",
+      "base": "Directus",
       "domain_idx": 20,
       "oss": [
-        "NocoBase"
+        "Directus"
       ],
       "generic": [],
       "arch": "admin",
@@ -7269,10 +7081,10 @@
       "no": 509,
       "name": "公司访客预约与 Wi-Fi 临时码",
       "pain": "提前填报车牌/身份、到访通知接待人、发访客码",
-      "base": "Next.js H5",
+      "base": "Keycloak",
       "domain_idx": 20,
       "oss": [
-        "Next.js"
+        "Keycloak"
       ],
       "generic": [
         "移动 H5 端"
@@ -7284,24 +7096,23 @@
       "no": 510,
       "name": "内部茶水间/零食采购投票墙",
       "pain": "员工每月投票选下月零食清单、行政按票采购",
-      "base": "Formbricks",
+      "base": "Consul",
       "domain_idx": 20,
       "oss": [
-        "Formbricks"
+        "Consul"
       ],
       "generic": [],
-      "arch": "form",
+      "arch": "portal",
       "dir": "510-内部茶水间-零食采购投票墙"
     },
     {
       "no": 511,
       "name": "企业 ESG 与绿色办公数据台",
       "pain": "纸张/水电/差旅碳足迹月度统计与公示",
-      "base": "Metabase + Supabase",
+      "base": "Apache Superset",
       "domain_idx": 20,
       "oss": [
-        "Metabase",
-        "Supabase"
+        "Apache Superset"
       ],
       "generic": [],
       "arch": "dashboard",
@@ -7311,10 +7122,10 @@
       "no": 512,
       "name": "多分公司/门店通讯录与组织图",
       "pain": "定制化展示非标汇报线、项目制虚拟团队视图",
-      "base": "Directus + 组织图模板",
+      "base": "Leantime",
       "domain_idx": 20,
       "oss": [
-        "Directus"
+        "Leantime"
       ],
       "generic": [
         "组织架构图"
@@ -7326,11 +7137,10 @@
       "no": 513,
       "name": "老板/高管日常待办与决议追踪",
       "pain": "晨会/周会决议事项拆解、责任人进度打卡",
-      "base": "Teable / NocoBase",
+      "base": "BullMQ",
       "domain_idx": 20,
       "oss": [
-        "Teable",
-        "NocoBase"
+        "BullMQ"
       ],
       "generic": [],
       "arch": "mobile",
@@ -7340,11 +7150,10 @@
       "no": 514,
       "name": "企业外部合作伙伴/生态门户",
       "pain": "渠道商/供应商统一登录下载资料、查政策、提工单",
-      "base": "Payload CMS + Next.js",
+      "base": "Drupal",
       "domain_idx": 20,
       "oss": [
-        "Payload CMS",
-        "Next.js"
+        "Drupal"
       ],
       "generic": [],
       "arch": "portal",

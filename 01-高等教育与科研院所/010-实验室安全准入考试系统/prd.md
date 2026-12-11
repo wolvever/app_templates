@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | Moodle / 轻量考试模板 |
+| 01 高等教育与科研院所 | TCExam |
 
 **核心定制痛点**：按学科（化学/生物/机电）动态组卷与证书签发
 
@@ -23,12 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Moodle | 开源 LMS（课程/考试/证书） | https://github.com/moodle/moodle |
+| TCExam | 开源在线考试系统（PHP） | https://github.com/tecnickcom/tcexam |
 | 在线考试组件（实现建议） | 题库组卷、限时作答、自动判分与证书签发；Moodle 可满足大部分场景 | — |
 
 ## 技术栈要求
 
-- 主体底座：Moodle —— PHP 8；数据库 MySQL/PostgreSQL；插件生态丰富
+- 主体底座：TCExam —— PHP + MySQL/PostgreSQL；题库/组卷/限时考试/自动判分/成绩导出
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

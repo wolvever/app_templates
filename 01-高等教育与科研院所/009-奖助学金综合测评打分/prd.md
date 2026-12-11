@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | Teable / NocoBase |
+| 01 高等教育与科研院所 | LimeSurvey |
 
 **核心定制痛点**：各学院德育/智育/竞赛加分细则每年微调
 
@@ -23,14 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Teable | 开源多维表格（实时协同） | https://github.com/teableio/teable |
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| LimeSurvey | 老牌开源问卷调查（PHP） | https://github.com/LimeSurvey/LimeSurvey |
 
 
 ## 技术栈要求
 
-- 主体底座：Teable —— TypeScript 全栈（Next.js + NestJS）；数据库 PostgreSQL；实时协同
-- 组合组件：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：LimeSurvey —— PHP + MySQL/PostgreSQL；题型丰富/逻辑跳转/配额/导出 SPSS
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

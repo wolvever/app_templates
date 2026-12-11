@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | Teable / NocoBase |
+| 07 物流仓储与供应链 | DataEase |
 
 **核心定制痛点**：报关单/提单/箱单进度看板、截关时间预警
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Teable | 开源多维表格（实时协同） | https://github.com/teableio/teable |
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| DataEase | 国产开源 BI 数据可视化（Java） | https://github.com/dataease/dataease |
 
 
 ## 技术栈要求
 
-- 主体底座：Teable —— TypeScript 全栈（Next.js + NestJS）；数据库 PostgreSQL；实时协同
-- 组合组件：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：DataEase —— Java + Spring Boot + Vue；MySQL/Doris 引擎；拖拽仪表板 + 数据大屏
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

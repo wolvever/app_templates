@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 05 流程工业与能源化工 | NocoBase + 地图组件 |
+| 05 流程工业与能源化工 | Redmine |
 
 **核心定制痛点**：逆变器/风机缺陷拍照、备件领用、发电量损失估算
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| Redmine | 经典项目管理与缺陷跟踪（Ruby） | https://github.com/redmine/redmine |
 | 地图组件（实现建议） | 高德/腾讯地图 JS API 或 Leaflet + 天地图；Key 后台可配置 | https://github.com/Leaflet/Leaflet |
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：Redmine —— Ruby on Rails；MySQL/PostgreSQL；多项目/甘特/工时/插件生态
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

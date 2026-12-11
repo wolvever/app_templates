@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | NocoBase |
+| 19 公益组织、协会与社团 | Galette |
 
 **核心定制痛点**：捐赠意向跟进、定制感谢信、年度税务抵扣证明
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| Galette | 轻量协会会员管理（PHP） | https://github.com/galette/galette |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：Galette —— PHP + MySQL/PostgreSQL；会员/会费/卡片/邮件
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | NocoBase + 门户 |
+| 14 律所、会计师与专业服务 | Halo |
 
 **核心定制痛点**：选校清单、网申截止日提醒、文书版本对比
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| Halo | 国产开源建站工具（Java） | https://github.com/halo-dev/halo |
 | 门户/展示站点（实现建议） | 以 Next.js/Strapi 实现公开门户：栏目管理、检索、SEO 与移动端自适应 | — |
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：Halo —— Java 17 + Spring Boot + Vue3 管理端；H2/MySQL/PostgreSQL；主题插件生态
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

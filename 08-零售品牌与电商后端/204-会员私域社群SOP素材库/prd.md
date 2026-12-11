@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Strapi + H5 素材库 |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Tendenci |
 
 **核心定制痛点**：导购每日一键复制早安/活动文案与海报
 
@@ -12,24 +12,23 @@
 
 - **导购每日一键复制早安/活动文案与海报**：作为核心功能提供，流程与字段可按本单位规则配置
 
-### 通用管理功能（内容门户基线）
+### 通用管理功能（知识库与文档基线）
 
-- 内容后台可视化编辑（CMS），非技术人员可维护
-- 多栏目导航与全站搜索
-- SEO 基础：自定义标题/描述、sitemap、分享卡片
-- 访问统计与热门内容排行
+- 文档版本管理与变更对比
+- 全文检索，结果高亮关键词
+- 标签与多级目录管理
+- 阅读权限控制与访问水印
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Strapi | 无头 CMS（内容门户/素材库的内容底座） | https://github.com/strapi/strapi |
+| Tendenci | 协会/校友会管理系统（Python） | https://github.com/tendenci/tendenci |
 | 移动 H5 端（实现建议） | 移动优先 H5（Vue/React），微信内可用；复用同一后端 API | — |
 
 ## 技术栈要求
 
-- 主体底座：Strapi —— Node.js 18+；React 管理端；数据库 PostgreSQL/MySQL/SQLite；REST/GraphQL 内容 API
-- 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
+- 主体底座：Tendenci —— Python + Django；PostgreSQL；会员/活动/账单/内容站一体
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -45,15 +44,14 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/portal.md](../../docs/design/portal.md)（内容门户）。
+完整基线见 [docs/design/knowledge.md](../../docs/design/knowledge.md)（知识库与文档）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "会员私域社群 SOP 素材库 · 内容门户"
+name: "会员私域社群 SOP 素材库 · 知识库与文档"
 colors:
   primary: "#DB2777"
   on-primary: "#FFFFFF"
-  primary-dark: "#BA2165"
   background: "#FFFFFF"
   surface: "#F7F7F8"
   on-surface: "#1A1C1E"
@@ -62,28 +60,28 @@ colors:
 typography:
   headline-lg:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 28px
+    fontSize: 24px
     fontWeight: 600
-    lineHeight: 1.25
+    lineHeight: 1.3
   headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 20px
+    fontSize: 18px
     fontWeight: 600
-    lineHeight: 1.35
+    lineHeight: 1.4
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 16px
     fontWeight: 400
-    lineHeight: 1.7
-  label-sm:
-    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
+    lineHeight: 1.8
+  code-sm:
+    fontFamily: "JetBrains Mono, SFMono-Regular, Consolas, monospace"
     fontSize: 13px
     fontWeight: 400
-    lineHeight: 1.4
+    lineHeight: 1.6
 rounded:
   sm: 4px
-  md: 8px
-  lg: 16px
+  md: 6px
+  lg: 12px
   full: 9999px
 spacing:
   unit: 8px
@@ -102,24 +100,25 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  nav-link:
-    textColor: "{colors.on-surface}"
-    typography: "{typography.label-sm}"
-    padding: 8px 16px
-  nav-link-active:
+  toc-link:
+    textColor: "{colors.on-surface-variant}"
+    typography: "{typography.body-md}"
+    padding: 4px 12px
+  toc-link-active:
     textColor: "{colors.primary}"
-  card:
+  callout:
     backgroundColor: "{colors.surface}"
-    rounded: "{rounded.lg}"
-    padding: "{spacing.card-padding}"
+    textColor: "{colors.on-surface}"
+    rounded: "{rounded.md}"
+    padding: 16px
 ```
 
 ### 设计要点
 
-- 内容为王：首屏突出核心信息与服务入口，一级导航不超过 7 项
-- 正文 16px、行高 1.7，长文阅读舒适；注意中文标点避头尾
-- 卡片式信息组织，卡片内边距不小于 24px，图片统一比例裁切
-- 移动优先的自适应布局，打印样式隐藏导航与装饰
+- 阅读优先：正文 16px、行高 1.8，行长控制在 60–80 字符
+- 目录（TOC）常驻，当前阅读位置高亮
+- 代码块、表格、引用样式明确区分，代码一键复制
+- 全局搜索入口可见，结果页高亮关键词
 
 ---
 

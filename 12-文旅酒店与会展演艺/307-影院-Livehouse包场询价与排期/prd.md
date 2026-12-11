@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 12 文旅、酒店与会展演艺 | Next.js + Cal.com |
+| 12 文旅、酒店与会展演艺 | Invoice Ninja |
 
 **核心定制痛点**：企业包场/粉丝应援档期查询与自助报价
 
@@ -23,14 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
-| Cal.com | 开源预约调度（原 cal.com 仓库，现名 cal.diy） | https://github.com/calcom/cal.diy |
+| Invoice Ninja | 开源发票与费用管理（PHP） | https://github.com/invoiceninja/invoiceninja |
 
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
-- 组合组件：Cal.com —— Next.js + tRPC + Prisma；数据库 PostgreSQL；支持 CalDAV/视频会议集成
+- 主体底座：Invoice Ninja —— PHP + Laravel + React/Flutter；MySQL；发票/报价/支付/费用报销
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

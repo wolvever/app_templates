@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | NocoBase / Teable |
+| 09 金融、保险与投资机构 | Consul |
 
 **核心定制痛点**：项目来源追踪、BP 归档、投决会投票记录
 
@@ -14,25 +14,23 @@
 - **BP 归档**：结构化台账管理，支持附件上传、关键字检索、批量导入导出与定期归档
 - **投决会投票记录**：结构化台账管理，支持附件上传、关键字检索、批量导入导出与定期归档
 
-### 通用管理功能（表单与测评基线）
+### 通用管理功能（内容门户基线）
 
-- 表单字段拖拽配置，支持逻辑跳转与必填校验
-- 答卷/评分自动汇总统计与导出
-- 匿名/实名可配置，防重复提交
-- 微信/链接/二维码多渠道分发
+- 内容后台可视化编辑（CMS），非技术人员可维护
+- 多栏目导航与全站搜索
+- SEO 基础：自定义标题/描述、sitemap、分享卡片
+- 访问统计与热门内容排行
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
-| Teable | 开源多维表格（实时协同） | https://github.com/teableio/teable |
+| Consul | 公民参与/市政投票平台（Ruby） | https://github.com/consuldemocracy/consuldemocracy |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
-- 组合组件：Teable —— TypeScript 全栈（Next.js + NestJS）；数据库 PostgreSQL；实时协同
+- 主体底座：Consul —— Ruby on Rails；PostgreSQL + Redis；提案/辩论/预算投票/立法批注
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -48,41 +46,45 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/form.md](../../docs/design/form.md)（表单与测评）。
+完整基线见 [docs/design/portal.md](../../docs/design/portal.md)（内容门户）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "VC/PE 投资项目库（Deal Flow） · 表单与测评"
+name: "VC/PE 投资项目库（Deal Flow） · 内容门户"
 colors:
   primary: "#065F46"
   on-primary: "#FFFFFF"
-  primary-light: "#E1ECE9"
-  background: "#F5F6F8"
-  surface: "#FFFFFF"
-  on-surface: "#1F2329"
-  on-surface-variant: "#646A73"
-  outline: "#DEE0E3"
-  error: "#D83931"
+  primary-dark: "#05513C"
+  background: "#FFFFFF"
+  surface: "#F7F7F8"
+  on-surface: "#1A1C1E"
+  on-surface-variant: "#5F6368"
+  outline: "#E0E0E0"
 typography:
+  headline-lg:
+    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
+    fontSize: 28px
+    fontWeight: 600
+    lineHeight: 1.25
   headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 18px
+    fontSize: 20px
     fontWeight: 600
-    lineHeight: 1.4
+    lineHeight: 1.35
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 14px
+    fontSize: 16px
     fontWeight: 400
-    lineHeight: 1.6
+    lineHeight: 1.7
   label-sm:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 12px
+    fontSize: 13px
     fontWeight: 400
     lineHeight: 1.4
 rounded:
   sm: 4px
-  md: 6px
-  lg: 12px
+  md: 8px
+  lg: 16px
   full: 9999px
 spacing:
   unit: 8px
@@ -101,29 +103,24 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  input-field:
-    backgroundColor: "{colors.surface}"
+  nav-link:
     textColor: "{colors.on-surface}"
-    rounded: "{rounded.md}"
-    height: 40px
-    padding: 0 12px
-  input-field-focus:
+    typography: "{typography.label-sm}"
+    padding: 8px 16px
+  nav-link-active:
+    textColor: "{colors.primary}"
+  card:
     backgroundColor: "{colors.surface}"
-    textColor: "{colors.on-surface}"
-  button-submit:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
-    rounded: "{rounded.md}"
-    height: 40px
-    padding: 0 24px
+    rounded: "{rounded.lg}"
+    padding: "{spacing.card-padding}"
 ```
 
 ### 设计要点
 
-- 问题分组呈现并显示进度，长表单支持断点续填
-- 输入框高度不小于 40px，标签置顶，错误就地提示
-- 评分/量表控件触控友好，选项不小于 44px
-- 提交前给摘要确认页，提交后给明确凭证（编号/二维码）
+- 内容为王：首屏突出核心信息与服务入口，一级导航不超过 7 项
+- 正文 16px、行高 1.7，长文阅读舒适；注意中文标点避头尾
+- 卡片式信息组织，卡片内边距不小于 24px，图片统一比例裁切
+- 移动优先的自适应布局，打印样式隐藏导航与装饰
 
 ---
 

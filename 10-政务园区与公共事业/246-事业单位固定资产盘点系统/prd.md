@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 10 政务、园区与公共事业 | Snipe-IT 改造 / RuoYi |
+| 10 政务、园区与公共事业 | Ralph |
 
 **核心定制痛点**：扫码盘点、部门调拨、报废审批与财政报表
 
@@ -26,14 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Snipe-IT | 开源 IT 资产管理（条码标签/领用归还） | https://github.com/grokability/snipe-it |
-| RuoYi | 企业级后台脚手架（RBAC 权限、字典、日志开箱即用） | https://github.com/yangzongzhuan/RuoYi-Vue |
+| Ralph | 开源 DCIM/资产盘点（Python） | https://github.com/allegro/ralph |
 
 
 ## 技术栈要求
 
-- 主体底座：Snipe-IT —— PHP 8 + Laravel；数据库 MySQL/MariaDB；内置条码/二维码标签打印
-- 组合组件：RuoYi —— 后端 Java 8/11 + Spring Boot + MyBatis；前端 Vue 2 + Element UI；数据库 MySQL；缓存 Redis
+- 主体底座：Ralph —— Python + Django；MySQL/PostgreSQL + Redis；资产/机房/云资源/报表
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

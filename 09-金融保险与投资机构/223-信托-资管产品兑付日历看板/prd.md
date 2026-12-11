@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | Next.js + 日历组件 |
+| 09 金融、保险与投资机构 | Kanboard |
 
 **核心定制痛点**：存续产品付息/到期日提醒、流动性备付测算
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Kanboard | 极简看板（PHP） | https://github.com/kanboard/kanboard |
 
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：Kanboard —— PHP + SQLite/MySQL/PostgreSQL；看板/泳道/自动化动作
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

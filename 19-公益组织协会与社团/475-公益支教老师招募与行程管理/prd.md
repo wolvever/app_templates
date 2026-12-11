@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | Cal.com + NocoBase |
+| 19 公益组织、协会与社团 | Galette |
 
 **核心定制痛点**：简历筛选、面试排期、支教点物资与安全打卡
 
@@ -14,25 +14,23 @@
 - **面试排期**：日历视图展示占用情况，提交时自动检测冲突，支持改期与取消策略
 - **支教点物资与安全打卡**：移动端扫码或拍照完成操作，自动记录时间、操作人，可选 GPS 定位留证
 
-### 通用管理功能（预约与日历基线）
+### 通用管理功能（移动 H5 应用基线）
 
-- 资源/人员日历维护，支持节假日与例外日
-- 预约规则配置：时段、容量、提前量、黑名单
-- 预约审核、改期与取消策略可配置
-- 到场核销/签到，爽约自动记录
+- 微信/手机号验证码一键登录，可选绑定企业微信
+- 微信订阅消息/短信通知业务进度
+- 表单草稿本地暂存，弱网环境可离线填写后补传
+- 个人中心：我的提交、我的审批、我的预约
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Cal.com | 开源预约调度（原 cal.com 仓库，现名 cal.diy） | https://github.com/calcom/cal.diy |
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| Galette | 轻量协会会员管理（PHP） | https://github.com/galette/galette |
 
 
 ## 技术栈要求
 
-- 主体底座：Cal.com —— Next.js + tRPC + Prisma；数据库 PostgreSQL；支持 CalDAV/视频会议集成
-- 组合组件：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：Galette —— PHP + MySQL/PostgreSQL；会员/会费/卡片/邮件
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
@@ -49,22 +47,21 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/booking.md](../../docs/design/booking.md)（预约与日历）。
+完整基线见 [docs/design/mobile.md](../../docs/design/mobile.md)（移动 H5 应用）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "公益支教老师招募与行程管理 · 预约与日历"
+name: "公益支教老师招募与行程管理 · 移动 H5 应用"
 colors:
   primary: "#E11D48"
   on-primary: "#FFFFFF"
   primary-light: "#FBE4E9"
-  background: "#F5F6F8"
+  background: "#F7F8FA"
   surface: "#FFFFFF"
-  on-surface: "#1F2329"
-  on-surface-variant: "#646A73"
-  outline: "#DEE0E3"
+  on-surface: "#191F28"
+  on-surface-variant: "#8590A0"
+  outline: "#E5E6EB"
   error: "#D83931"
-  success: "#2EA121"
 typography:
   headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
@@ -73,7 +70,7 @@ typography:
     lineHeight: 1.4
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 14px
+    fontSize: 15px
     fontWeight: 400
     lineHeight: 1.6
   label-sm:
@@ -81,6 +78,11 @@ typography:
     fontSize: 12px
     fontWeight: 400
     lineHeight: 1.4
+  button-md:
+    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
+    fontSize: 16px
+    fontWeight: 500
+    lineHeight: 1
 rounded:
   sm: 4px
   md: 6px
@@ -103,26 +105,25 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  slot-cell:
-    backgroundColor: "{colors.primary-light}"
-    textColor: "{colors.primary}"
-    rounded: "{rounded.sm}"
-    height: 48px
-  slot-cell-disabled:
-    backgroundColor: "{colors.background}"
-    textColor: "{colors.on-surface-variant}"
-  status-chip:
+  button-primary:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.on-primary}"
+    typography: "{typography.button-md}"
     rounded: "{rounded.full}"
-    padding: 2px 12px
-    typography: "{typography.label-sm}"
+    height: 44px
+  list-card:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.on-surface}"
+    rounded: "{rounded.lg}"
+    padding: "{spacing.card-padding}"
 ```
 
 ### 设计要点
 
-- 日历是首屏主角：空闲/占用/冲突三态用色块加文字双重编码
-- 不可约时段置灰并说明原因（已满/维护/黑名单）
-- 预约流程不超过 3 步：选时段、填信息、得凭证
-- 时区、重复规则与改期政策在确认页清晰展示
+- 单手操作：主按钮固定在底部安全区上方，触控目标不小于 44px
+- 一页一事：每屏只完成一个任务，减少跳转与滚动
+- 扫码/打卡等高频操作给出震动或动效即时反馈
+- 弱网场景：骨架屏加载、表单本地暂存、失败可重试
 
 ---
 

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | Next.js + 小程序模板 |
+| 01 高等教育与科研院所 | Admidio |
 
 **核心定制痛点**：师生/校外人员不同时段、核销码与爽约黑名单
 
@@ -24,13 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Admidio | 社团/组织会员管理（PHP） | https://github.com/Admidio/admidio |
 | 微信小程序端（实现建议） | 微信原生小程序或 Taro 跨端；复用同一套后端 API | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
-- 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
+- 主体底座：Admidio —— PHP + MySQL；成员/角色/活动/名单/消息
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

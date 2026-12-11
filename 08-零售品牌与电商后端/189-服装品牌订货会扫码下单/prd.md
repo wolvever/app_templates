@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Next.js H5 + 实时大屏 |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | nopCommerce |
 
 **核心定制痛点**：代理商现场看样扫码、实时统计各款起订量
 
@@ -13,24 +13,25 @@
 - **代理商现场看样扫码**：移动端扫码或拍照完成操作，自动记录时间、操作人，可选 GPS 定位留证
 - **实时统计各款起订量**：多维度统计看板，指标口径可配置，支持导出 Excel
 
-### 通用管理功能（数据看板与大屏基线）
+### 通用管理功能（企业管理后台基线）
 
-- 数据源连接与定时刷新，支持多数据源汇总
-- 图表拖拽配置与布局自定义
-- 指标下钻与图表联动筛选
-- 看板分享链接与查看权限控制
+- 角色权限（RBAC）与菜单级、按钮级权限控制
+- 操作日志与登录日志，关键动作可追溯
+- Excel 批量导入导出，导入前校验并生成错误报告
+- 列表多条件筛选、列显示配置与排序记忆
+- 系统参数与数据字典后台可配置
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| nopCommerce | .NET 开源商城 | https://github.com/nopSolutions/nopCommerce |
 | 移动 H5 端（实现建议） | 移动优先 H5（Vue/React），微信内可用；复用同一后端 API | — |
 | 实时大屏（实现建议） | WebSocket 实时推送 + ECharts 大屏，断线自动重连 | https://github.com/apache/echarts |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：nopCommerce —— C# + ASP.NET Core + EF Core；SQL Server；插件体系
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
@@ -47,33 +48,34 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/dashboard.md](../../docs/design/dashboard.md)（数据看板与大屏）。
+完整基线见 [docs/design/admin.md](../../docs/design/admin.md)（企业管理后台）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "服装品牌订货会扫码下单 · 数据看板与大屏"
+name: "服装品牌订货会扫码下单 · 企业管理后台"
 colors:
-  background: "#0A0F1E"
-  surface: "#131A2E"
-  surface-high: "#1B2440"
-  on-surface: "#DCE3F5"
-  on-surface-variant: "#8C97B8"
-  primary: "#E873A7"
-  primary-source: "#DB2777"
-  outline: "#2A3350"
-  error: "#F2B8B5"
-  success: "#7BD88F"
+  primary: "#DB2777"
+  on-primary: "#FFFFFF"
+  primary-light: "#FBE5EF"
+  primary-dark: "#BA2165"
+  background: "#F5F6F8"
+  surface: "#FFFFFF"
+  on-surface: "#1F2329"
+  on-surface-variant: "#646A73"
+  outline: "#DEE0E3"
+  error: "#D83931"
+  success: "#2EA121"
 typography:
-  kpi-number:
-    fontFamily: "JetBrains Mono, SFMono-Regular, Consolas, monospace"
-    fontSize: 36px
-    fontWeight: 700
-    lineHeight: 1.1
-  headline-md:
+  headline-lg:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 20px
     fontWeight: 600
-    lineHeight: 1.3
+    lineHeight: 1.4
+  headline-md:
+    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
+    fontSize: 16px
+    fontWeight: 600
+    lineHeight: 1.5
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 14px
@@ -81,7 +83,7 @@ typography:
     lineHeight: 1.6
   label-sm:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 13px
+    fontSize: 12px
     fontWeight: 400
     lineHeight: 1.4
 rounded:
@@ -106,24 +108,28 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  kpi-card:
+  button-primary:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.on-primary}"
+    rounded: "{rounded.md}"
+    height: 32px
+    padding: 0 16px
+  button-primary-hover:
+    backgroundColor: "{colors.primary-dark}"
+  data-table-row:
     backgroundColor: "{colors.surface}"
     textColor: "{colors.on-surface}"
-    rounded: "{rounded.md}"
-    padding: "{spacing.card-padding}"
-  alert-banner:
-    backgroundColor: "{colors.surface-high}"
-    textColor: "{colors.error}"
-    rounded: "{rounded.md}"
-    padding: 12px
+    height: 40px
+  data-table-row-hover:
+    backgroundColor: "{colors.primary-light}"
 ```
 
 ### 设计要点
 
-- 深色背景降低长时间观看的视觉疲劳；关键指标数字不小于 36px 并使用等宽数字
-- 一屏一主题：每块面板只回答一个业务问题，避免图表堆砌
-- 异常状态用 error 色加图标双重编码，不只依赖颜色
-- 图表色板顺序固定，文本与背景对比度满足 WCAG AA
+- 表格是核心载体：默认行高 40px，可切换 32px 紧凑模式；长文本省略并提供悬浮全文
+- 页面遵循「查询区 — 表格区 — 分页区」结构；每屏仅一个实心 primary 主按钮
+- 表单按分组卡片组织，必填项前置，错误提示就地显示在字段下方
+- 侧边导航可折叠，面包屑定位当前位置；正文 14px 保证一屏信息密度
 
 ---
 

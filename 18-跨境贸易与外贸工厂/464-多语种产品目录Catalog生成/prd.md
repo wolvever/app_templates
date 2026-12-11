@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | Next.js + PDF 模板 |
+| 18 跨境贸易与外贸工厂 | eladmin |
 
 **核心定制痛点**：勾选产品自动生成英/西/阿/俄语 PDF 电子画册
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| eladmin | Java 后台管理脚手架 | https://github.com/elunez/eladmin |
 | PDF/单据生成（实现建议） | 服务端模板渲染 PDF：Puppeteer（Node）/ OpenHTMLtoPDF（Java） | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：eladmin —— Spring Boot + JPA + Vue2 + Element UI；MySQL + Redis
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

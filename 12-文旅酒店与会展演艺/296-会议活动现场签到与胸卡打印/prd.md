@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 12 文旅、酒店与会展演艺 | Next.js + 打印模板 |
+| 12 文旅、酒店与会展演艺 | Indico |
 
 **核心定制痛点**：扫码秒打胸卡、VIP 到场大屏/企微实时通知
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Indico | CERN 开源会议/活动管理平台（Python） | https://github.com/indico/indico |
 | 打印组件（实现建议） | 浏览器打印样式 + 标签打印机（TSPL/ZPL）；单据模板可视化配置 | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：Indico —— Python + Flask + React；PostgreSQL + Redis；会议/议程/摘要评审/注册签到
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

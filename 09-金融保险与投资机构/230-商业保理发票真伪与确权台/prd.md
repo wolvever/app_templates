@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | Directus + Dify |
+| 09 金融、保险与投资机构 | Dolibarr |
 
 **核心定制痛点**：批量导入发票、应收账款转让通知书追踪
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
-| Dify | LLM 应用平台（AI 审核/抽取/问答） | https://github.com/langgenius/dify |
+| Dolibarr | 开源 ERP/CRM 一体（PHP） | https://github.com/Dolibarr/dolibarr |
 
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
-- 组合组件：Dify —— Python (Flask) 后端 + React 前端；PostgreSQL + 向量库；支持主流 LLM 与私有化模型
+- 主体底座：Dolibarr —— PHP 8 + MySQL/MariaDB/PostgreSQL；CRM/发票/库存/项目/会计模块化
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

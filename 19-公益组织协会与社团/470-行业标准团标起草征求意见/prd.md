@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | Directus + 表单 |
+| 19 公益组织、协会与社团 | Admidio |
 
 **核心定制痛点**：标准草案发布、成员单位逐条提修改意见汇总
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
+| Admidio | 社团/组织会员管理（PHP） | https://github.com/Admidio/admidio |
 | 动态表单引擎（实现建议） | 字段可视化配置、校验规则、逻辑跳转；低代码底座自带时优先复用 | — |
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
+- 主体底座：Admidio —— PHP + MySQL；成员/角色/活动/名单/消息
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

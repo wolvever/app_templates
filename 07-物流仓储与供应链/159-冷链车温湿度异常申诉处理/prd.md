@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | Directus |
+| 07 物流仓储与供应链 | Fleetbase |
 
 **核心定制痛点**：温度超标报警留痕、客户签收异常确认
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
+| Fleetbase | 开源物流/车队操作系统（PHP+Node） | https://github.com/fleetbase/fleetbase |
 
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
+- 主体底座：Fleetbase —— PHP + Laravel API + Ember 前端 + Node 实时；MySQL + Redis + OSRM 路线
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

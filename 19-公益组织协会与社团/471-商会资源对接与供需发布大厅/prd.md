@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | Next.js 社区模板 |
+| 19 公益组织、协会与社团 | Galette |
 
 **核心定制痛点**：仅限会员可见的内部采购/合作需求墙
 
@@ -23,12 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Galette | 轻量协会会员管理（PHP） | https://github.com/galette/galette |
 | 门户/展示站点（实现建议） | 以 Next.js/Strapi 实现公开门户：栏目管理、检索、SEO 与移动端自适应 | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：Galette —— PHP + MySQL/PostgreSQL；会员/会费/卡片/邮件
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

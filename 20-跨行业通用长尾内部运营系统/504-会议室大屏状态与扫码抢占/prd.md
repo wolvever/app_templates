@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 20 跨行业通用“长尾内部运营”系统 | Cal.com + 平板模板 |
+| 20 跨行业通用“长尾内部运营”系统 | JimuReport |
 
 **核心定制痛点**：门外平板显示占用状态、超时未签到自动释放
 
@@ -13,23 +13,23 @@
 - **门外平板显示占用状态**：库存与状态实时更新，流转全程扫码留痕，支持盘点与对账
 - **超时未签到自动释放**：移动端扫码或拍照完成操作，自动记录时间、操作人，可选 GPS 定位留证
 
-### 通用管理功能（预约与日历基线）
+### 通用管理功能（数据看板与大屏基线）
 
-- 资源/人员日历维护，支持节假日与例外日
-- 预约规则配置：时段、容量、提前量、黑名单
-- 预约审核、改期与取消策略可配置
-- 到场核销/签到，爽约自动记录
+- 数据源连接与定时刷新，支持多数据源汇总
+- 图表拖拽配置与布局自定义
+- 指标下钻与图表联动筛选
+- 看板分享链接与查看权限控制
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Cal.com | 开源预约调度（原 cal.com 仓库，现名 cal.diy） | https://github.com/calcom/cal.diy |
+| JimuReport | 积木报表/大屏设计器（Java） | https://github.com/jeecgboot/JimuReport |
 | 平板终端页（实现建议） | 会议室外平板/门口屏：常驻全屏、定时刷新、远程配置 | — |
 
 ## 技术栈要求
 
-- 主体底座：Cal.com —— Next.js + tRPC + Prisma；数据库 PostgreSQL；支持 CalDAV/视频会议集成
+- 主体底座：JimuReport —— Java + Spring Boot + Vue3；MySQL 等数据源；在线设计报表/大屏/打印模板
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
@@ -47,28 +47,33 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/booking.md](../../docs/design/booking.md)（预约与日历）。
+完整基线见 [docs/design/dashboard.md](../../docs/design/dashboard.md)（数据看板与大屏）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "会议室大屏状态与扫码抢占 · 预约与日历"
+name: "会议室大屏状态与扫码抢占 · 数据看板与大屏"
 colors:
-  primary: "#57534E"
-  on-primary: "#FFFFFF"
-  primary-light: "#EBEAEA"
-  background: "#F5F6F8"
-  surface: "#FFFFFF"
-  on-surface: "#1F2329"
-  on-surface-variant: "#646A73"
-  outline: "#DEE0E3"
-  error: "#D83931"
-  success: "#2EA121"
+  background: "#0A0F1E"
+  surface: "#131A2E"
+  surface-high: "#1B2440"
+  on-surface: "#DCE3F5"
+  on-surface-variant: "#8C97B8"
+  primary: "#928F8C"
+  primary-source: "#57534E"
+  outline: "#2A3350"
+  error: "#F2B8B5"
+  success: "#7BD88F"
 typography:
+  kpi-number:
+    fontFamily: "JetBrains Mono, SFMono-Regular, Consolas, monospace"
+    fontSize: 36px
+    fontWeight: 700
+    lineHeight: 1.1
   headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 18px
+    fontSize: 20px
     fontWeight: 600
-    lineHeight: 1.4
+    lineHeight: 1.3
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 14px
@@ -76,7 +81,7 @@ typography:
     lineHeight: 1.6
   label-sm:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 12px
+    fontSize: 13px
     fontWeight: 400
     lineHeight: 1.4
 rounded:
@@ -101,27 +106,25 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  slot-cell:
-    backgroundColor: "{colors.primary-light}"
-    textColor: "{colors.primary}"
-    rounded: "{rounded.sm}"
-    height: 48px
-  slot-cell-disabled:
-    backgroundColor: "{colors.background}"
-    textColor: "{colors.on-surface-variant}"
-  status-chip:
-    rounded: "{rounded.full}"
-    padding: 2px 12px
-    typography: "{typography.label-sm}"
+  kpi-card:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.on-surface}"
+    rounded: "{rounded.md}"
+    padding: "{spacing.card-padding}"
+  alert-banner:
+    backgroundColor: "{colors.surface-high}"
+    textColor: "{colors.error}"
+    rounded: "{rounded.md}"
+    padding: 12px
 ```
 
 ### 设计要点
 
 - 大屏按 3 米观看距离设计：标题不小于 28px、关键数字不小于 48px；深底浅字；动效克制并在 5 秒内静止
-- 日历是首屏主角：空闲/占用/冲突三态用色块加文字双重编码
-- 不可约时段置灰并说明原因（已满/维护/黑名单）
-- 预约流程不超过 3 步：选时段、填信息、得凭证
-- 时区、重复规则与改期政策在确认页清晰展示
+- 深色背景降低长时间观看的视觉疲劳；关键指标数字不小于 36px 并使用等宽数字
+- 一屏一主题：每块面板只回答一个业务问题，避免图表堆砌
+- 异常状态用 error 色加图标双重编码，不只依赖颜色
+- 图表色板顺序固定，文本与背景对比度满足 WCAG AA
 
 ---
 

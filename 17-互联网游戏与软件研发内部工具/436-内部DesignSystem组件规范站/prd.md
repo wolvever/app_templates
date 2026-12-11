@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | Strapi / Next.js |
+| 17 互联网、游戏与软件研发内部工具 | VuePress |
 
 **核心定制痛点**：设计规范、图标库、品牌色值下载门户
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Strapi | 无头 CMS（内容门户/素材库的内容底座） | https://github.com/strapi/strapi |
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| VuePress | Vue 驱动的静态文档站 | https://github.com/vuejs/vuepress |
 
 
 ## 技术栈要求
 
-- 主体底座：Strapi —— Node.js 18+；React 管理端；数据库 PostgreSQL/MySQL/SQLite；REST/GraphQL 内容 API
-- 组合组件：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：VuePress —— Vue + Markdown；适合规范/手册类站点
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

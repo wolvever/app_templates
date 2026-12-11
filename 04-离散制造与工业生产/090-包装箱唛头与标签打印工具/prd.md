@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | Next.js + 打印模板 |
+| 04 离散制造与工业生产 | Krayin |
 
 **核心定制痛点**：按不同客户格式动态生成条码/二维码/箱贴 PDF
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Krayin | Laravel 开源 CRM（PHP） | https://github.com/krayin/laravel-crm |
 | 打印组件（实现建议） | 浏览器打印样式 + 标签打印机（TSPL/ZPL）；单据模板可视化配置 | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：Krayin —— PHP + Laravel + Vue；MySQL；线索/商机/报价/活动/邮件
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

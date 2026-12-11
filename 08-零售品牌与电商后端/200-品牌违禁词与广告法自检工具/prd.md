@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Dify + Next.js |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | nopCommerce |
 
 **核心定制痛点**：详情页/直播话术上传、AI 标注极限词与修改建议
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Dify | LLM 应用平台（AI 审核/抽取/问答） | https://github.com/langgenius/dify |
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| nopCommerce | .NET 开源商城 | https://github.com/nopSolutions/nopCommerce |
 
 
 ## 技术栈要求
 
-- 主体底座：Dify —— Python (Flask) 后端 + React 前端；PostgreSQL + 向量库；支持主流 LLM 与私有化模型
-- 组合组件：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：nopCommerce —— C# + ASP.NET Core + EF Core；SQL Server；插件体系
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

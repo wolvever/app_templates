@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | Appsmith + 工单模板 |
+| 01 高等教育与科研院所 | GLPI |
 
 **核心定制痛点**：水电/网络/宿管分类派单、完工评价与耗材统计
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| GLPI | 开源 ITSM（工单 + 资产库存） | https://github.com/glpi-project/glpi |
 | 工单组件（实现建议） | 工单流转：建单、派单、处理、回访与满意度评价 | — |
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：GLPI —— PHP 8 + 插件体系；数据库 MariaDB/MySQL
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

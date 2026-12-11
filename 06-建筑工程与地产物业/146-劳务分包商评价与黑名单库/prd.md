@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 06 建筑工程与地产物业 | RuoYi |
+| 06 建筑工程与地产物业 | Admidio |
 
 **核心定制痛点**：履约评分、安全事故记录、招标前准入查询
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| RuoYi | 企业级后台脚手架（RBAC 权限、字典、日志开箱即用） | https://github.com/yangzongzhuan/RuoYi-Vue |
+| Admidio | 社团/组织会员管理（PHP） | https://github.com/Admidio/admidio |
 
 
 ## 技术栈要求
 
-- 主体底座：RuoYi —— 后端 Java 8/11 + Spring Boot + MyBatis；前端 Vue 2 + Element UI；数据库 MySQL；缓存 Redis
+- 主体底座：Admidio —— PHP + MySQL；成员/角色/活动/名单/消息
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | Appsmith |
+| 11 农业、畜牧与食品溯源 | FISCO BCOS |
 
 **核心定制痛点**：杀菌温度/金属探测定时记录、超标拦截
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| FISCO BCOS | 国产开源区块链底层平台（微众银行） | https://github.com/FISCO-BCOS/FISCO-BCOS |
 
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：FISCO BCOS —— C++ 核心 + Java SDK；国密支持；联盟链存证/溯源/合约
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

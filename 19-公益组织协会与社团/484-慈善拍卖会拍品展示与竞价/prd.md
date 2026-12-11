@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | Next.js 实时模板 |
+| 19 公益组织、协会与社团 | n8n |
 
 **核心定制痛点**：线下/线上同步出价、成交确认单生成
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| n8n | 工作流自动化编排（通知/数据同步） | https://github.com/n8n-io/n8n |
 | 定制模块（实现建议） | 按业务规则定制的功能模块，字段与流程可配置 | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：n8n —— Node.js 20+；可视化编排；数据库 SQLite/PostgreSQL；400+ 集成节点
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

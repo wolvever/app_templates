@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | Appsmith |
+| 07 物流仓储与供应链 | UVdesk |
 
 **核心定制痛点**：拦截件/虚假签收申诉材料归集与时效追踪
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| UVdesk | 开源帮助台（Symfony） | https://github.com/uvdesk/community-skeleton |
 
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：UVdesk —— PHP + Symfony + Vue；MySQL；多渠道工单 + 知识库
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | Flowable + 表单模板 |
+| 01 高等教育与科研院所 | Dify |
 
 **核心定制痛点**：选用理由填报、三级审核流、书商采购清单导出
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Flowable | BPMN 2.0 工作流引擎（多级审批） | https://github.com/flowable/flowable-engine |
+| Dify | LLM 应用平台（AI 审核/抽取/问答） | https://github.com/langgenius/dify |
 | 动态表单引擎（实现建议） | 字段可视化配置、校验规则、逻辑跳转；低代码底座自带时优先复用 | — |
 
 ## 技术栈要求
 
-- 主体底座：Flowable —— Java 11+；可嵌入 Spring Boot 或独立部署；数据库 MySQL/PostgreSQL
+- 主体底座：Dify —— Python (Flask) 后端 + React 前端；PostgreSQL + 向量库；支持主流 LLM 与私有化模型
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

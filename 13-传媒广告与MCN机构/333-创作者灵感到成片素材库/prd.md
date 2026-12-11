@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | Outline + Dify |
+| 13 传媒、广告与 MCN 机构 | Directus |
 
 **核心定制痛点**：爆款拆解标签、分镜脚本库、AI 辅助改写
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Outline | 团队知识库（Notion 开源替代） | https://github.com/outline/outline |
-| Dify | LLM 应用平台（AI 审核/抽取/问答） | https://github.com/langgenius/dify |
+| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
 
 
 ## 技术栈要求
 
-- 主体底座：Outline —— Node.js 18+；React；数据库 PostgreSQL；缓存 Redis；支持 OIDC 登录
-- 组合组件：Dify —— Python (Flask) 后端 + React 前端；PostgreSQL + 向量库；支持主流 LLM 与私有化模型
+- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

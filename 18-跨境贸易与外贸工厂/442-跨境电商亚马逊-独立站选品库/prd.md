@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | Teable / NocoBase |
+| 18 跨境贸易与外贸工厂 | Fecmall |
 
 **核心定制痛点**：竞品数据/毛利测算/专利排查、老板审批立项
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Teable | 开源多维表格（实时协同） | https://github.com/teableio/teable |
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| Fecmall | 开源电商系统（Yii2） | https://github.com/fecshop/yii2_fecshop |
 
 
 ## 技术栈要求
 
-- 主体底座：Teable —— TypeScript 全栈（Next.js + NestJS）；数据库 PostgreSQL；实时协同
-- 组合组件：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：Fecmall —— PHP + Yii2；MySQL + Redis + MongoDB；多语言跨境商城
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

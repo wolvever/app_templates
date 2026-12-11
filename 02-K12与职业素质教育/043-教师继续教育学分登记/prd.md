@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | RuoYi |
+| 02 K12 与职业/素质教育 | Forma LMS |
 
 **核心定制痛点**：外出培训证明上传、校内认定折算、年终汇总
 
@@ -14,24 +14,23 @@
 - **校内认定折算**：线上提交申请，多级审批流程可配置，支持驳回、加签与全程留痕
 - **年终汇总**：多维度统计看板，指标口径可配置，支持导出 Excel
 
-### 通用管理功能（企业管理后台基线）
+### 通用管理功能（表单与测评基线）
 
-- 角色权限（RBAC）与菜单级、按钮级权限控制
-- 操作日志与登录日志，关键动作可追溯
-- Excel 批量导入导出，导入前校验并生成错误报告
-- 列表多条件筛选、列显示配置与排序记忆
-- 系统参数与数据字典后台可配置
+- 表单字段拖拽配置，支持逻辑跳转与必填校验
+- 答卷/评分自动汇总统计与导出
+- 匿名/实名可配置，防重复提交
+- 微信/链接/二维码多渠道分发
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| RuoYi | 企业级后台脚手架（RBAC 权限、字典、日志开箱即用） | https://github.com/yangzongzhuan/RuoYi-Vue |
+| Forma LMS | 企业培训 LMS（PHP） | https://github.com/formalms/formalms |
 
 
 ## 技术栈要求
 
-- 主体底座：RuoYi —— 后端 Java 8/11 + Spring Boot + MyBatis；前端 Vue 2 + Element UI；数据库 MySQL；缓存 Redis
+- 主体底座：Forma LMS —— PHP + MySQL；课程/教室培训混合/证书/报表
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -47,34 +46,27 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/admin.md](../../docs/design/admin.md)（企业管理后台）。
+完整基线见 [docs/design/form.md](../../docs/design/form.md)（表单与测评）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "教师继续教育学分登记 · 企业管理后台"
+name: "教师继续教育学分登记 · 表单与测评"
 colors:
   primary: "#0D9488"
   on-primary: "#FFFFFF"
   primary-light: "#E2F2F1"
-  primary-dark: "#0B7E74"
   background: "#F5F6F8"
   surface: "#FFFFFF"
   on-surface: "#1F2329"
   on-surface-variant: "#646A73"
   outline: "#DEE0E3"
   error: "#D83931"
-  success: "#2EA121"
 typography:
-  headline-lg:
-    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 20px
-    fontWeight: 600
-    lineHeight: 1.4
   headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 16px
+    fontSize: 18px
     fontWeight: 600
-    lineHeight: 1.5
+    lineHeight: 1.4
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 14px
@@ -107,28 +99,29 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  button-primary:
+  input-field:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.on-surface}"
+    rounded: "{rounded.md}"
+    height: 40px
+    padding: 0 12px
+  input-field-focus:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.on-surface}"
+  button-submit:
     backgroundColor: "{colors.primary}"
     textColor: "{colors.on-primary}"
     rounded: "{rounded.md}"
-    height: 32px
-    padding: 0 16px
-  button-primary-hover:
-    backgroundColor: "{colors.primary-dark}"
-  data-table-row:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.on-surface}"
     height: 40px
-  data-table-row-hover:
-    backgroundColor: "{colors.primary-light}"
+    padding: 0 24px
 ```
 
 ### 设计要点
 
-- 表格是核心载体：默认行高 40px，可切换 32px 紧凑模式；长文本省略并提供悬浮全文
-- 页面遵循「查询区 — 表格区 — 分页区」结构；每屏仅一个实心 primary 主按钮
-- 表单按分组卡片组织，必填项前置，错误提示就地显示在字段下方
-- 侧边导航可折叠，面包屑定位当前位置；正文 14px 保证一屏信息密度
+- 问题分组呈现并显示进度，长表单支持断点续填
+- 输入框高度不小于 40px，标签置顶，错误就地提示
+- 评分/量表控件触控友好，选项不小于 44px
+- 提交前给摘要确认页，提交后给明确凭证（编号/二维码）
 
 ---
 

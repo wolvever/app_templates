@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 06 建筑工程与地产物业 | NocoBase + 账单模板 |
+| 06 建筑工程与地产物业 | DocuSeal |
 
 **核心定制痛点**：免租期/递增率/物业费/水电公摊自定义算费
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| DocuSeal | 开源电子签（Ruby，体验佳） | https://github.com/docusealco/docuseal |
 | 账单组件（实现建议） | 账单生成、核销与逾期提醒，支持导出对账 | — |
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：DocuSeal —— Ruby on Rails + Vue；PostgreSQL/SQLite；模板/签署请求/提醒/审计
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

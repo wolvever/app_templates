@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | NocoBase + H5 表单 |
+| 02 K12 与职业/素质教育 | OhMyForm |
 
 **核心定制痛点**：保险信息收集、大巴/房间分组、紧急联系人
 
@@ -14,24 +14,23 @@
 - **大巴/房间分组**：按可配置规则自动分配或匹配，支持人工调整，过程留痕可复核
 - **紧急联系人**：作为核心功能提供，流程与字段可按本单位规则配置
 
-### 通用管理功能（移动 H5 应用基线）
+### 通用管理功能（表单与测评基线）
 
-- 微信/手机号验证码一键登录，可选绑定企业微信
-- 微信订阅消息/短信通知业务进度
-- 表单草稿本地暂存，弱网环境可离线填写后补传
-- 个人中心：我的提交、我的审批、我的预约
+- 表单字段拖拽配置，支持逻辑跳转与必填校验
+- 答卷/评分自动汇总统计与导出
+- 匿名/实名可配置，防重复提交
+- 微信/链接/二维码多渠道分发
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| OhMyForm | 开源表单收集（Typeform 替代） | https://github.com/ohmyform/ohmyform |
 | 动态表单引擎（实现建议） | 字段可视化配置、校验规则、逻辑跳转；低代码底座自带时优先复用 | — |
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
-- 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
+- 主体底座：OhMyForm —— Node.js + NestJS + React；MongoDB；拖拽建表/嵌入/通知
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -47,20 +46,20 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/mobile.md](../../docs/design/mobile.md)（移动 H5 应用）。
+完整基线见 [docs/design/form.md](../../docs/design/form.md)（表单与测评）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "研学旅行报名与安全分组 · 移动 H5 应用"
+name: "研学旅行报名与安全分组 · 表单与测评"
 colors:
   primary: "#0D9488"
   on-primary: "#FFFFFF"
   primary-light: "#E2F2F1"
-  background: "#F7F8FA"
+  background: "#F5F6F8"
   surface: "#FFFFFF"
-  on-surface: "#191F28"
-  on-surface-variant: "#8590A0"
-  outline: "#E5E6EB"
+  on-surface: "#1F2329"
+  on-surface-variant: "#646A73"
+  outline: "#DEE0E3"
   error: "#D83931"
 typography:
   headline-md:
@@ -70,7 +69,7 @@ typography:
     lineHeight: 1.4
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 15px
+    fontSize: 14px
     fontWeight: 400
     lineHeight: 1.6
   label-sm:
@@ -78,11 +77,6 @@ typography:
     fontSize: 12px
     fontWeight: 400
     lineHeight: 1.4
-  button-md:
-    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 16px
-    fontWeight: 500
-    lineHeight: 1
 rounded:
   sm: 4px
   md: 6px
@@ -105,25 +99,29 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  button-primary:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
-    typography: "{typography.button-md}"
-    rounded: "{rounded.full}"
-    height: 44px
-  list-card:
+  input-field:
     backgroundColor: "{colors.surface}"
     textColor: "{colors.on-surface}"
-    rounded: "{rounded.lg}"
-    padding: "{spacing.card-padding}"
+    rounded: "{rounded.md}"
+    height: 40px
+    padding: 0 12px
+  input-field-focus:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.on-surface}"
+  button-submit:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.on-primary}"
+    rounded: "{rounded.md}"
+    height: 40px
+    padding: 0 24px
 ```
 
 ### 设计要点
 
-- 单手操作：主按钮固定在底部安全区上方，触控目标不小于 44px
-- 一页一事：每屏只完成一个任务，减少跳转与滚动
-- 扫码/打卡等高频操作给出震动或动效即时反馈
-- 弱网场景：骨架屏加载、表单本地暂存、失败可重试
+- 问题分组呈现并显示进度，长表单支持断点续填
+- 输入框高度不小于 40px，标签置顶，错误就地提示
+- 评分/量表控件触控友好，选项不小于 44px
+- 提交前给摘要确认页，提交后给明确凭证（编号/二维码）
 
 ---
 

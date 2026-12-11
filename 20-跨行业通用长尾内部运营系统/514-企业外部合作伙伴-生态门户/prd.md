@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 20 跨行业通用“长尾内部运营”系统 | Payload CMS + Next.js |
+| 20 跨行业通用“长尾内部运营”系统 | Drupal |
 
 **核心定制痛点**：渠道商/供应商统一登录下载资料、查政策、提工单
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Payload CMS | TypeScript 原生无头 CMS（代码即配置） | https://github.com/payloadcms/payload |
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Drupal | 企业级 CMS（复杂内容建模） | https://github.com/drupal/drupal |
 
 
 ## 技术栈要求
 
-- 主体底座：Payload CMS —— TypeScript/Next.js；数据库 PostgreSQL/MongoDB；字段级权限
-- 组合组件：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：Drupal —— PHP 8 + Symfony 组件；MySQL/PostgreSQL；字段化内容建模 + 细粒度权限
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

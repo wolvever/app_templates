@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | Appsmith |
+| 17 互联网、游戏与软件研发内部工具 | ToolJet |
 
 **核心定制痛点**：测试员传界面爆框/错译截图、直接关联研发修复
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| ToolJet | 内部工具低代码平台 | https://github.com/ToolJet/ToolJet |
 
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：ToolJet —— NestJS + React；数据库 PostgreSQL；拖拽生成，支持 JS 扩展
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

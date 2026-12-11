@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | Next.js + 公式引擎 |
+| 04 离散制造与工业生产 | Invoice Ninja |
 
 **核心定制痛点**：按材料/工艺/表面处理/工时自动核算报价单
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Invoice Ninja | 开源发票与费用管理（PHP） | https://github.com/invoiceninja/invoiceninja |
 | 公式/报价引擎（实现建议） | 规则与公式后台可配置（建议表达式引擎如 Aviator/expr），结果留痕可复核 | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：Invoice Ninja —— PHP + Laravel + React/Flutter；MySQL；发票/报价/支付/费用报销
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

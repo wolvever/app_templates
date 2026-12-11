@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | NocoBase |
+| 11 农业、畜牧与食品溯源 | farmOS |
 
 **核心定制痛点**：批次疫苗接种提醒、兽药休药期管控
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| farmOS | 开源农场管理（Drupal/PHP） | https://github.com/farmOS/farmOS |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：farmOS —— PHP + Drupal；PostgreSQL + PostGIS；地块/种植/养殖/投入品记录
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

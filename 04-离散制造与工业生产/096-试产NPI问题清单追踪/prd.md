@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | Directus / Plane（开源项目管理） |
+| 04 离散制造与工业生产 | Kimai |
 
 **核心定制痛点**：研发/工艺/生产跨部门拉通、问题关闭率统计
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
-| Plane | 开源项目管理（Jira/Linear 替代） | https://github.com/makeplane/plane |
+| Kimai | 开源工时记录与统计（PHP） | https://github.com/kimai/kimai |
 
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
-- 组合组件：Plane —— Python (Django) 后端 + Next.js 前端；数据库 PostgreSQL；Redis 队列
+- 主体底座：Kimai —— PHP + Symfony + Vue；MySQL/MariaDB/SQLite；工时/项目/客户/导出/发票
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

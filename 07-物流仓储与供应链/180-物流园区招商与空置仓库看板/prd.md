@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | Strapi + Cal.com |
+| 07 物流仓储与供应链 | Grafana |
 
 **核心定制痛点**：库房面积/层高/月台参数展示与看库预约
 
@@ -23,14 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Strapi | 无头 CMS（内容门户/素材库的内容底座） | https://github.com/strapi/strapi |
-| Cal.com | 开源预约调度（原 cal.com 仓库，现名 cal.diy） | https://github.com/calcom/cal.diy |
+| Grafana | 开源可观测性看板（Go+React） | https://github.com/grafana/grafana |
 
 
 ## 技术栈要求
 
-- 主体底座：Strapi —— Node.js 18+；React 管理端；数据库 PostgreSQL/MySQL/SQLite；REST/GraphQL 内容 API
-- 组合组件：Cal.com —— Next.js + tRPC + Prisma；数据库 PostgreSQL；支持 CalDAV/视频会议集成
+- 主体底座：Grafana —— Go 后端 + React 前端；接 Prometheus/Loki/各类 SQL；告警/面板变量
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

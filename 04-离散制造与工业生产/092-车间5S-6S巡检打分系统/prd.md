@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | Appsmith 移动端 |
+| 04 离散制造与工业生产 | openMAINT |
 
 **核心定制痛点**：区域拍照扣分、整改前后对比、红黑榜公示
 
@@ -25,13 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| openMAINT | 开源物业设施维护管理（Java，基于 CMDBuild） | https://github.com/tecnoteca/openmaint |
 
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
-- 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
+- 主体底座：openMAINT —— Java + Tomcat + ExtJS；PostgreSQL/PostGIS；楼宇/维护工单/巡检/空间
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

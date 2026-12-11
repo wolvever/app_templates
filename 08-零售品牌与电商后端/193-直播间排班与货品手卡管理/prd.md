@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Notion 替代 / Outline |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Medusa |
 
 **核心定制痛点**：主播/助播排班、当场商品卖点/价格/库存手卡
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| AppFlowy | Notion 开源替代（本地优先） | https://github.com/AppFlowy-IO/AppFlowy |
-| Outline | 团队知识库（Notion 开源替代） | https://github.com/outline/outline |
+| Medusa | 开源电商引擎（Node） | https://github.com/medusajs/medusa |
 
 
 ## 技术栈要求
 
-- 主体底座：AppFlowy —— Rust 后端 + Flutter 客户端；本地优先存储
-- 组合组件：Outline —— Node.js 18+；React；数据库 PostgreSQL；缓存 Redis；支持 OIDC 登录
+- 主体底座：Medusa —— Node.js + TypeScript + React 管理端；PostgreSQL + Redis；模块化商务
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

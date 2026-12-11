@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | GLPI / 工单模板 |
+| 03 医疗卫生与大健康 | Koha |
 
 **核心定制痛点**：医生提交文献求助、馆员代查回传
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| GLPI | 开源 ITSM（工单 + 资产库存） | https://github.com/glpi-project/glpi |
+| Koha | 国际主流开源图书馆管理系统（ILS） | https://github.com/Koha-Community/Koha |
 | 工单组件（实现建议） | 工单流转：建单、派单、处理、回访与满意度评价 | — |
 
 ## 技术栈要求
 
-- 主体底座：GLPI —— PHP 8 + 插件体系；数据库 MariaDB/MySQL
+- 主体底座：Koha —— Perl + MySQL/MariaDB + Zebra/Elasticsearch；MARC 编目/流通/OPAC
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

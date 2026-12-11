@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | n8n + Dify + Next.js |
+| 09 金融、保险与投资机构 | Novu |
 
 **核心定制痛点**：抓取持仓主体负面新闻、AI 摘要推送风控群
 
@@ -25,16 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| n8n | 工作流自动化编排（通知/数据同步） | https://github.com/n8n-io/n8n |
-| Dify | LLM 应用平台（AI 审核/抽取/问答） | https://github.com/langgenius/dify |
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Novu | 开源通知基础设施（Node） | https://github.com/novuhq/novu |
 
 
 ## 技术栈要求
 
-- 主体底座：n8n —— Node.js 20+；可视化编排；数据库 SQLite/PostgreSQL；400+ 集成节点
-- 组合组件：Dify —— Python (Flask) 后端 + React 前端；PostgreSQL + 向量库；支持主流 LLM 与私有化模型
-- 组合组件：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：Novu —— Node.js + NestJS + React；MongoDB + Redis；邮件/短信/推送/站内信统一编排
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

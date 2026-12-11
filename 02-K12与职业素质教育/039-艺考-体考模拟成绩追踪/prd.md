@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | Metabase + Supabase |
+| 02 K12 与职业/素质教育 | Leantime |
 
 **核心定制痛点**：每次模考分项成绩曲线、目标院校差距分析
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Metabase | 开源 BI 看板（业务库直连建模） | https://github.com/metabase/metabase |
-| Supabase | 开源 BaaS（认证/数据库/存储/实时推送） | https://github.com/supabase/supabase |
+| Leantime | 面向非 PM 的项目管理（PHP） | https://github.com/Leantime/leantime |
 
 
 ## 技术栈要求
 
-- 主体底座：Metabase —— Clojure 后端 + React 前端；元数据库 PostgreSQL/MySQL；直连各类 SQL 数据源
-- 组合组件：Supabase —— PostgreSQL + PostgREST + GoTrue 认证 + Storage + Realtime；可 Docker 自建
+- 主体底座：Leantime —— PHP + MySQL/MariaDB；目标/里程碑/看板/创意板/工时
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

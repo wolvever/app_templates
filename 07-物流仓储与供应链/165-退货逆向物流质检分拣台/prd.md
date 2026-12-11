@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | Appsmith + 扫码模板 |
+| 07 物流仓储与供应链 | JeecgBoot |
 
 **核心定制痛点**：退回包裹扫码、判责（良品/次品/报废）、入库
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| JeecgBoot | 低代码企业后台（在线表单/报表、代码生成器） | https://github.com/jeecgboot/JeecgBoot |
 | 扫码/核销组件（实现建议） | H5 调起摄像头扫码（html5-qrcode）或微信 JSSDK 扫码；核销记录防重 | https://github.com/mebjas/html5-qrcode |
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：JeecgBoot —— 后端 Java 8/17 + Spring Boot + MyBatis-Plus；前端 Vue 3 + Ant Design Vue；数据库 MySQL；缓存 Redis
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

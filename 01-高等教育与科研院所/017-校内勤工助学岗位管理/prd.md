@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | RuoYi 轻量模板 |
+| 01 高等教育与科研院所 | Kimai |
 
 **核心定制痛点**：岗位发布、工时打卡、贫困生库校验与发放表
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| RuoYi | 企业级后台脚手架（RBAC 权限、字典、日志开箱即用） | https://github.com/yangzongzhuan/RuoYi-Vue |
+| Kimai | 开源工时记录与统计（PHP） | https://github.com/kimai/kimai |
 
 
 ## 技术栈要求
 
-- 主体底座：RuoYi —— 后端 Java 8/11 + Spring Boot + MyBatis；前端 Vue 2 + Element UI；数据库 MySQL；缓存 Redis
+- 主体底座：Kimai —— PHP + Symfony + Vue；MySQL/MariaDB/SQLite；工时/项目/客户/导出/发票
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

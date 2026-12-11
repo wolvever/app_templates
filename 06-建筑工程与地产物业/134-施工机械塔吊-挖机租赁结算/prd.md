@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 06 建筑工程与地产物业 | NocoBase |
+| 06 建筑工程与地产物业 | openMAINT |
 
 **核心定制痛点**：台班打卡、停工扣减、燃油消耗与月结对账
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| openMAINT | 开源物业设施维护管理（Java，基于 CMDBuild） | https://github.com/tecnoteca/openmaint |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：openMAINT —— Java + Tomcat + ExtJS；PostgreSQL/PostGIS；楼宇/维护工单/巡检/空间
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

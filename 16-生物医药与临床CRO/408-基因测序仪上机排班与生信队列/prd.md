@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | Cal.com + NocoBase |
+| 16 生物医药与临床 CRO | n8n |
 
 **核心定制痛点**：测序芯片凑单、上机排期、下机数据交付通知
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Cal.com | 开源预约调度（原 cal.com 仓库，现名 cal.diy） | https://github.com/calcom/cal.diy |
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| n8n | 工作流自动化编排（通知/数据同步） | https://github.com/n8n-io/n8n |
 
 
 ## 技术栈要求
 
-- 主体底座：Cal.com —— Next.js + tRPC + Prisma；数据库 PostgreSQL；支持 CalDAV/视频会议集成
-- 组合组件：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：n8n —— Node.js 20+；可视化编排；数据库 SQLite/PostgreSQL；400+ 集成节点
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

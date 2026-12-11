@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | Next.js + 会议模板 |
+| 01 高等教育与科研院所 | Indico |
 
 **核心定制痛点**：摘要评审、分论坛排期、缴费开票与邀请函生成
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Indico | CERN 开源会议/活动管理平台（Python） | https://github.com/indico/indico |
 | 会议管理组件（实现建议） | 报名、议程、签到与纪要归档 | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：Indico —— Python + Flask + React；PostgreSQL + Redis；会议/议程/摘要评审/注册签到
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

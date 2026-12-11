@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | Next.js + Supabase |
+| 19 公益组织、协会与社团 | Decidim |
 
 **核心定制痛点**：企业在线申报材料、专家盲审打分、公示投票
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
-| Supabase | 开源 BaaS（认证/数据库/存储/实时推送） | https://github.com/supabase/supabase |
+| Decidim | 参与式民主平台（Ruby，市政/校园共治） | https://github.com/decidim/decidim |
 
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
-- 组合组件：Supabase —— PostgreSQL + PostgREST + GoTrue 认证 + Storage + Realtime；可 Docker 自建
+- 主体底座：Decidim —— Ruby on Rails + GraphQL + React；PostgreSQL + Redis；提案/投票/预算/会议
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

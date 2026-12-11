@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 15 汽车、出行与后市场 | RuoYi |
+| 15 汽车、出行与后市场 | go-admin |
 
 **核心定制痛点**：退役电池扫码建档、容量分选、去向合规追溯
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| RuoYi | 企业级后台脚手架（RBAC 权限、字典、日志开箱即用） | https://github.com/yangzongzhuan/RuoYi-Vue |
+| go-admin | Golang 后台管理脚手架 | https://github.com/go-admin-team/go-admin |
 
 
 ## 技术栈要求
 
-- 主体底座：RuoYi —— 后端 Java 8/11 + Spring Boot + MyBatis；前端 Vue 2 + Element UI；数据库 MySQL；缓存 Redis
+- 主体底座：go-admin —— Go + Gin + GORM；前端 Vue2/3 + Element；MySQL；Casbin 权限
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

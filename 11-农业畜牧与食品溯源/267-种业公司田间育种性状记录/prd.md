@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | Directus 移动端 |
+| 11 农业、畜牧与食品溯源 | FISCO BCOS |
 
 **核心定制痛点**：手机端田间录入株高/抗病性/产量、照片关联
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
+| FISCO BCOS | 国产开源区块链底层平台（微众银行） | https://github.com/FISCO-BCOS/FISCO-BCOS |
 
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
+- 主体底座：FISCO BCOS —— C++ 核心 + Java SDK；国密支持；联盟链存证/溯源/合约
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

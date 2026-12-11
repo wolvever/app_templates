@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | NocoBase / Teable |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Saleor |
 
 **核心定制痛点**：寄样申请、物流签收、排期提醒、产出复盘
 
@@ -27,14 +27,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
-| Teable | 开源多维表格（实时协同） | https://github.com/teableio/teable |
+| Saleor | GraphQL 电商引擎（Python） | https://github.com/saleor/saleor |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
-- 组合组件：Teable —— TypeScript 全栈（Next.js + NestJS）；数据库 PostgreSQL；实时协同
+- 主体底座：Saleor —— Python + Django + GraphQL + React 管理端；PostgreSQL + Redis
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

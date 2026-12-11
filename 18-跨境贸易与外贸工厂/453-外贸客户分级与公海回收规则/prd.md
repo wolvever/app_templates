@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | RuoYi 轻量 CRM |
+| 18 跨境贸易与外贸工厂 | Twenty |
 
 **核心定制痛点**：长期未跟进客户自动掉公海、撞单查重
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| RuoYi | 企业级后台脚手架（RBAC 权限、字典、日志开箱即用） | https://github.com/yangzongzhuan/RuoYi-Vue |
+| Twenty | 现代开源 CRM（Node/TS） | https://github.com/twentyhq/twenty |
 
 
 ## 技术栈要求
 
-- 主体底座：RuoYi —— 后端 Java 8/11 + Spring Boot + MyBatis；前端 Vue 2 + Element UI；数据库 MySQL；缓存 Redis
+- 主体底座：Twenty —— TypeScript + NestJS + React；PostgreSQL；联系人/商机/任务/邮件同步
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

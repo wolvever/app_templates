@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | Next.js H5 + 地图模板 |
+| 02 K12 与职业/素质教育 | n8n |
 
 **核心定制痛点**：站点排班、请假同步、家长端发车通知
 
@@ -25,14 +25,13 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| n8n | 工作流自动化编排（通知/数据同步） | https://github.com/n8n-io/n8n |
 | 移动 H5 端（实现建议） | 移动优先 H5（Vue/React），微信内可用；复用同一后端 API | — |
 | 地图组件（实现建议） | 高德/腾讯地图 JS API 或 Leaflet + 天地图；Key 后台可配置 | https://github.com/Leaflet/Leaflet |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
-- 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
+- 主体底座：n8n —— Node.js 20+；可视化编排；数据库 SQLite/PostgreSQL；400+ 集成节点
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

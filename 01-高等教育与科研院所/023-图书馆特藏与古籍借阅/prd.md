@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | Directus + 预约模板 |
+| 01 高等教育与科研院所 | Koha |
 
 **核心定制痛点**：权限分级、阅览室预约、数字化扫描申请
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
+| Koha | 国际主流开源图书馆管理系统（ILS） | https://github.com/Koha-Community/Koha |
 | 预约/叫号组件（实现建议） | 资源日历 + 冲突检测 + 排队叫号；可复用 Cal.com 的调度内核 | — |
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
+- 主体底座：Koha —— Perl + MySQL/MariaDB + Zebra/Elasticsearch；MARC 编目/流通/OPAC
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

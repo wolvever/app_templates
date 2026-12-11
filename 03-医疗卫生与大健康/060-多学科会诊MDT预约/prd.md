@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | Cal.com + Next.js |
+| 03 医疗卫生与大健康 | LibreHealth EHR |
 
 **核心定制痛点**：跨科专家时间协调、病历资料汇总、会诊纪要
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Cal.com | 开源预约调度（原 cal.com 仓库，现名 cal.diy） | https://github.com/calcom/cal.diy |
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| LibreHealth EHR | 开源电子健康档案（PHP） | https://github.com/LibreHealthIO/lh-ehr |
 
 
 ## 技术栈要求
 
-- 主体底座：Cal.com —— Next.js + tRPC + Prisma；数据库 PostgreSQL；支持 CalDAV/视频会议集成
-- 组合组件：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：LibreHealth EHR —— PHP + MySQL/MariaDB；病历/预约/账单/处方
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

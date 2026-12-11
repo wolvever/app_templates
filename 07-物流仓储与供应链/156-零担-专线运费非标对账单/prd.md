@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | NocoBase + 计算引擎 |
+| 07 物流仓储与供应链 | Akaunting |
 
 **核心定制痛点**：泡重比、提送货费、上楼费等复杂杂费自动核对
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| Akaunting | 开源在线会计（PHP） | https://github.com/akaunting/akaunting |
 | 公式/报价引擎（实现建议） | 规则与公式后台可配置（建议表达式引擎如 Aviator/expr），结果留痕可复核 | — |
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：Akaunting —— PHP + Laravel + Vue；MySQL；发票/账单/费用/报表/多公司
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

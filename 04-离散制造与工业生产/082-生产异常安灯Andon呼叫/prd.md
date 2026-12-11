@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | Next.js + WebSocket 大屏 |
+| 04 离散制造与工业生产 | ThingsBoard |
 
 **核心定制痛点**：缺料/设备/品质一键呼叫、响应计时与升级推送
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| ThingsBoard | 开源 IoT 平台（Java） | https://github.com/thingsboard/thingsboard |
 | 实时大屏（实现建议） | WebSocket 实时推送 + ECharts 大屏，断线自动重连 | https://github.com/apache/echarts |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：ThingsBoard —— Java + Spring + Angular；PostgreSQL/Cassandra + Kafka 可选；设备接入/规则链/看板
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

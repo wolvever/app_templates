@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 06 建筑工程与地产物业 | Directus |
+| 06 建筑工程与地产物业 | Plane |
 
 **核心定制痛点**：项目归属、图纸份数统计、内部成本分摊
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
+| Plane | 开源项目管理（Jira/Linear 替代） | https://github.com/makeplane/plane |
 
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
+- 主体底座：Plane —— Python (Django) 后端 + Next.js 前端；数据库 PostgreSQL；Redis 队列
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

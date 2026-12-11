@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 10 政务、园区与公共事业 | Directus + Formbricks |
+| 10 政务、园区与公共事业 | Next.js |
 
 **核心定制痛点**：多部门报表合并填报、一次录入多表复用
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
-| Formbricks | 开源问卷/表单调研平台 | https://github.com/formbricks/formbricks |
+| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
 
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
-- 组合组件：Formbricks —— Next.js + TypeScript；数据库 PostgreSQL；网站/App 内嵌问卷 SDK
+- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

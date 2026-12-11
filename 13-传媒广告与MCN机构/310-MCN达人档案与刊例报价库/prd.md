@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | NocoBase + 导出模板 |
+| 13 传媒、广告与 MCN 机构 | Omeka |
 
 **核心定制痛点**：达人粉丝画像、最新报价、档期查询、一键导出 PPT
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| Omeka | 数字馆藏/特藏展示平台（PHP） | https://github.com/omeka/Omeka |
 | 定制模块（实现建议） | 按业务规则定制的功能模块，字段与流程可配置 | — |
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：Omeka —— PHP + Zend + MySQL；Dublin Core 元数据；展览/藏品/档案展示
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

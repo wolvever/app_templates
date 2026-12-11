@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | Directus + Metabase |
+| 09 金融、保险与投资机构 | Apache Superset |
 
 **核心定制痛点**：被投公司 CFO 定时填报财报、自动生成组合看板
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
-| Metabase | 开源 BI 看板（业务库直连建模） | https://github.com/metabase/metabase |
+| Apache Superset | 开源 BI 可视化平台 | https://github.com/apache/superset |
 
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
-- 组合组件：Metabase —— Clojure 后端 + React 前端；元数据库 PostgreSQL/MySQL；直连各类 SQL 数据源
+- 主体底座：Apache Superset —— Python (Flask) + React；元数据库 PostgreSQL/MySQL；对接 Druid/ClickHouse/各类 SQL
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

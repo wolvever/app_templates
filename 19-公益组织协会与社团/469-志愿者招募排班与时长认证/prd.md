@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | Next.js + PDF 模板 |
+| 19 公益组织、协会与社团 | Tendenci |
 
 **核心定制痛点**：活动报名、现场签到签退、一键导出志愿证明
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Tendenci | 协会/校友会管理系统（Python） | https://github.com/tendenci/tendenci |
 | PDF/单据生成（实现建议） | 服务端模板渲染 PDF：Puppeteer（Node）/ OpenHTMLtoPDF（Java） | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：Tendenci —— Python + Django；PostgreSQL；会员/活动/账单/内容站一体
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | Snipe-IT |
+| 07 物流仓储与供应链 | osTicket |
 
 **核心定制痛点**：电瓶保养、年检提醒、故障报修
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Snipe-IT | 开源 IT 资产管理（条码标签/领用归还） | https://github.com/grokability/snipe-it |
+| osTicket | 经典开源工单系统（PHP） | https://github.com/osTicket/osTicket |
 
 
 ## 技术栈要求
 
-- 主体底座：Snipe-IT —— PHP 8 + Laravel；数据库 MySQL/MariaDB；内置条码/二维码标签打印
+- 主体底座：osTicket —— PHP 8 + MySQL；邮件取票 + SLA + 知识库
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

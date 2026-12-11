@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 12 文旅、酒店与会展演艺 | Cal.com + Snipe-IT |
+| 12 文旅、酒店与会展演艺 | MRBS |
 
 **核心定制痛点**：教练等级定价、时段预约、装备租借归还
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Cal.com | 开源预约调度（原 cal.com 仓库，现名 cal.diy） | https://github.com/calcom/cal.diy |
-| Snipe-IT | 开源 IT 资产管理（条码标签/领用归还） | https://github.com/grokability/snipe-it |
+| MRBS | 会议室预约系统（PHP） | https://github.com/meeting-room-booking-system/mrbs |
 
 
 ## 技术栈要求
 
-- 主体底座：Cal.com —— Next.js + tRPC + Prisma；数据库 PostgreSQL；支持 CalDAV/视频会议集成
-- 组合组件：Snipe-IT —— PHP 8 + Laravel；数据库 MySQL/MariaDB；内置条码/二维码标签打印
+- 主体底座：MRBS —— PHP + MySQL/PostgreSQL；房间日历 + 冲突检测 + 周期预约
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

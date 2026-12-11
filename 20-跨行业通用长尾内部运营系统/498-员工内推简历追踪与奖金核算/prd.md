@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 20 跨行业通用“长尾内部运营”系统 | NocoBase |
+| 20 跨行业通用“长尾内部运营”系统 | OpenCATS |
 
 **核心定制痛点**：内推码生成、面试进度透明、过试用期提醒发奖
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| OpenCATS | 开源招聘 ATS（PHP） | https://github.com/opencats/OpenCATS |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：OpenCATS —— PHP + MySQL；职位/简历/候选人管道/面试
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

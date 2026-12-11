@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 06 建筑工程与地产物业 | NocoBase |
+| 06 建筑工程与地产物业 | OpenProject |
 
 **核心定制痛点**：分包商填报工程量、监理复核、进度款申请
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| OpenProject | 企业项目管理（Ruby） | https://github.com/opf/openproject |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：OpenProject —— Ruby on Rails + Angular；PostgreSQL；计划/甘特/成本/会议纪要/BIM 可选
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

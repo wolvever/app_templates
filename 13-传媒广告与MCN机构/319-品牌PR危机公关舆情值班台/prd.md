@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | Appsmith |
+| 13 传媒、广告与 MCN 机构 | Guns |
 
 **核心定制痛点**：负面信息分级、响应口径库、处置进度追踪
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| Guns | Java 快速开发平台（后台脚手架） | https://github.com/stylefeng/Guns |
 
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：Guns —— Spring Boot + Vue + Element UI；MySQL；内置代码生成
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | Directus |
+| 16 生物医药与临床 CRO | OpenClinica |
 
 **核心定制痛点**：小鼠品系/基因型/出生日期记录、笼位费核算
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
+| OpenClinica | 临床数据采集 EDC（REDCap 的开源替代之一） | https://github.com/OpenClinica/OpenClinica |
 
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
+- 主体底座：OpenClinica —— Java + Tomcat；数据库 PostgreSQL；符合临床数据规范（CDISC）
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

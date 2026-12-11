@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | Flowable + Appsmith |
+| 17 互联网、游戏与软件研发内部工具 | RuoYi-Vue-Plus |
 
 **核心定制痛点**：临时申请查生产库脱敏数据、到期自动收回
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Flowable | BPMN 2.0 工作流引擎（多级审批） | https://github.com/flowable/flowable-engine |
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| RuoYi-Vue-Plus | RuoYi 增强版脚手架（dromara） | https://github.com/dromara/RuoYi-Vue-Plus |
 
 
 ## 技术栈要求
 
-- 主体底座：Flowable —— Java 11+；可嵌入 Spring Boot 或独立部署；数据库 MySQL/PostgreSQL
-- 组合组件：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：RuoYi-Vue-Plus —— Spring Boot + MyBatis-Plus + Vue3；MySQL + Redis；Sa-Token
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Next.js 计算器模板 |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | PrestaShop |
 
 **核心定制痛点**：满减/赠品/优惠券叠加试算、防破价“薅羊毛”
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| PrestaShop | 国际主流开源商城（PHP） | https://github.com/PrestaShop/PrestaShop |
 | 公式/报价引擎（实现建议） | 规则与公式后台可配置（建议表达式引擎如 Aviator/expr），结果留痕可复核 | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：PrestaShop —— PHP 8 + Symfony；MySQL；主题与模块生态成熟
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

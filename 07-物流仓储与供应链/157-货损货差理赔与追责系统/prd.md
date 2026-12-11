@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | Flowable + NocoBase |
+| 07 物流仓储与供应链 | Fleetbase |
 
 **核心定制痛点**：现场拍照定损、承运商扣款、保险理赔追踪
 
@@ -26,14 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Flowable | BPMN 2.0 工作流引擎（多级审批） | https://github.com/flowable/flowable-engine |
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| Fleetbase | 开源物流/车队操作系统（PHP+Node） | https://github.com/fleetbase/fleetbase |
 
 
 ## 技术栈要求
 
-- 主体底座：Flowable —— Java 11+；可嵌入 Spring Boot 或独立部署；数据库 MySQL/PostgreSQL
-- 组合组件：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：Fleetbase —— PHP + Laravel API + Ember 前端 + Node 实时；MySQL + Redis + OSRM 路线
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

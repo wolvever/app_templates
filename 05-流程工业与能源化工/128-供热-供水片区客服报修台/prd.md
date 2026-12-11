@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 05 流程工业与能源化工 | GLPI / Appsmith |
+| 05 流程工业与能源化工 | Zammad |
 
 **核心定制痛点**：停水/停暖公告、片区工单派发、回访满意率
 
@@ -26,14 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| GLPI | 开源 ITSM（工单 + 资产库存） | https://github.com/glpi-project/glpi |
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| Zammad | 开源客服工单平台 | https://github.com/zammad/zammad |
 
 
 ## 技术栈要求
 
-- 主体底座：GLPI —— PHP 8 + 插件体系；数据库 MariaDB/MySQL
-- 组合组件：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：Zammad —— Ruby on Rails + Vue 前端；PostgreSQL + Elasticsearch；全渠道工单
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

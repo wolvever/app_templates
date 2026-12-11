@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | Next.js H5 + 扫码核销 |
+| 01 高等教育与科研院所 | Home Assistant |
 
 **核心定制痛点**：宿舍分配、军训服尺码收集、助学贷款预审
 
@@ -14,25 +14,24 @@
 - **军训服尺码收集**：表单字段可视化配置，移动端随时填报，支持拍照与附件
 - **助学贷款预审**：线上提交申请，多级审批流程可配置，支持驳回、加签与全程留痕
 
-### 通用管理功能（移动 H5 应用基线）
+### 通用管理功能（数据看板与大屏基线）
 
-- 微信/手机号验证码一键登录，可选绑定企业微信
-- 微信订阅消息/短信通知业务进度
-- 表单草稿本地暂存，弱网环境可离线填写后补传
-- 个人中心：我的提交、我的审批、我的预约
+- 数据源连接与定时刷新，支持多数据源汇总
+- 图表拖拽配置与布局自定义
+- 指标下钻与图表联动筛选
+- 看板分享链接与查看权限控制
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Home Assistant | 开源智能家居/楼宇自动化（Python） | https://github.com/home-assistant/core |
 | 移动 H5 端（实现建议） | 移动优先 H5（Vue/React），微信内可用；复用同一后端 API | — |
 | 扫码/核销组件（实现建议） | H5 调起摄像头扫码（html5-qrcode）或微信 JSSDK 扫码；核销记录防重 | https://github.com/mebjas/html5-qrcode |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
-- 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
+- 主体底座：Home Assistant —— Python + SQLite/MariaDB/PostgreSQL；设备集成 2000+；自动化/面板
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -48,42 +47,43 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/mobile.md](../../docs/design/mobile.md)（移动 H5 应用）。
+完整基线见 [docs/design/dashboard.md](../../docs/design/dashboard.md)（数据看板与大屏）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "迎新报到与绿色通道系统 · 移动 H5 应用"
+name: "迎新报到与绿色通道系统 · 数据看板与大屏"
 colors:
-  primary: "#1E40AF"
-  on-primary: "#FFFFFF"
-  primary-light: "#E4E8F5"
-  background: "#F7F8FA"
-  surface: "#FFFFFF"
-  on-surface: "#191F28"
-  on-surface-variant: "#8590A0"
-  outline: "#E5E6EB"
-  error: "#D83931"
+  background: "#0A0F1E"
+  surface: "#131A2E"
+  surface-high: "#1B2440"
+  on-surface: "#DCE3F5"
+  on-surface-variant: "#8C97B8"
+  primary: "#6D83CB"
+  primary-source: "#1E40AF"
+  outline: "#2A3350"
+  error: "#F2B8B5"
+  success: "#7BD88F"
 typography:
+  kpi-number:
+    fontFamily: "JetBrains Mono, SFMono-Regular, Consolas, monospace"
+    fontSize: 36px
+    fontWeight: 700
+    lineHeight: 1.1
   headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 18px
+    fontSize: 20px
     fontWeight: 600
-    lineHeight: 1.4
+    lineHeight: 1.3
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 15px
+    fontSize: 14px
     fontWeight: 400
     lineHeight: 1.6
   label-sm:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 12px
+    fontSize: 13px
     fontWeight: 400
     lineHeight: 1.4
-  button-md:
-    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 16px
-    fontWeight: 500
-    lineHeight: 1
 rounded:
   sm: 4px
   md: 6px
@@ -106,25 +106,24 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  button-primary:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
-    typography: "{typography.button-md}"
-    rounded: "{rounded.full}"
-    height: 44px
-  list-card:
+  kpi-card:
     backgroundColor: "{colors.surface}"
     textColor: "{colors.on-surface}"
-    rounded: "{rounded.lg}"
+    rounded: "{rounded.md}"
     padding: "{spacing.card-padding}"
+  alert-banner:
+    backgroundColor: "{colors.surface-high}"
+    textColor: "{colors.error}"
+    rounded: "{rounded.md}"
+    padding: 12px
 ```
 
 ### 设计要点
 
-- 单手操作：主按钮固定在底部安全区上方，触控目标不小于 44px
-- 一页一事：每屏只完成一个任务，减少跳转与滚动
-- 扫码/打卡等高频操作给出震动或动效即时反馈
-- 弱网场景：骨架屏加载、表单本地暂存、失败可重试
+- 深色背景降低长时间观看的视觉疲劳；关键指标数字不小于 36px 并使用等宽数字
+- 一屏一主题：每块面板只回答一个业务问题，避免图表堆砌
+- 异常状态用 error 色加图标双重编码，不只依赖颜色
+- 图表色板顺序固定，文本与背景对比度满足 WCAG AA
 
 ---
 

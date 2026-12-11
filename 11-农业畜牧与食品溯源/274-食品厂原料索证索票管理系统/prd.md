@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | Directus |
+| 11 农业、畜牧与食品溯源 | Senaite |
 
 **核心定制痛点**：供应商营业执照/检验报告到期预警、批次关联
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
+| Senaite | 开源 LIMS 实验室信息管理（Python） | https://github.com/senaite/senaite.core |
 
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
+- 主体底座：Senaite —— Python + Plone/Zope；PostgreSQL 可选；样品流转/分析/报告/质控
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

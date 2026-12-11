@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Wiki.js + Dify |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Medusa |
 
 **核心定制痛点**：新品参数/售后政策快速检索、AI 辅助生成回复
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Wiki.js | 知识库/Wiki 系统 | https://github.com/requarks/wiki |
-| Dify | LLM 应用平台（AI 审核/抽取/问答） | https://github.com/langgenius/dify |
+| Medusa | 开源电商引擎（Node） | https://github.com/medusajs/medusa |
 
 
 ## 技术栈要求
 
-- 主体底座：Wiki.js —— Node.js 18+；Vue 前端；数据库 PostgreSQL（推荐）/MySQL/SQLite；支持多种编辑器与 SSO
-- 组合组件：Dify —— Python (Flask) 后端 + React 前端；PostgreSQL + 向量库；支持主流 LLM 与私有化模型
+- 主体底座：Medusa —— Node.js + TypeScript + React 管理端；PostgreSQL + Redis；模块化商务
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

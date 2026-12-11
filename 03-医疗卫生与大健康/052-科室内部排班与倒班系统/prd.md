@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | NocoBase + 排班算法模板 |
+| 03 医疗卫生与大健康 | Easy!Appointments |
 
 **核心定制痛点**：医护资质搭配、夜班轮休规则、调班申请
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| Easy!Appointments | 开源预约排期系统（PHP） | https://github.com/alextselegidis/easyappointments |
 | 规则/算法组件（实现建议） | 抽签、匹配、凑单等规则以可配置策略实现，过程留痕可复核 | — |
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：Easy!Appointments —— PHP + CodeIgniter；MySQL；服务/人员日历 + 客户自助预约 + 提醒
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

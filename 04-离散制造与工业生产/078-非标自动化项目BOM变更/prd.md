@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | NocoBase / ERPNext |
+| 04 离散制造与工业生产 | ERPNext |
 
 **核心定制痛点**：研发频繁改图、版本比对、采购齐套缺料预警
 
@@ -26,14 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
 | ERPNext | 开源 ERP（制造/贸易/财务） | https://github.com/frappe/erpnext |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
-- 组合组件：ERPNext —— Python 3 + Frappe 框架；数据库 MariaDB；缓存 Redis
+- 主体底座：ERPNext —— Python 3 + Frappe 框架；数据库 MariaDB；缓存 Redis
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

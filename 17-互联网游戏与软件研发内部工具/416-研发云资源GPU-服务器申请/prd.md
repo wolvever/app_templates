@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | Appsmith + n8n |
+| 17 互联网、游戏与软件研发内部工具 | Appsmith |
 
 **核心定制痛点**：按项目组审批算力额度、闲置机器自动回收提醒
 
@@ -26,13 +26,11 @@
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
 | Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
-| n8n | 工作流自动化编排（通知/数据同步） | https://github.com/n8n-io/n8n |
 
 
 ## 技术栈要求
 
 - 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
-- 组合组件：n8n —— Node.js 20+；可视化编排；数据库 SQLite/PostgreSQL；400+ 集成节点
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

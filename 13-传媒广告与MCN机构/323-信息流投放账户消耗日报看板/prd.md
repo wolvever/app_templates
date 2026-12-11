@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | Metabase + n8n |
+| 13 传媒、广告与 MCN 机构 | Wekan |
 
 **核心定制痛点**：巨量/腾讯/小红书消耗汇总、投手 ROI 排名
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Metabase | 开源 BI 看板（业务库直连建模） | https://github.com/metabase/metabase |
-| n8n | 工作流自动化编排（通知/数据同步） | https://github.com/n8n-io/n8n |
+| Wekan | 开源看板（JS/Meteor） | https://github.com/wekan/wekan |
 
 
 ## 技术栈要求
 
-- 主体底座：Metabase —— Clojure 后端 + React 前端；元数据库 PostgreSQL/MySQL；直连各类 SQL 数据源
-- 组合组件：n8n —— Node.js 20+；可视化编排；数据库 SQLite/PostgreSQL；400+ 集成节点
+- 主体底座：Wekan —— Node.js + Meteor + Blaze；MongoDB；看板/泳道/规则自动化
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

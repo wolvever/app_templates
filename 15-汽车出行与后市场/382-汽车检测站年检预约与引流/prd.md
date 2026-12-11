@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 15 汽车、出行与后市场 | Cal.com |
+| 15 汽车、出行与后市场 | ABP Framework |
 
 **核心定制痛点**：分时段预约免排队、环保/安检复检提醒
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Cal.com | 开源预约调度（原 cal.com 仓库，现名 cal.diy） | https://github.com/calcom/cal.diy |
+| ABP Framework | .NET 企业级应用框架 | https://github.com/abpframework/abp |
 
 
 ## 技术栈要求
 
-- 主体底座：Cal.com —— Next.js + tRPC + Prisma；数据库 PostgreSQL；支持 CalDAV/视频会议集成
+- 主体底座：ABP Framework —— C# + ASP.NET Core + EF Core；前端 Angular/Blazor/Vue 可选；SQL Server/PostgreSQL/MySQL
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

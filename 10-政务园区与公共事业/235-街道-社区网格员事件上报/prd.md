@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 10 政务、园区与公共事业 | Appsmith 移动端 |
+| 10 政务、园区与公共事业 | DiscuzX |
 
 **核心定制痛点**：占道/环保/安全随手拍、派单处理与销号
 
@@ -24,13 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| DiscuzX | 国产经典论坛系统（PHP，Gitee） | https://gitee.com/ComsenzDiscuz/DiscuzX |
 
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
-- 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
+- 主体底座：DiscuzX —— PHP 7/8 + MySQL；版块/积分/用户组体系成熟
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

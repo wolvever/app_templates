@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | Wiki.js / Outline |
+| 14 律所、会计师与专业服务 | BookStack |
 
 **核心定制痛点**：脱敏行业报告归档、按标签检索复用框架
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Wiki.js | 知识库/Wiki 系统 | https://github.com/requarks/wiki |
-| Outline | 团队知识库（Notion 开源替代） | https://github.com/outline/outline |
+| BookStack | 结构化知识库（书架-章节-页） | https://github.com/BookStackApp/BookStack |
 
 
 ## 技术栈要求
 
-- 主体底座：Wiki.js —— Node.js 18+；Vue 前端；数据库 PostgreSQL（推荐）/MySQL/SQLite；支持多种编辑器与 SSO
-- 组合组件：Outline —— Node.js 18+；React；数据库 PostgreSQL；缓存 Redis；支持 OIDC 登录
+- 主体底座：BookStack —— PHP + Laravel；MySQL/MariaDB；所见即所得 + Markdown 编辑器；权限到书架
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

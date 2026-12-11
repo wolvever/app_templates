@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | NocoBase + Flowable |
+| 16 生物医药与临床 CRO | OpenClinica |
 
 **核心定制痛点**：中心访视打卡、问题清单（Action Items）闭环
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
-| Flowable | BPMN 2.0 工作流引擎（多级审批） | https://github.com/flowable/flowable-engine |
+| OpenClinica | 临床数据采集 EDC（REDCap 的开源替代之一） | https://github.com/OpenClinica/OpenClinica |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
-- 组合组件：Flowable —— Java 11+；可嵌入 Spring Boot 或独立部署；数据库 MySQL/PostgreSQL
+- 主体底座：OpenClinica —— Java + Tomcat；数据库 PostgreSQL；符合临床数据规范（CDISC）
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

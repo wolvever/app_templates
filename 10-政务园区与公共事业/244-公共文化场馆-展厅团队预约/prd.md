@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 10 政务、园区与公共事业 | Cal.com + 核销模板 |
+| 10 政务、园区与公共事业 | MRBS |
 
 **核心定制痛点**：讲解员排班、团体限流控制、入馆核销码
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Cal.com | 开源预约调度（原 cal.com 仓库，现名 cal.diy） | https://github.com/calcom/cal.diy |
+| MRBS | 会议室预约系统（PHP） | https://github.com/meeting-room-booking-system/mrbs |
 | 扫码/核销组件（实现建议） | H5 调起摄像头扫码（html5-qrcode）或微信 JSSDK 扫码；核销记录防重 | https://github.com/mebjas/html5-qrcode |
 
 ## 技术栈要求
 
-- 主体底座：Cal.com —— Next.js + tRPC + Prisma；数据库 PostgreSQL；支持 CalDAV/视频会议集成
+- 主体底座：MRBS —— PHP + MySQL/PostgreSQL；房间日历 + 冲突检测 + 周期预约
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

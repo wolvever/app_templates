@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 12 文旅、酒店与会展演艺 | NocoBase |
+| 12 文旅、酒店与会展演艺 | QloApps |
 
 **核心定制痛点**：团期日历、备用金领用、回团票据核销
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| QloApps | 开源酒店预订与客房管理（PHP） | https://github.com/Qloapps/QloApps |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：QloApps —— PHP + Symfony 组件（PrestaShop 衍生）；MySQL；房型/库存/预订/前台
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

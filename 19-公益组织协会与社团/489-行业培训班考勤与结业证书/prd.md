@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | Next.js + 证书模板 |
+| 19 公益组织、协会与社团 | Chamilo |
 
 **核心定制痛点**：线下培训扫码打卡、结业考试与电子证书防伪查询
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Chamilo | 开源 LMS（PHP，轻量易用） | https://github.com/chamilo/chamilo-lms |
 | 证书生成（实现建议） | 模板化生成电子证书，编号防伪、支持扫码验真 | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：Chamilo —— PHP 8 + MySQL/MariaDB；课程/测验/证书/班级管理
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

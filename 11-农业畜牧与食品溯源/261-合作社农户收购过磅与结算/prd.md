@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | RuoYi 轻量版 |
+| 11 农业、畜牧与食品溯源 | FISCO BCOS |
 
 **核心定制痛点**：按品级/含水率折价、农户欠款抵扣、打款单
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| RuoYi | 企业级后台脚手架（RBAC 权限、字典、日志开箱即用） | https://github.com/yangzongzhuan/RuoYi-Vue |
+| FISCO BCOS | 国产开源区块链底层平台（微众银行） | https://github.com/FISCO-BCOS/FISCO-BCOS |
 
 
 ## 技术栈要求
 
-- 主体底座：RuoYi —— 后端 Java 8/11 + Spring Boot + MyBatis；前端 Vue 2 + Element UI；数据库 MySQL；缓存 Redis
+- 主体底座：FISCO BCOS —— C++ 核心 + Java SDK；国密支持；联盟链存证/溯源/合约
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

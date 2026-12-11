@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | Appsmith + 文档生成 |
+| 14 律所、会计师与专业服务 | CMDBuild |
 
 **核心定制痛点**：现场拍照、周边案例录入、自动套模板出报告
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| CMDBuild | 开源 CMDB/资产设施数据管理（Java） | https://github.com/tecnoteca/cmdbuild |
 | PDF/单据生成（实现建议） | 服务端模板渲染 PDF：Puppeteer（Node）/ OpenHTMLtoPDF（Java） | — |
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：CMDBuild —— Java + Tomcat + ExtJS；PostgreSQL/PostGIS；可建模的数据/流程/GIS/BIM
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

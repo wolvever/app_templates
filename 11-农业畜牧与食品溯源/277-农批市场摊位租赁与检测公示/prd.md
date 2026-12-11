@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | RuoYi + 大屏模板 |
+| 11 农业、畜牧与食品溯源 | Apache ECharts |
 
 **核心定制痛点**：摊位费催缴、每日农残快检结果大屏公示
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| RuoYi | 企业级后台脚手架（RBAC 权限、字典、日志开箱即用） | https://github.com/yangzongzhuan/RuoYi-Vue |
+| Apache ECharts | 前端图表库（大屏/看板可视化） | https://github.com/apache/echarts |
 | 实时大屏（实现建议） | WebSocket 实时推送 + ECharts 大屏，断线自动重连 | https://github.com/apache/echarts |
 
 ## 技术栈要求
 
-- 主体底座：RuoYi —— 后端 Java 8/11 + Spring Boot + MyBatis；前端 Vue 2 + Element UI；数据库 MySQL；缓存 Redis
+- 主体底座：Apache ECharts —— 纯 JavaScript，框架无关（Vue/React 均有封装）
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

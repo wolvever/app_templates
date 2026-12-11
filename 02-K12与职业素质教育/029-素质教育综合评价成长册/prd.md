@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | Next.js + PDF 生成模板 |
+| 02 K12 与职业/素质教育 | DataEase |
 
 **核心定制痛点**：德智体美劳多维雷达图、期末 PDF 成长报告导出
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| DataEase | 国产开源 BI 数据可视化（Java） | https://github.com/dataease/dataease |
 | PDF/单据生成（实现建议） | 服务端模板渲染 PDF：Puppeteer（Node）/ OpenHTMLtoPDF（Java） | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：DataEase —— Java + Spring Boot + Vue；MySQL/Doris 引擎；拖拽仪表板 + 数据大屏
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

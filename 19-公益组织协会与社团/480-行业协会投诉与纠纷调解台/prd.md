@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | GLPI / Flowable |
+| 19 公益组织、协会与社团 | Zammad |
 
 **核心定制痛点**：消费者/企业提交调解申请、调解员派单与结案
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| GLPI | 开源 ITSM（工单 + 资产库存） | https://github.com/glpi-project/glpi |
-| Flowable | BPMN 2.0 工作流引擎（多级审批） | https://github.com/flowable/flowable-engine |
+| Zammad | 开源客服工单平台 | https://github.com/zammad/zammad |
 
 
 ## 技术栈要求
 
-- 主体底座：GLPI —— PHP 8 + 插件体系；数据库 MariaDB/MySQL
-- 组合组件：Flowable —— Java 11+；可嵌入 Spring Boot 或独立部署；数据库 MySQL/PostgreSQL
+- 主体底座：Zammad —— Ruby on Rails + Vue 前端；PostgreSQL + Elasticsearch；全渠道工单
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

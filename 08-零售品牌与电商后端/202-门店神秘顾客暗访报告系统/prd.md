@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Formbricks + Directus |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | CRMEB |
 
 **核心定制痛点**：第三方暗访问卷录入、录音上传、门店申诉流
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Formbricks | 开源问卷/表单调研平台 | https://github.com/formbricks/formbricks |
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
+| CRMEB | 国产开源商城系统（PHP） | https://github.com/crmeb/CRMEB |
 
 
 ## 技术栈要求
 
-- 主体底座：Formbricks —— Next.js + TypeScript；数据库 PostgreSQL；网站/App 内嵌问卷 SDK
-- 组合组件：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
+- 主体底座：CRMEB —— PHP + ThinkPHP + Vue；MySQL + Redis；公众号/小程序/H5/APP 多端商城
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

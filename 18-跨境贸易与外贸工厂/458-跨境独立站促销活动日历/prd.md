@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | Teable |
+| 18 跨境贸易与外贸工厂 | alf.io |
 
 **核心定制痛点**：黑五/网一/圣诞等海外节日倒计时与物料准备
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Teable | 开源多维表格（实时协同） | https://github.com/teableio/teable |
+| alf.io | 开源活动票务与现场核销（Java） | https://github.com/alfio-event/alf.io |
 
 
 ## 技术栈要求
 
-- 主体底座：Teable —— TypeScript 全栈（Next.js + NestJS）；数据库 PostgreSQL；实时协同
+- 主体底座：alf.io —— Java + Spring Boot + Angular；PostgreSQL；售票/发票/现场扫码验票
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

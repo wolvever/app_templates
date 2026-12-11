@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | Appsmith |
+| 16 生物医药与临床 CRO | Mattermost |
 
 **核心定制痛点**：冷链运输温度曲线上传、超温偏差（Deviation）处理
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| Mattermost | 开源团队 IM（Go，Slack 替代） | https://github.com/mattermost/mattermost |
 
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：Mattermost —— Go 服务端 + React 前端；PostgreSQL/MySQL；频道/机器人/插件
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

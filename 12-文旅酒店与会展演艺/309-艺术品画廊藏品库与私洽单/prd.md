@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 12 文旅、酒店与会展演艺 | Strapi + PDF 模板 |
+| 12 文旅、酒店与会展演艺 | Invoice Ninja |
 
 **核心定制痛点**：作品高清图/尺寸/ provenance、一键生成报价 PDF
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Strapi | 无头 CMS（内容门户/素材库的内容底座） | https://github.com/strapi/strapi |
+| Invoice Ninja | 开源发票与费用管理（PHP） | https://github.com/invoiceninja/invoiceninja |
 | PDF/单据生成（实现建议） | 服务端模板渲染 PDF：Puppeteer（Node）/ OpenHTMLtoPDF（Java） | — |
 
 ## 技术栈要求
 
-- 主体底座：Strapi —— Node.js 18+；React 管理端；数据库 PostgreSQL/MySQL/SQLite；REST/GraphQL 内容 API
+- 主体底座：Invoice Ninja —— PHP + Laravel + React/Flutter；MySQL；发票/报价/支付/费用报销
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

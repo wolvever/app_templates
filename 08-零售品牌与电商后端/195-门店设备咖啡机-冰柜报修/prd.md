@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | GLPI / Appsmith |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | OSPOS |
 
 **核心定制痛点**：门店扫码报修、维保商接单、配件费用审核
 
@@ -26,14 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| GLPI | 开源 ITSM（工单 + 资产库存） | https://github.com/glpi-project/glpi |
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| OSPOS | 开源收银 POS（PHP） | https://github.com/opensourcepos/opensourcepos |
 
 
 ## 技术栈要求
 
-- 主体底座：GLPI —— PHP 8 + 插件体系；数据库 MariaDB/MySQL
-- 组合组件：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：OSPOS —— PHP + CodeIgniter + Bootstrap；MySQL；销售/库存/客户/报表/条码
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

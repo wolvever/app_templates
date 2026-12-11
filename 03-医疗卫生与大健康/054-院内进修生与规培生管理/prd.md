@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | RuoYi |
+| 03 医疗卫生与大健康 | ILIAS |
 
 **核心定制痛点**：轮转科室排期、出科考试、带教老师评价
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| RuoYi | 企业级后台脚手架（RBAC 权限、字典、日志开箱即用） | https://github.com/yangzongzhuan/RuoYi-Vue |
+| ILIAS | 德国高校常用 LMS（PHP） | https://github.com/ILIAS-eLearning/ILIAS |
 
 
 ## 技术栈要求
 
-- 主体底座：RuoYi —— 后端 Java 8/11 + Spring Boot + MyBatis；前端 Vue 2 + Element UI；数据库 MySQL；缓存 Redis
+- 主体底座：ILIAS —— PHP 8 + MySQL/MariaDB；课程/测验/调查/SCORM
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

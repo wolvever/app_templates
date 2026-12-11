@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Formbricks + Metabase |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Shopizer |
 
 **核心定制痛点**：内部员工/种子用户盲测打分、风味雷达图汇总
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Formbricks | 开源问卷/表单调研平台 | https://github.com/formbricks/formbricks |
-| Metabase | 开源 BI 看板（业务库直连建模） | https://github.com/metabase/metabase |
+| Shopizer | Java 开源商城 | https://github.com/shopizer-ecommerce/shopizer |
 
 
 ## 技术栈要求
 
-- 主体底座：Formbricks —— Next.js + TypeScript；数据库 PostgreSQL；网站/App 内嵌问卷 SDK
-- 组合组件：Metabase —— Clojure 后端 + React 前端；元数据库 PostgreSQL/MySQL；直连各类 SQL 数据源
+- 主体底座：Shopizer —— Java + Spring Boot + Angular 前端；MySQL + Elasticsearch；多店/多语言
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

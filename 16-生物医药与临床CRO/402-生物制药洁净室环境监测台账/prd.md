@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | Directus + Metabase |
+| 16 生物医药与临床 CRO | Sentry |
 
 **核心定制痛点**：尘埃粒子/浮游菌定时录入、警戒限/行动限告警
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
-| Metabase | 开源 BI 看板（业务库直连建模） | https://github.com/metabase/metabase |
+| Sentry | 开源错误监控/应用性能（Python） | https://github.com/getsentry/sentry |
 
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
-- 组合组件：Metabase —— Clojure 后端 + React 前端；元数据库 PostgreSQL/MySQL；直连各类 SQL 数据源
+- 主体底座：Sentry —— Python + Django + React；PostgreSQL + Kafka + Snuba；异常聚合/告警/性能追踪
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

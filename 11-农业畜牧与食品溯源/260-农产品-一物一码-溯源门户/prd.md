@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | Strapi + Next.js 溯源模板 |
+| 11 农业、畜牧与食品溯源 | farmOS |
 
 **核心定制痛点**：消费者扫码看种植基地、检测报告与采收批次
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Strapi | 无头 CMS（内容门户/素材库的内容底座） | https://github.com/strapi/strapi |
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| farmOS | 开源农场管理（Drupal/PHP） | https://github.com/farmOS/farmOS |
 | 溯源页（实现建议） | 一物一码：扫码展示批次全链路记录，页面轻量、无登录可访问 | — |
 
 ## 技术栈要求
 
-- 主体底座：Strapi —— Node.js 18+；React 管理端；数据库 PostgreSQL/MySQL/SQLite；REST/GraphQL 内容 API
-- 组合组件：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：farmOS —— PHP + Drupal；PostgreSQL + PostGIS；地块/种植/养殖/投入品记录
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 10 政务、园区与公共事业 | Appsmith + 地图 |
+| 10 政务、园区与公共事业 | NetBox |
 
 **核心定制痛点**：资产编号扫码、维修派单、养护单位考核
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| NetBox | 网络与基础设施资源台账（Python） | https://github.com/netbox-community/netbox |
 | 地图组件（实现建议） | 高德/腾讯地图 JS API 或 Leaflet + 天地图；Key 后台可配置 | https://github.com/Leaflet/Leaflet |
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：NetBox —— Python + Django；PostgreSQL + Redis；IPAM/DCIM/电路/虚拟化
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

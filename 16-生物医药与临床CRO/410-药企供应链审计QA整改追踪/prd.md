@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | Flowable |
+| 16 生物医药与临床 CRO | Redmine |
 
 **核心定制痛点**：原料药/包材供应商现场审计缺陷项整改闭环
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Flowable | BPMN 2.0 工作流引擎（多级审批） | https://github.com/flowable/flowable-engine |
+| Redmine | 经典项目管理与缺陷跟踪（Ruby） | https://github.com/redmine/redmine |
 
 
 ## 技术栈要求
 
-- 主体底座：Flowable —— Java 11+；可嵌入 Spring Boot 或独立部署；数据库 MySQL/PostgreSQL
+- 主体底座：Redmine —— Ruby on Rails；MySQL/PostgreSQL；多项目/甘特/工时/插件生态
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

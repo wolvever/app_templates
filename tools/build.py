@@ -10,6 +10,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "data" / "source.md"
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from oss_catalog import EXTRA_OSS, KWS_EXISTING, FALLBACK_POOLS  # noqa: E402
+
 # ---------------------------------------------------------------- OSS catalog
 # name -> dict(url, role, stack, arch, aliases)
 OSS = {
@@ -182,6 +185,15 @@ OSS = {
         stack="纯前端 JavaScript；栅格/矢量图层",
         arch=None, aliases=[]),
 }
+
+# merge expanded catalog and attach assignment keywords to existing entries
+OSS.update(EXTRA_OSS)
+for _name, _kws in KWS_EXISTING.items():
+    if _name in OSS:
+        OSS[_name]["kws"] = _kws
+
+# cap per OSS project when assigning primary bases
+OSS_CAP = 5
 
 # Generic "XX模板/组件" categories -> implementation guidance
 GENERIC = [
@@ -481,6 +493,54 @@ def resolve_base(base):
                     break
     # special: REDCap mention -> add note row is handled via OpenClinica alias
     return oss_rows, generic_rows
+
+def assign_bases(systems, domains, cap=OSS_CAP):
+    """Assign each system one primary OSS base via keyword scoring, capped per project.
+
+    Deterministic: systems processed in id order; candidates ranked by
+    (matched-keyword count desc, remaining quota desc, name asc).
+    Fallback: arch-based pool (also capped). Unassigned systems keep old base.
+    Preserves the old base's generic component rows on s["_generic_rows"].
+    Returns quota left per project."""
+    quota = {name: cap for name in OSS}
+    for s in sorted(systems, key=lambda x: x["no"]):
+        text = s["name"] + s["pain"] + domains[s["domain_idx"] - 1]["name"]
+        cands = []
+        for name, e in OSS.items():
+            kws = e.get("kws") or []
+            if not kws:
+                continue
+            sc = sum(1 for k in kws if k in text)
+            if sc:
+                cands.append((name, sc))
+        cands.sort(key=lambda x: (-x[1], -quota[x[0]], x[0]))
+        chosen = None
+        for name, sc in cands:
+            if quota[name] > 0:
+                chosen = name
+                quota[name] -= 1
+                break
+        if not chosen:
+            arch_guess = infer_arch(s, [])
+            pool = FALLBACK_POOLS.get(arch_guess, FALLBACK_POOLS["admin"])
+            for name in pool:
+                if quota.get(name, 0) > 0:
+                    chosen = name
+                    quota[name] -= 1
+                    break
+        if not chosen:
+            # last resort: any admin/None-arch project with quota left, most quota first
+            rest = sorted((n for n, e in OSS.items()
+                           if e.get("arch") in ("admin", None) and quota[n] > 0),
+                          key=lambda n: (-quota[n], n))
+            if rest:
+                chosen = rest[0]
+                quota[chosen] -= 1
+        if chosen:
+            s["_generic_rows"] = resolve_base(s["base"])[1]
+            s["base"] = chosen
+    return quota
+
 
 def infer_arch(row, oss_rows):
     text = row["name"] + row["pain"] + row["base"]
@@ -875,7 +935,7 @@ def render_prd(row, domains, oss_rows, generic_rows, arch):
         for o in oss_rows[1:]:
             stack_lines.append(f"- 组合组件：{o} —— {OSS[o]['stack']}")
     else:
-        stack_lines.append("- 主体底座：按「开源软件地址」一节建议自建（推荐 Next.js/Supabase 或 RuoYi 起步）")
+        stack_lines.append("- 主体底座：按「开源软件地址」一节建议自建（推荐 RuoYi/JeecgBoot 等 Java+Vue 快速开发平台或同类底座起步）")
     mobileish = kw_in(row["name"] + row["pain"] + row["base"], ["H5", "移动端", "小程序", "手机", "打卡", "扫码"])
     if mobileish:
         stack_lines.append("- 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API")
@@ -968,8 +1028,10 @@ def main():
         dname = f"{dom['idx']:02d}-{sanitize_dom(dom['name'])}"
         dom["dir"] = dname
         (ROOT / dname).mkdir(exist_ok=True)
+    quota = assign_bases(systems, domains)
     for s in systems:
-        oss_rows, generic_rows = resolve_base(s["base"])
+        oss_rows, _ = resolve_base(s["base"])
+        generic_rows = s.pop("_generic_rows", resolve_base(s["base"])[1])
         if not oss_rows and not generic_rows:
             unmatched[s["base"]] = unmatched.get(s["base"], 0) + 1
         s["oss"] = oss_rows
@@ -1008,6 +1070,13 @@ def main():
                 fallback += 1
     print("archetypes:", json.dumps(arch_count, ensure_ascii=False))
     print(f"fallback features: {fallback}")
+    used = {name: OSS_CAP - left for name, left in quota.items() if left < OSS_CAP}
+    top = sorted(used.items(), key=lambda x: -x[1])
+    print(f"OSS projects used: {len(used)}, cap: {OSS_CAP}, "
+          f"systems with OSS base: {sum(1 for s in systems if s['oss'])}/{len(systems)}")
+    print("top usage:", ", ".join(f"{n}×{c}" for n, c in top[:15]))
+    over = [(n, c) for n, c in top if c > OSS_CAP]
+    assert not over, f"cap violated: {over}"
 
 if __name__ == "__main__":
     main()

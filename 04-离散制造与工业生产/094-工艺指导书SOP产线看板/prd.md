@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | Strapi + TV 展示模板 |
+| 04 离散制造与工业生产 | Kanboard |
 
 **核心定制痛点**：电视端按工单自动切换图文/视频作业指导书
 
@@ -23,12 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Strapi | 无头 CMS（内容门户/素材库的内容底座） | https://github.com/strapi/strapi |
+| Kanboard | 极简看板（PHP） | https://github.com/kanboard/kanboard |
 | 定制模块（实现建议） | 按业务规则定制的功能模块，字段与流程可配置 | — |
 
 ## 技术栈要求
 
-- 主体底座：Strapi —— Node.js 18+；React 管理端；数据库 PostgreSQL/MySQL/SQLite；REST/GraphQL 内容 API
+- 主体底座：Kanboard —— PHP + SQLite/MySQL/PostgreSQL；看板/泳道/自动化动作
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

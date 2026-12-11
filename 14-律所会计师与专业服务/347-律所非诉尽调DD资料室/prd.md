@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | Next.js + Supabase |
+| 14 律所、会计师与专业服务 | Consul |
 
 **核心定制痛点**：客户按目录上传文件、律师标注缺失与审阅意见
 
@@ -13,26 +13,23 @@
 - **客户按目录上传文件**：表单字段可视化配置，移动端随时填报，支持拍照与附件
 - **律师标注缺失与审阅意见**：在线批注与评论，批注定位到具体内容，支持回复与解决状态跟踪
 
-### 通用管理功能（企业管理后台基线）
+### 通用管理功能（内容门户基线）
 
-- 角色权限（RBAC）与菜单级、按钮级权限控制
-- 操作日志与登录日志，关键动作可追溯
-- Excel 批量导入导出，导入前校验并生成错误报告
-- 列表多条件筛选、列显示配置与排序记忆
-- 系统参数与数据字典后台可配置
+- 内容后台可视化编辑（CMS），非技术人员可维护
+- 多栏目导航与全站搜索
+- SEO 基础：自定义标题/描述、sitemap、分享卡片
+- 访问统计与热门内容排行
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
-| Supabase | 开源 BaaS（认证/数据库/存储/实时推送） | https://github.com/supabase/supabase |
+| Consul | 公民参与/市政投票平台（Ruby） | https://github.com/consuldemocracy/consuldemocracy |
 
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
-- 组合组件：Supabase —— PostgreSQL + PostgREST + GoTrue 认证 + Storage + Realtime；可 Docker 自建
+- 主体底座：Consul —— Ruby on Rails；PostgreSQL + Redis；提案/辩论/预算投票/立法批注
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -48,48 +45,45 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/admin.md](../../docs/design/admin.md)（企业管理后台）。
+完整基线见 [docs/design/portal.md](../../docs/design/portal.md)（内容门户）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "律所非诉尽调（DD）资料室 · 企业管理后台"
+name: "律所非诉尽调（DD）资料室 · 内容门户"
 colors:
   primary: "#1F2937"
   on-primary: "#FFFFFF"
-  primary-light: "#E4E5E7"
   primary-dark: "#1A232F"
-  background: "#F5F6F8"
-  surface: "#FFFFFF"
-  on-surface: "#1F2329"
-  on-surface-variant: "#646A73"
-  outline: "#DEE0E3"
-  error: "#D83931"
-  success: "#2EA121"
+  background: "#FFFFFF"
+  surface: "#F7F7F8"
+  on-surface: "#1A1C1E"
+  on-surface-variant: "#5F6368"
+  outline: "#E0E0E0"
 typography:
   headline-lg:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 20px
+    fontSize: 28px
     fontWeight: 600
-    lineHeight: 1.4
+    lineHeight: 1.25
   headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 16px
+    fontSize: 20px
     fontWeight: 600
-    lineHeight: 1.5
+    lineHeight: 1.35
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 14px
+    fontSize: 16px
     fontWeight: 400
-    lineHeight: 1.6
+    lineHeight: 1.7
   label-sm:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 12px
+    fontSize: 13px
     fontWeight: 400
     lineHeight: 1.4
 rounded:
   sm: 4px
-  md: 6px
-  lg: 12px
+  md: 8px
+  lg: 16px
   full: 9999px
 spacing:
   unit: 8px
@@ -108,28 +102,24 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  button-primary:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
-    rounded: "{rounded.md}"
-    height: 32px
-    padding: 0 16px
-  button-primary-hover:
-    backgroundColor: "{colors.primary-dark}"
-  data-table-row:
-    backgroundColor: "{colors.surface}"
+  nav-link:
     textColor: "{colors.on-surface}"
-    height: 40px
-  data-table-row-hover:
-    backgroundColor: "{colors.primary-light}"
+    typography: "{typography.label-sm}"
+    padding: 8px 16px
+  nav-link-active:
+    textColor: "{colors.primary}"
+  card:
+    backgroundColor: "{colors.surface}"
+    rounded: "{rounded.lg}"
+    padding: "{spacing.card-padding}"
 ```
 
 ### 设计要点
 
-- 表格是核心载体：默认行高 40px，可切换 32px 紧凑模式；长文本省略并提供悬浮全文
-- 页面遵循「查询区 — 表格区 — 分页区」结构；每屏仅一个实心 primary 主按钮
-- 表单按分组卡片组织，必填项前置，错误提示就地显示在字段下方
-- 侧边导航可折叠，面包屑定位当前位置；正文 14px 保证一屏信息密度
+- 内容为王：首屏突出核心信息与服务入口，一级导航不超过 7 项
+- 正文 16px、行高 1.7，长文阅读舒适；注意中文标点避头尾
+- 卡片式信息组织，卡片内边距不小于 24px，图片统一比例裁切
+- 移动优先的自适应布局，打印样式隐藏导航与装饰
 
 ---
 

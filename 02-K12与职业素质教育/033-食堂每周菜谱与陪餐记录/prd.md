@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | Strapi + 移动端表单 |
+| 02 K12 与职业/素质教育 | Decidim |
 
 **核心定制痛点**：营养公示、校长/家长陪餐打分与食安留样记录
 
@@ -24,13 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Strapi | 无头 CMS（内容门户/素材库的内容底座） | https://github.com/strapi/strapi |
+| Decidim | 参与式民主平台（Ruby，市政/校园共治） | https://github.com/decidim/decidim |
 | 动态表单引擎（实现建议） | 字段可视化配置、校验规则、逻辑跳转；低代码底座自带时优先复用 | — |
 
 ## 技术栈要求
 
-- 主体底座：Strapi —— Node.js 18+；React 管理端；数据库 PostgreSQL/MySQL/SQLite；REST/GraphQL 内容 API
-- 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
+- 主体底座：Decidim —— Ruby on Rails + GraphQL + React；PostgreSQL + Redis；提案/投票/预算/会议
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

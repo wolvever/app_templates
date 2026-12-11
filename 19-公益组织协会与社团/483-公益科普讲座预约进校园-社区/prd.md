@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | Cal.com + Formbricks |
+| 19 公益组织、协会与社团 | Flarum |
 
 **核心定制痛点**：学校点单选主题、讲师接单、课后反馈收集
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Cal.com | 开源预约调度（原 cal.com 仓库，现名 cal.diy） | https://github.com/calcom/cal.diy |
-| Formbricks | 开源问卷/表单调研平台 | https://github.com/formbricks/formbricks |
+| Flarum | 现代轻论坛（PHP） | https://github.com/flarum/flarum |
 
 
 ## 技术栈要求
 
-- 主体底座：Cal.com —— Next.js + tRPC + Prisma；数据库 PostgreSQL；支持 CalDAV/视频会议集成
-- 组合组件：Formbricks —— Next.js + TypeScript；数据库 PostgreSQL；网站/App 内嵌问卷 SDK
+- 主体底座：Flarum —— PHP + Laravel 组件 + Mithril.js 前端；MySQL；扩展体系
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

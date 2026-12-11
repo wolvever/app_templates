@@ -98,15 +98,26 @@ app_templates/
 
 ## 主要开源底座
 
-| 底座类别 | 推荐开源项目 | 适用场景 |
+每个系统的推荐底座由 [tools/oss_catalog.py](tools/oss_catalog.py) 中的 **167 个开源项目**按关键词匹配、并经 `tools/build.py` 以**每个项目最多 5 个系统**的上限打散分配，覆盖 Java/Vue、PHP、Go、.NET、Python、Node.js、Ruby 等主流技术栈（以国内政企常见的 Java+Vue / PHP 选型为主）。
+
+| 底座类别 | 代表开源项目 | 适用场景 |
 |---|---|---|
-| 国产企业级后台 | [RuoYi](https://github.com/yangzongzhuan/RuoYi-Vue)、[JeecgBoot](https://github.com/jeecgboot/JeecgBoot)、[芋道](https://github.com/YunaiV/ruoyi-vue-pro)、[Vben Admin](https://github.com/vbenjs/vue-vben-admin) | 政企/高校/国企常见的复杂表单、RBAC 权限、工作流审批 |
+| 国产企业级后台（Java+Vue） | [RuoYi](https://github.com/yangzongzhuan/RuoYi-Vue)、[JeecgBoot](https://github.com/jeecgboot/JeecgBoot)、[芋道](https://github.com/YunaiV/ruoyi-vue-pro)、[Guns](https://github.com/stylefeng/Guns)、[JeeSite](https://github.com/thinkgem/jeesite)、[pig](https://github.com/pig-mesh/pig)、[eladmin](https://github.com/elunez/eladmin) | 政企/高校/国企常见的复杂表单、RBAC 权限、工作流审批 |
+| Go / .NET 后台 | [go-admin](https://github.com/go-admin-team/go-admin)、[Gin-Vue-Admin](https://github.com/flipped-aurora/gin-vue-admin)、[ABP Framework](https://github.com/abpframework/abp)、[Orchard Core](https://github.com/OrchardCMS/OrchardCore) | Go/.NET 技术栈团队的管理后台 |
+| PHP 产品矩阵 | [WordPress](https://github.com/WordPress/WordPress)、[CRMEB](https://github.com/crmeb/CRMEB)、[Laravel](https://github.com/laravel/laravel)、[ThinkPHP](https://github.com/top-think/think)、[Krayin](https://github.com/krayin/laravel-crm)、[SuiteCRM](https://github.com/salesagility/SuiteCRM) | 门户、商城、CRM、帮助台等成熟 PHP 生态 |
 | 无代码/数据中台 | [NocoBase](https://github.com/nocobase/nocobase)、[Directus](https://github.com/directus/directus)、[Baserow](https://github.com/baserow/baserow)、[Teable](https://github.com/teableio/teable) | 多维表格类台账、资产登记、轻量级行业 ERP/CRM |
 | 现代全栈模板 | [Next.js](https://github.com/vercel/next.js) + [Supabase](https://github.com/supabase/supabase) + [shadcn/ui](https://github.com/shadcn-ui/ui)、[Refine](https://github.com/refinedev/refine)、[Blitz.js](https://github.com/blitz-js/blitz) | 门户网站、预约系统、评比投票、轻量级外部服务平台 |
 | 内部工具生成器 | [Appsmith](https://github.com/appsmithorg/appsmith)、[ToolJet](https://github.com/ToolJet/ToolJet)、[Budibase](https://github.com/Budibase/budibase) | 客服工单台、运营配置后台、数据库直连管理面板 |
-| 内容与知识门户 | [Strapi](https://github.com/strapi/strapi)、[Payload CMS](https://github.com/payloadcms/payload)、[Wiki.js](https://github.com/requarks/wiki)、[Outline](https://github.com/outline/outline)、[Discourse](https://github.com/discourse/discourse) | 院系门户、政策库、SOP 手册、内部社区与问答 |
-| 表单与工作流 | [Formbricks](https://github.com/formbricks/formbricks)、[Flowable](https://github.com/flowable/flowable-engine)、[n8n](https://github.com/n8n-io/n8n)、[Dify](https://github.com/langgenius/dify) | 问卷调研、报名审核、多级审批、文档智能抽取与核对 |
-| 垂直开源套件 | [Moodle](https://github.com/moodle/moodle)、[Odoo](https://github.com/odoo/odoo)、[ERPNext](https://github.com/frappe/erpnext)、[Snipe-IT](https://github.com/grokability/snipe-it)、[Cal.com](https://github.com/calcom/cal.diy)、[Metabase](https://github.com/metabase/metabase) | 具备行业通用骨架、但需深度裁剪与汉化定制的场景 |
+| 内容与知识门户 | [Strapi](https://github.com/strapi/strapi)、[Halo](https://github.com/halo-dev/halo)、[Drupal](https://github.com/drupal/drupal)、[BookStack](https://github.com/BookStackApp/BookStack)、[MrDoc](https://github.com/zmister2016/MrDoc)、[DSpace](https://github.com/DSpace/DSpace) | 院系门户、政策库、SOP 手册、机构知识库 |
+| 表单/问卷/工作流 | [LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)、[Formbricks](https://github.com/formbricks/formbricks)、[Flowable](https://github.com/flowable/flowable-engine)、[Activiti](https://github.com/Activiti/Activiti)、[Camunda](https://github.com/camunda/camunda-bpm-platform)、[n8n](https://github.com/n8n-io/n8n) | 问卷调研、报名审核、多级审批、BPMN 流程 |
+| 教学/考试 | [Moodle](https://github.com/moodle/moodle)、[Chamilo](https://github.com/chamilo/chamilo-lms)、[Sakai](https://github.com/sakaiproject/sakai)、[Open edX](https://github.com/openedx/edx-platform)、[TCExam](https://github.com/tecnickcom/tcexam) | 课程、题库组卷、在线考试、培训认证 |
+| 预约/会议/票务 | [Cal.com](https://github.com/calcom/cal.diy)、[Easy!Appointments](https://github.com/alextselegidis/easyappointments)、[MRBS](https://github.com/meeting-room-booking-system/mrbs)、[Indico](https://github.com/indico/indico)、[pretix](https://github.com/pretix/pretix) | 场地预约、学术会议、活动报名售票核销 |
+| 医疗/科研 | [OpenMRS](https://github.com/openmrs/openmrs-core)、[OpenClinica](https://github.com/OpenClinica/OpenClinica)、[Senaite](https://github.com/senaite/senaite.core)、[eLabFTW](https://github.com/elabftw/elabftw) | 病历、临床 EDC、LIMS、电子实验记录 |
+| 资产/运维/BI | [Snipe-IT](https://github.com/grokability/snipe-it)、[GLPI](https://github.com/glpi-project/glpi)、[Ralph](https://github.com/allegro/ralph)、[DataEase](https://github.com/dataease/dataease)、[JimuReport](https://github.com/jeecgboot/JimuReport)、[Metabase](https://github.com/metabase/metabase) | 资产领用、ITSM、报表与大屏 |
+| ERP/财务/HR/CRM | [Odoo](https://github.com/odoo/odoo)、[ERPNext](https://github.com/frappe/erpnext)、[Dolibarr](https://github.com/Dolibarr/dolibarr)、[Frappe HR](https://github.com/frappe/hrms)、[OrangeHRM](https://github.com/orangehrm/orangehrm)、[Twenty](https://github.com/twentyhq/twenty)、[CiviCRM](https://github.com/civicrm/civicrm-core) | 进销存、薪酬考勤、客户与会员管理 |
+| 行业垂直套件 | [Koha](https://github.com/Koha-Community/Koha)（图书馆）、[QloApps](https://github.com/Qloapps/QloApps)（酒店）、[TastyIgniter](https://github.com/tastyigniter/TastyIgniter)（餐饮）、[Traccar](https://github.com/traccar/traccar)（车辆定位）、[ThingsBoard](https://github.com/thingsboard/thingsboard)（IoT）、[FISCO BCOS](https://github.com/FISCO-BCOS/FISCO-BCOS)（存证溯源） | 具备行业通用骨架、需深度裁剪与汉化定制的场景 |
+
+完整清单见 [tools/oss_catalog.py](tools/oss_catalog.py)；每个 PRD 的「开源软件地址」一节给出该系统的具体推荐与地址。
 
 ## 如何再生成
 

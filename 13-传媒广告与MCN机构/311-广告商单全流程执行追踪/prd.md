@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | Plane / NocoBase |
+| 13 传媒、广告与 MCN 机构 | Rundeck |
 
 **核心定制痛点**：客户需求/脚本/初剪/终剪/发布/结案回款
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Plane | 开源项目管理（Jira/Linear 替代） | https://github.com/makeplane/plane |
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| Rundeck | 开源运维作业调度（Java） | https://github.com/rundeck/rundeck |
 
 
 ## 技术栈要求
 
-- 主体底座：Plane —— Python (Django) 后端 + Next.js 前端；数据库 PostgreSQL；Redis 队列
-- 组合组件：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：Rundeck —— Java + Grails + Vue；H2/MySQL/PostgreSQL；脚本编排/定时/审批/审计
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

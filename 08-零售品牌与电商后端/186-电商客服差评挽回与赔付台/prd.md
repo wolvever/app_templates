@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Appsmith |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Shopizer |
 
 **核心定制痛点**：支付宝小额打款审批、黑名单拦截、原因归类
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| Shopizer | Java 开源商城 | https://github.com/shopizer-ecommerce/shopizer |
 
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：Shopizer —— Java + Spring Boot + Angular 前端；MySQL + Elasticsearch；多店/多语言
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

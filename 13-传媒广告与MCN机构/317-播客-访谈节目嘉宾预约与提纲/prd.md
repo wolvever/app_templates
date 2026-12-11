@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | Cal.com + Documenso |
+| 13 传媒、广告与 MCN 机构 | Huly |
 
 **核心定制痛点**：嘉宾档期确认、采访提纲协作、授权书签署
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Cal.com | 开源预约调度（原 cal.com 仓库，现名 cal.diy） | https://github.com/calcom/cal.diy |
-| Documenso | 开源自托管电子签名 | https://github.com/documenso/documenso |
+| Huly | 开源一体化工作平台（项目+CRM+聊天） | https://github.com/hcengineering/platform |
 
 
 ## 技术栈要求
 
-- 主体底座：Cal.com —— Next.js + tRPC + Prisma；数据库 PostgreSQL；支持 CalDAV/视频会议集成
-- 组合组件：Documenso —— Next.js + TypeScript；数据库 PostgreSQL；node-signpdf 数字签名，支持自托管证书
+- 主体底座：Huly —— TypeScript + Svelte + MongoDB；项目/issue/CRM/聊天/虚拟办公室
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

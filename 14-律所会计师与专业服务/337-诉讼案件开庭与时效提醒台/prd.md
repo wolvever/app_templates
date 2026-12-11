@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | NocoBase + n8n |
+| 14 律所、会计师与专业服务 | Akaunting |
 
 **核心定制痛点**：举证期/上诉期/执行期倒计时、防重大执业事故
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
-| n8n | 工作流自动化编排（通知/数据同步） | https://github.com/n8n-io/n8n |
+| Akaunting | 开源在线会计（PHP） | https://github.com/akaunting/akaunting |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
-- 组合组件：n8n —— Node.js 20+；可视化编排；数据库 SQLite/PostgreSQL；400+ 集成节点
+- 主体底座：Akaunting —— PHP + Laravel + Vue；MySQL；发票/账单/费用/报表/多公司
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

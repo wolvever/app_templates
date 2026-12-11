@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | Appsmith |
+| 09 金融、保险与投资机构 | FreeScout |
 
 **核心定制痛点**：预警工单分派、人工核查记录、上报材料归档
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| FreeScout | 轻量共享收件箱/帮助台（PHP） | https://github.com/freescout-help-desk/freescout |
 
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：FreeScout —— PHP + Laravel；MySQL；共享邮箱工单 + 模块扩展
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

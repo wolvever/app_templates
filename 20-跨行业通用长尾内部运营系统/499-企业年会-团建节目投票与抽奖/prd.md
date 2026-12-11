@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 20 跨行业通用“长尾内部运营”系统 | Next.js + WebSocket |
+| 20 跨行业通用“长尾内部运营”系统 | GoView |
 
 **核心定制痛点**：现场大屏弹幕、实时投票、防作弊抽奖
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| GoView | 开源大屏低代码平台（Vue3） | https://github.com/dromara/go-view |
 
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：GoView —— Vue3 + TypeScript + Naive UI + ECharts；纯前端可配后端；拖拽大屏
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

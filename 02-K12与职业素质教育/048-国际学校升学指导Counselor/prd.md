@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | NocoBase / Teable |
+| 02 K12 与职业/素质教育 | Baserow |
 
 **核心定制痛点**：推荐信进度、标化成绩追踪、选校清单协作
 
@@ -26,14 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
-| Teable | 开源多维表格（实时协同） | https://github.com/teableio/teable |
+| Baserow | 开源多维表格（Airtable 替代） | https://github.com/baserow/baserow |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
-- 组合组件：Teable —— TypeScript 全栈（Next.js + NestJS）；数据库 PostgreSQL；实时协同
+- 主体底座：Baserow —— Python 3 + Django；前端 Nuxt/Vue；数据库 PostgreSQL
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 20 跨行业通用“长尾内部运营”系统 | Directus + 组织图模板 |
+| 20 跨行业通用“长尾内部运营”系统 | Leantime |
 
 **核心定制痛点**：定制化展示非标汇报线、项目制虚拟团队视图
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
+| Leantime | 面向非 PM 的项目管理（PHP） | https://github.com/Leantime/leantime |
 | 组织架构图（实现建议） | 树形/虚拟组织图组件（如 vue3-org-chart），支持项目制虚线汇报 | — |
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
+- 主体底座：Leantime —— PHP + MySQL/MariaDB；目标/里程碑/看板/创意板/工时
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

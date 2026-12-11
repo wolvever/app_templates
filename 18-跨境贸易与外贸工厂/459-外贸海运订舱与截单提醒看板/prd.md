@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | NocoBase + n8n |
+| 18 跨境贸易与外贸工厂 | Kanboard |
 
 **核心定制痛点**：截港/截关/截 VGM 时间节点红绿灯预警
 
@@ -23,14 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
-| n8n | 工作流自动化编排（通知/数据同步） | https://github.com/n8n-io/n8n |
+| Kanboard | 极简看板（PHP） | https://github.com/kanboard/kanboard |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
-- 组合组件：n8n —— Node.js 20+；可视化编排；数据库 SQLite/PostgreSQL；400+ 集成节点
+- 主体底座：Kanboard —— PHP + SQLite/MySQL/PostgreSQL；看板/泳道/自动化动作
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

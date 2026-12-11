@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | Formbricks + n8n |
+| 13 传媒、广告与 MCN 机构 | LimeSurvey |
 
 **核心定制痛点**：项目结束自动发匿名问卷、低分预警给合伙人
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Formbricks | 开源问卷/表单调研平台 | https://github.com/formbricks/formbricks |
-| n8n | 工作流自动化编排（通知/数据同步） | https://github.com/n8n-io/n8n |
+| LimeSurvey | 老牌开源问卷调查（PHP） | https://github.com/LimeSurvey/LimeSurvey |
 
 
 ## 技术栈要求
 
-- 主体底座：Formbricks —— Next.js + TypeScript；数据库 PostgreSQL；网站/App 内嵌问卷 SDK
-- 组合组件：n8n —— Node.js 20+；可视化编排；数据库 SQLite/PostgreSQL；400+ 集成节点
+- 主体底座：LimeSurvey —— PHP + MySQL/PostgreSQL；题型丰富/逻辑跳转/配额/导出 SPSS
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

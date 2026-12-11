@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | Metabase / Superset |
+| 03 医疗卫生与大健康 | Grafana |
 
 **核心定制痛点**：各科病案首页指标监控、超支预警
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Metabase | 开源 BI 看板（业务库直连建模） | https://github.com/metabase/metabase |
-| Apache Superset | 开源 BI 可视化平台 | https://github.com/apache/superset |
+| Grafana | 开源可观测性看板（Go+React） | https://github.com/grafana/grafana |
 
 
 ## 技术栈要求
 
-- 主体底座：Metabase —— Clojure 后端 + React 前端；元数据库 PostgreSQL/MySQL；直连各类 SQL 数据源
-- 组合组件：Apache Superset —— Python (Flask) + React；元数据库 PostgreSQL/MySQL；对接 Druid/ClickHouse/各类 SQL
+- 主体底座：Grafana —— Go 后端 + React 前端；接 Prometheus/Loki/各类 SQL；告警/面板变量
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

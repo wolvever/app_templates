@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | Next.js + 视频批注模板 |
+| 13 传媒、广告与 MCN 机构 | Directus |
 
 **核心定制痛点**：视频时间轴打点评论、客户免登录在线确认
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
 | 视频批注组件（实现建议） | 视频时间轴打点评论（如 Video.js + 自研批注层），支持免登录审阅链接 | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

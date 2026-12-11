@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Directus |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | likeshop |
 
 **核心定制痛点**：几百家门店租约到期、涨租提醒、押金管理
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
+| likeshop | 国产开源商城系统（PHP，Gitee） | https://gitee.com/likeshop/likeshop |
 
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
+- 主体底座：likeshop —— PHP + ThinkPHP + Vue；MySQL；单商户/多商户/社区团购版本
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

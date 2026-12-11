@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 15 汽车、出行与后市场 | Directus |
+| 15 汽车、出行与后市场 | lamp-cloud |
 
 **核心定制痛点**：租车期间违章查询提醒、押金扣减与退还
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
+| lamp-cloud | Spring Cloud 中后台脚手架 | https://github.com/zuihou/lamp-cloud |
 
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
+- 主体底座：lamp-cloud —— Spring Cloud + Vue3；MySQL + Redis；SaaS 多租户
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

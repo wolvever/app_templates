@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | NocoBase + n8n |
+| 16 生物医药与临床 CRO | RuoYi-Cloud |
 
 **核心定制痛点**：3/6/9/12/24 个月留样取样日历、防漏检
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
-| n8n | 工作流自动化编排（通知/数据同步） | https://github.com/n8n-io/n8n |
+| RuoYi-Cloud | 微服务版后台脚手架（Spring Cloud） | https://github.com/yangzongzhuan/RuoYi-Cloud |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
-- 组合组件：n8n —— Node.js 20+；可视化编排；数据库 SQLite/PostgreSQL；400+ 集成节点
+- 主体底座：RuoYi-Cloud —— Spring Cloud + Spring Boot + Vue2 + Element UI；Nacos 注册配置；MySQL + Redis
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

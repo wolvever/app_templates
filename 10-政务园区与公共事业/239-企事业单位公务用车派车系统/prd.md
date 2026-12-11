@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 10 政务、园区与公共事业 | RuoYi 派车模板 |
+| 10 政务、园区与公共事业 | Rundeck |
 
 **核心定制痛点**：用车申请、司机调度、里程油费与维保核算
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| RuoYi | 企业级后台脚手架（RBAC 权限、字典、日志开箱即用） | https://github.com/yangzongzhuan/RuoYi-Vue |
+| Rundeck | 开源运维作业调度（Java） | https://github.com/rundeck/rundeck |
 | 派车组件（实现建议） | 用车申请、司机调度与路单管理 | — |
 
 ## 技术栈要求
 
-- 主体底座：RuoYi —— 后端 Java 8/11 + Spring Boot + MyBatis；前端 Vue 2 + Element UI；数据库 MySQL；缓存 Redis
+- 主体底座：Rundeck —— Java + Grails + Vue；H2/MySQL/PostgreSQL；脚本编排/定时/审批/审计
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | NocoBase / 芋道 |
+| 01 高等教育与科研院所 | Horilla |
 
 **核心定制痛点**：SCI/EI/专利/软著分区认领与学院绩效折算
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
-| Yudao | 企业级后台（单体）；微服务版见 yudao-cloud | https://github.com/YunaiV/ruoyi-vue-pro |
+| Horilla | 开源 HRMS（Python/Django） | https://github.com/horilla-opensource/horilla |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
-- 组合组件：Yudao —— 后端 Java 8/17 + Spring Boot（单体）或 Spring Cloud（yudao-cloud）；前端 Vue 3 + Element Plus；数据库 MySQL；缓存 Redis
+- 主体底座：Horilla —— Python + Django；PostgreSQL/MySQL；组织/考勤/绩效/招聘/资产
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

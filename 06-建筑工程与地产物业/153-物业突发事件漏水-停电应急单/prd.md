@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 06 建筑工程与地产物业 | Appsmith |
+| 06 建筑工程与地产物业 | Novu |
 
 **核心定制痛点**：快速建单、通知受影响楼栋、处理进度播报
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| Novu | 开源通知基础设施（Node） | https://github.com/novuhq/novu |
 
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：Novu —— Node.js + NestJS + React；MongoDB + Redis；邮件/短信/推送/站内信统一编排
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

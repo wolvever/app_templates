@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | Next.js 计算引擎 |
+| 14 律所、会计师与专业服务 | OrangeHRM |
 
 **核心定制痛点**：案源提成/办案提成/公共成本分摊复杂公式
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| OrangeHRM | 开源人力资源管理（PHP） | https://github.com/orangehrm/orangehrm |
 | 公式/报价引擎（实现建议） | 规则与公式后台可配置（建议表达式引擎如 Aviator/expr），结果留痕可复核 | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：OrangeHRM —— PHP + Symfony + Vue；MySQL/MariaDB；人事/考勤/休假/绩效/招聘
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

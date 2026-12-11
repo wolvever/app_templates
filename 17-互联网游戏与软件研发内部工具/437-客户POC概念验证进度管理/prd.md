@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | NocoBase |
+| 17 互联网、游戏与软件研发内部工具 | Krayin |
 
 **核心定制痛点**：售前定制需求记录、测试环境到期清理提醒
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| Krayin | Laravel 开源 CRM（PHP） | https://github.com/krayin/laravel-crm |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：Krayin —— PHP + Laravel + Vue；MySQL；线索/商机/报价/活动/邮件
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

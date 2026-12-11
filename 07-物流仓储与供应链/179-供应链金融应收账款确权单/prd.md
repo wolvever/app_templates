@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | Flowable + Documenso |
+| 07 物流仓储与供应链 | Dolibarr |
 
 **核心定制痛点**：供应商上传发票/送货单、核心企业在线确权
 
@@ -25,14 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Flowable | BPMN 2.0 工作流引擎（多级审批） | https://github.com/flowable/flowable-engine |
-| Documenso | 开源自托管电子签名 | https://github.com/documenso/documenso |
+| Dolibarr | 开源 ERP/CRM 一体（PHP） | https://github.com/Dolibarr/dolibarr |
 
 
 ## 技术栈要求
 
-- 主体底座：Flowable —— Java 11+；可嵌入 Spring Boot 或独立部署；数据库 MySQL/PostgreSQL
-- 组合组件：Documenso —— Next.js + TypeScript；数据库 PostgreSQL；node-signpdf 数字签名，支持自托管证书
+- 主体底座：Dolibarr —— PHP 8 + MySQL/MariaDB/PostgreSQL；CRM/发票/库存/项目/会计模块化
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

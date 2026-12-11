@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 06 建筑工程与地产物业 | Appsmith + 标注模板 |
+| 06 建筑工程与地产物业 | openMAINT |
 
 **核心定制痛点**：图纸打点标缺陷、整改限期闭环、扣款单生成
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| openMAINT | 开源物业设施维护管理（Java，基于 CMDBuild） | https://github.com/tecnoteca/openmaint |
 | 标注组件（实现建议） | 图片/图纸打点标注（Canvas 自研或 Annotorious），标注层与底图分离 | — |
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：openMAINT —— Java + Tomcat + ExtJS；PostgreSQL/PostGIS；楼宇/维护工单/巡检/空间
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

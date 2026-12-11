@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 05 流程工业与能源化工 | Next.js + 实时屏模板 |
+| 05 流程工业与能源化工 | Activiti |
 
 **核心定制痛点**：司机扫码报到、电子屏叫号、装车鹤位分配
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Activiti | 开源 BPMN 工作流引擎（Java） | https://github.com/Activiti/Activiti |
 | 实时大屏（实现建议） | WebSocket 实时推送 + ECharts 大屏，断线自动重连 | https://github.com/apache/echarts |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：Activiti —— Java + Spring Boot 集成；MySQL/PostgreSQL；BPMN 2.0 建模与审批
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 06 建筑工程与地产物业 | Next.js + SVG 地图模板 |
+| 06 建筑工程与地产物业 | Twenty |
 
 **核心定制痛点**：铺位状态可视化、租金递增测算、意向客户跟进
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Twenty | 现代开源 CRM（Node/TS） | https://github.com/twentyhq/twenty |
 | 地图组件（实现建议） | 高德/腾讯地图 JS API 或 Leaflet + 天地图；Key 后台可配置 | https://github.com/Leaflet/Leaflet |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：Twenty —— TypeScript + NestJS + React；PostgreSQL；联系人/商机/任务/邮件同步
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

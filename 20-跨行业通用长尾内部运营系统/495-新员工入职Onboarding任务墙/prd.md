@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 20 跨行业通用“长尾内部运营”系统 | Plane / NocoBase |
+| 20 跨行业通用“长尾内部运营”系统 | OrangeHRM |
 
 **核心定制痛点**：跨 HR/IT/行政/导师的自动化入职清单追踪
 
@@ -24,14 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Plane | 开源项目管理（Jira/Linear 替代） | https://github.com/makeplane/plane |
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| OrangeHRM | 开源人力资源管理（PHP） | https://github.com/orangehrm/orangehrm |
 
 
 ## 技术栈要求
 
-- 主体底座：Plane —— Python (Django) 后端 + Next.js 前端；数据库 PostgreSQL；Redis 队列
-- 组合组件：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：OrangeHRM —— PHP + Symfony + Vue；MySQL/MariaDB；人事/考勤/休假/绩效/招聘
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

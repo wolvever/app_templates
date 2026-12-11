@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | NocoBase |
+| 16 生物医药与临床 CRO | Camunda |
 
 **核心定制痛点**：化合物结构式/编号检索、领用审批
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| Camunda | 开源 BPMN/DMN 平台（Java） | https://github.com/camunda/camunda-bpm-platform |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：Camunda —— Java + Spring Boot；MySQL/PostgreSQL；BPMN + DMN 决策表 + 任务台
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

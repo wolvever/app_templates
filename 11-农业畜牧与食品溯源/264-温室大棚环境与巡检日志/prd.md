@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | Formbricks + Directus |
+| 11 农业、畜牧与食品溯源 | FISCO BCOS |
 
 **核心定制痛点**：棚长每日记录温湿度/病虫害拍照、农艺师诊断
 
@@ -13,25 +13,24 @@
 - **棚长每日记录温湿度/病虫害拍照**：移动端扫码或拍照完成操作，自动记录时间、操作人，可选 GPS 定位留证
 - **农艺师诊断**：作为核心功能提供，流程与字段可按本单位规则配置
 
-### 通用管理功能（表单与测评基线）
+### 通用管理功能（企业管理后台基线）
 
-- 表单字段拖拽配置，支持逻辑跳转与必填校验
-- 答卷/评分自动汇总统计与导出
-- 匿名/实名可配置，防重复提交
-- 微信/链接/二维码多渠道分发
+- 角色权限（RBAC）与菜单级、按钮级权限控制
+- 操作日志与登录日志，关键动作可追溯
+- Excel 批量导入导出，导入前校验并生成错误报告
+- 列表多条件筛选、列显示配置与排序记忆
+- 系统参数与数据字典后台可配置
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Formbricks | 开源问卷/表单调研平台 | https://github.com/formbricks/formbricks |
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
+| FISCO BCOS | 国产开源区块链底层平台（微众银行） | https://github.com/FISCO-BCOS/FISCO-BCOS |
 
 
 ## 技术栈要求
 
-- 主体底座：Formbricks —— Next.js + TypeScript；数据库 PostgreSQL；网站/App 内嵌问卷 SDK
-- 组合组件：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
+- 主体底座：FISCO BCOS —— C++ 核心 + Java SDK；国密支持；联盟链存证/溯源/合约
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -47,27 +46,34 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/form.md](../../docs/design/form.md)（表单与测评）。
+完整基线见 [docs/design/admin.md](../../docs/design/admin.md)（企业管理后台）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "温室大棚环境与巡检日志 · 表单与测评"
+name: "温室大棚环境与巡检日志 · 企业管理后台"
 colors:
   primary: "#4D7C0F"
   on-primary: "#FFFFFF"
   primary-light: "#EAEFE2"
+  primary-dark: "#41690D"
   background: "#F5F6F8"
   surface: "#FFFFFF"
   on-surface: "#1F2329"
   on-surface-variant: "#646A73"
   outline: "#DEE0E3"
   error: "#D83931"
+  success: "#2EA121"
 typography:
-  headline-md:
+  headline-lg:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 18px
+    fontSize: 20px
     fontWeight: 600
     lineHeight: 1.4
+  headline-md:
+    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
+    fontSize: 16px
+    fontWeight: 600
+    lineHeight: 1.5
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 14px
@@ -100,30 +106,29 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  input-field:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.on-surface}"
-    rounded: "{rounded.md}"
-    height: 40px
-    padding: 0 12px
-  input-field-focus:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.on-surface}"
-  button-submit:
+  button-primary:
     backgroundColor: "{colors.primary}"
     textColor: "{colors.on-primary}"
     rounded: "{rounded.md}"
+    height: 32px
+    padding: 0 16px
+  button-primary-hover:
+    backgroundColor: "{colors.primary-dark}"
+  data-table-row:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.on-surface}"
     height: 40px
-    padding: 0 24px
+  data-table-row-hover:
+    backgroundColor: "{colors.primary-light}"
 ```
 
 ### 设计要点
 
 - 现场作业界面：戴手套可操作的大按钮（不小于 48px），弱光环境自动深色模式，拍照必传项显著标识
-- 问题分组呈现并显示进度，长表单支持断点续填
-- 输入框高度不小于 40px，标签置顶，错误就地提示
-- 评分/量表控件触控友好，选项不小于 44px
-- 提交前给摘要确认页，提交后给明确凭证（编号/二维码）
+- 表格是核心载体：默认行高 40px，可切换 32px 紧凑模式；长文本省略并提供悬浮全文
+- 页面遵循「查询区 — 表格区 — 分页区」结构；每屏仅一个实心 primary 主按钮
+- 表单按分组卡片组织，必填项前置，错误提示就地显示在字段下方
+- 侧边导航可折叠，面包屑定位当前位置；正文 14px 保证一屏信息密度
 
 ---
 

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | NocoBase |
+| 09 金融、保险与投资机构 | NetBox |
 
 **核心定制痛点**：诉讼/查封/拍卖/回款全周期节点追踪
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| NetBox | 网络与基础设施资源台账（Python） | https://github.com/netbox-community/netbox |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：NetBox —— Python + Django；PostgreSQL + Redis；IPAM/DCIM/电路/虚拟化
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

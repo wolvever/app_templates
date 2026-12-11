@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | Next.js H5 |
+| 11 农业、畜牧与食品溯源 | Gin-Vue-Admin |
 
 **核心定制痛点**：飞手接单、地块面积核对、药剂配比记录
 
@@ -14,24 +14,24 @@
 - **地块面积核对**：自动校验或核对，差异项高亮提示，支持人工确认与例外审批
 - **药剂配比记录**：结构化台账管理，支持附件上传、关键字检索、批量导入导出与定期归档
 
-### 通用管理功能（移动 H5 应用基线）
+### 通用管理功能（企业管理后台基线）
 
-- 微信/手机号验证码一键登录，可选绑定企业微信
-- 微信订阅消息/短信通知业务进度
-- 表单草稿本地暂存，弱网环境可离线填写后补传
-- 个人中心：我的提交、我的审批、我的预约
+- 角色权限（RBAC）与菜单级、按钮级权限控制
+- 操作日志与登录日志，关键动作可追溯
+- Excel 批量导入导出，导入前校验并生成错误报告
+- 列表多条件筛选、列显示配置与排序记忆
+- 系统参数与数据字典后台可配置
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Gin-Vue-Admin | Golang 全栈后台脚手架 | https://github.com/flipped-aurora/gin-vue-admin |
 | 移动 H5 端（实现建议） | 移动优先 H5（Vue/React），微信内可用；复用同一后端 API | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
-- 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
+- 主体底座：Gin-Vue-Admin —— Go + Gin + GORM + Vue3 + Element Plus；MySQL + Redis；JWT + Casbin
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -47,30 +47,37 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/mobile.md](../../docs/design/mobile.md)（移动 H5 应用）。
+完整基线见 [docs/design/admin.md](../../docs/design/admin.md)（企业管理后台）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "农业无人机飞防植保派单 · 移动 H5 应用"
+name: "农业无人机飞防植保派单 · 企业管理后台"
 colors:
   primary: "#4D7C0F"
   on-primary: "#FFFFFF"
   primary-light: "#EAEFE2"
-  background: "#F7F8FA"
+  primary-dark: "#41690D"
+  background: "#F5F6F8"
   surface: "#FFFFFF"
-  on-surface: "#191F28"
-  on-surface-variant: "#8590A0"
-  outline: "#E5E6EB"
+  on-surface: "#1F2329"
+  on-surface-variant: "#646A73"
+  outline: "#DEE0E3"
   error: "#D83931"
+  success: "#2EA121"
 typography:
-  headline-md:
+  headline-lg:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 18px
+    fontSize: 20px
     fontWeight: 600
     lineHeight: 1.4
+  headline-md:
+    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
+    fontSize: 16px
+    fontWeight: 600
+    lineHeight: 1.5
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 15px
+    fontSize: 14px
     fontWeight: 400
     lineHeight: 1.6
   label-sm:
@@ -78,11 +85,6 @@ typography:
     fontSize: 12px
     fontWeight: 400
     lineHeight: 1.4
-  button-md:
-    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 16px
-    fontWeight: 500
-    lineHeight: 1
 rounded:
   sm: 4px
   md: 6px
@@ -108,22 +110,25 @@ components:
   button-primary:
     backgroundColor: "{colors.primary}"
     textColor: "{colors.on-primary}"
-    typography: "{typography.button-md}"
-    rounded: "{rounded.full}"
-    height: 44px
-  list-card:
+    rounded: "{rounded.md}"
+    height: 32px
+    padding: 0 16px
+  button-primary-hover:
+    backgroundColor: "{colors.primary-dark}"
+  data-table-row:
     backgroundColor: "{colors.surface}"
     textColor: "{colors.on-surface}"
-    rounded: "{rounded.lg}"
-    padding: "{spacing.card-padding}"
+    height: 40px
+  data-table-row-hover:
+    backgroundColor: "{colors.primary-light}"
 ```
 
 ### 设计要点
 
-- 单手操作：主按钮固定在底部安全区上方，触控目标不小于 44px
-- 一页一事：每屏只完成一个任务，减少跳转与滚动
-- 扫码/打卡等高频操作给出震动或动效即时反馈
-- 弱网场景：骨架屏加载、表单本地暂存、失败可重试
+- 表格是核心载体：默认行高 40px，可切换 32px 紧凑模式；长文本省略并提供悬浮全文
+- 页面遵循「查询区 — 表格区 — 分页区」结构；每屏仅一个实心 primary 主按钮
+- 表单按分组卡片组织，必填项前置，错误提示就地显示在字段下方
+- 侧边导航可折叠，面包屑定位当前位置；正文 14px 保证一屏信息密度
 
 ---
 

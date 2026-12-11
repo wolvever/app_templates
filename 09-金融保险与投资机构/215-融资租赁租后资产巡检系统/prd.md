@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | Next.js H5 + NocoBase |
+| 09 金融、保险与投资机构 | Zabbix |
 
 **核心定制痛点**：设备实地拍照定位、运行状态评估、风险预警
 
@@ -14,26 +14,23 @@
 - **运行状态评估**：在线作答或评分，自动汇总得分、排名与分明细，评分表可配置
 - **风险预警**：阈值与规则可配置，到期或超标自动推送站内/短信/企业微信通知，支持升级机制
 
-### 通用管理功能（移动 H5 应用基线）
+### 通用管理功能（数据看板与大屏基线）
 
-- 微信/手机号验证码一键登录，可选绑定企业微信
-- 微信订阅消息/短信通知业务进度
-- 表单草稿本地暂存，弱网环境可离线填写后补传
-- 个人中心：我的提交、我的审批、我的预约
+- 数据源连接与定时刷新，支持多数据源汇总
+- 图表拖拽配置与布局自定义
+- 指标下钻与图表联动筛选
+- 看板分享链接与查看权限控制
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| Zabbix | 企业级开源监控（C/PHP） | https://github.com/zabbix/zabbix |
 | 移动 H5 端（实现建议） | 移动优先 H5（Vue/React），微信内可用；复用同一后端 API | — |
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
-- 组合组件：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
-- 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
+- 主体底座：Zabbix —— C 服务端 + PHP 前端；MySQL/PostgreSQL；Agent/SNMP/模板/告警
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -50,42 +47,43 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/mobile.md](../../docs/design/mobile.md)（移动 H5 应用）。
+完整基线见 [docs/design/dashboard.md](../../docs/design/dashboard.md)（数据看板与大屏）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "融资租赁租后资产巡检系统 · 移动 H5 应用"
+name: "融资租赁租后资产巡检系统 · 数据看板与大屏"
 colors:
-  primary: "#065F46"
-  on-primary: "#FFFFFF"
-  primary-light: "#E1ECE9"
-  background: "#F7F8FA"
-  surface: "#FFFFFF"
-  on-surface: "#191F28"
-  on-surface-variant: "#8590A0"
-  outline: "#E5E6EB"
-  error: "#D83931"
+  background: "#0A0F1E"
+  surface: "#131A2E"
+  surface-high: "#1B2440"
+  on-surface: "#DCE3F5"
+  on-surface-variant: "#8C97B8"
+  primary: "#5D9787"
+  primary-source: "#065F46"
+  outline: "#2A3350"
+  error: "#F2B8B5"
+  success: "#7BD88F"
 typography:
+  kpi-number:
+    fontFamily: "JetBrains Mono, SFMono-Regular, Consolas, monospace"
+    fontSize: 36px
+    fontWeight: 700
+    lineHeight: 1.1
   headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 18px
+    fontSize: 20px
     fontWeight: 600
-    lineHeight: 1.4
+    lineHeight: 1.3
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 15px
+    fontSize: 14px
     fontWeight: 400
     lineHeight: 1.6
   label-sm:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 12px
+    fontSize: 13px
     fontWeight: 400
     lineHeight: 1.4
-  button-md:
-    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 16px
-    fontWeight: 500
-    lineHeight: 1
 rounded:
   sm: 4px
   md: 6px
@@ -108,26 +106,25 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  button-primary:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
-    typography: "{typography.button-md}"
-    rounded: "{rounded.full}"
-    height: 44px
-  list-card:
+  kpi-card:
     backgroundColor: "{colors.surface}"
     textColor: "{colors.on-surface}"
-    rounded: "{rounded.lg}"
+    rounded: "{rounded.md}"
     padding: "{spacing.card-padding}"
+  alert-banner:
+    backgroundColor: "{colors.surface-high}"
+    textColor: "{colors.error}"
+    rounded: "{rounded.md}"
+    padding: 12px
 ```
 
 ### 设计要点
 
 - 现场作业界面：戴手套可操作的大按钮（不小于 48px），弱光环境自动深色模式，拍照必传项显著标识
-- 单手操作：主按钮固定在底部安全区上方，触控目标不小于 44px
-- 一页一事：每屏只完成一个任务，减少跳转与滚动
-- 扫码/打卡等高频操作给出震动或动效即时反馈
-- 弱网场景：骨架屏加载、表单本地暂存、失败可重试
+- 深色背景降低长时间观看的视觉疲劳；关键指标数字不小于 36px 并使用等宽数字
+- 一屏一主题：每块面板只回答一个业务问题，避免图表堆砌
+- 异常状态用 error 色加图标双重编码，不只依赖颜色
+- 图表色板顺序固定，文本与背景对比度满足 WCAG AA
 
 ---
 

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 20 跨行业通用“长尾内部运营”系统 | Directus + n8n |
+| 20 跨行业通用“长尾内部运营”系统 | Ghost |
 
 **核心定制痛点**：房租/软件订阅/服务外包合同提前 60 天预警
 
@@ -12,26 +12,23 @@
 
 - **房租/软件订阅/服务外包合同提前 60 天预警**：阈值与规则可配置，到期或超标自动推送站内/短信/企业微信通知，支持升级机制
 
-### 通用管理功能（企业管理后台基线）
+### 通用管理功能（内容门户基线）
 
-- 角色权限（RBAC）与菜单级、按钮级权限控制
-- 操作日志与登录日志，关键动作可追溯
-- Excel 批量导入导出，导入前校验并生成错误报告
-- 列表多条件筛选、列显示配置与排序记忆
-- 系统参数与数据字典后台可配置
+- 内容后台可视化编辑（CMS），非技术人员可维护
+- 多栏目导航与全站搜索
+- SEO 基础：自定义标题/描述、sitemap、分享卡片
+- 访问统计与热门内容排行
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
-| n8n | 工作流自动化编排（通知/数据同步） | https://github.com/n8n-io/n8n |
+| Ghost | 现代内容发布平台 | https://github.com/TryGhost/Ghost |
 
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
-- 组合组件：n8n —— Node.js 20+；可视化编排；数据库 SQLite/PostgreSQL；400+ 集成节点
+- 主体底座：Ghost —— Node.js 18+ + Ember 管理端；MySQL/SQLite；会员订阅与邮件通讯内置
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -47,48 +44,45 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/admin.md](../../docs/design/admin.md)（企业管理后台）。
+完整基线见 [docs/design/portal.md](../../docs/design/portal.md)（内容门户）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "企业合同到期与续约预警台 · 企业管理后台"
+name: "企业合同到期与续约预警台 · 内容门户"
 colors:
   primary: "#57534E"
   on-primary: "#FFFFFF"
-  primary-light: "#EBEAEA"
   primary-dark: "#4A4742"
-  background: "#F5F6F8"
-  surface: "#FFFFFF"
-  on-surface: "#1F2329"
-  on-surface-variant: "#646A73"
-  outline: "#DEE0E3"
-  error: "#D83931"
-  success: "#2EA121"
+  background: "#FFFFFF"
+  surface: "#F7F7F8"
+  on-surface: "#1A1C1E"
+  on-surface-variant: "#5F6368"
+  outline: "#E0E0E0"
 typography:
   headline-lg:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 20px
+    fontSize: 28px
     fontWeight: 600
-    lineHeight: 1.4
+    lineHeight: 1.25
   headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 16px
+    fontSize: 20px
     fontWeight: 600
-    lineHeight: 1.5
+    lineHeight: 1.35
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 14px
+    fontSize: 16px
     fontWeight: 400
-    lineHeight: 1.6
+    lineHeight: 1.7
   label-sm:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 12px
+    fontSize: 13px
     fontWeight: 400
     lineHeight: 1.4
 rounded:
   sm: 4px
-  md: 6px
-  lg: 12px
+  md: 8px
+  lg: 16px
   full: 9999px
 spacing:
   unit: 8px
@@ -107,28 +101,24 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  button-primary:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
-    rounded: "{rounded.md}"
-    height: 32px
-    padding: 0 16px
-  button-primary-hover:
-    backgroundColor: "{colors.primary-dark}"
-  data-table-row:
-    backgroundColor: "{colors.surface}"
+  nav-link:
     textColor: "{colors.on-surface}"
-    height: 40px
-  data-table-row-hover:
-    backgroundColor: "{colors.primary-light}"
+    typography: "{typography.label-sm}"
+    padding: 8px 16px
+  nav-link-active:
+    textColor: "{colors.primary}"
+  card:
+    backgroundColor: "{colors.surface}"
+    rounded: "{rounded.lg}"
+    padding: "{spacing.card-padding}"
 ```
 
 ### 设计要点
 
-- 表格是核心载体：默认行高 40px，可切换 32px 紧凑模式；长文本省略并提供悬浮全文
-- 页面遵循「查询区 — 表格区 — 分页区」结构；每屏仅一个实心 primary 主按钮
-- 表单按分组卡片组织，必填项前置，错误提示就地显示在字段下方
-- 侧边导航可折叠，面包屑定位当前位置；正文 14px 保证一屏信息密度
+- 内容为王：首屏突出核心信息与服务入口，一级导航不超过 7 项
+- 正文 16px、行高 1.7，长文阅读舒适；注意中文标点避头尾
+- 卡片式信息组织，卡片内边距不小于 24px，图片统一比例裁切
+- 移动优先的自适应布局，打印样式隐藏导航与装饰
 
 ---
 

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 20 跨行业通用“长尾内部运营”系统 | Flowable |
+| 20 跨行业通用“长尾内部运营”系统 | Firefly III |
 
 **核心定制痛点**：账号回收/资产归还/工作交接/财务结算多方签核
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Flowable | BPMN 2.0 工作流引擎（多级审批） | https://github.com/flowable/flowable-engine |
+| Firefly III | 开源个人/部门财务管理（PHP） | https://github.com/firefly-iii/firefly-iii |
 
 
 ## 技术栈要求
 
-- 主体底座：Flowable —— Java 11+；可嵌入 Spring Boot 或独立部署；数据库 MySQL/PostgreSQL
+- 主体底座：Firefly III —— PHP + Laravel + Vue；MySQL/PostgreSQL/SQLite；账户/预算/报表/规则
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

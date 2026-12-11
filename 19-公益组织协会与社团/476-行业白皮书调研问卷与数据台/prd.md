@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | Formbricks + Metabase |
+| 19 公益组织、协会与社团 | Tendenci |
 
 **核心定制痛点**：面向会员企业发深度调研、自动生成统计图表
 
@@ -13,25 +13,23 @@
 - **面向会员企业发深度调研**：作为核心功能提供，流程与字段可按本单位规则配置
 - **自动生成统计图表**：多维度统计看板，指标口径可配置，支持导出 Excel
 
-### 通用管理功能（数据看板与大屏基线）
+### 通用管理功能（表单与测评基线）
 
-- 数据源连接与定时刷新，支持多数据源汇总
-- 图表拖拽配置与布局自定义
-- 指标下钻与图表联动筛选
-- 看板分享链接与查看权限控制
+- 表单字段拖拽配置，支持逻辑跳转与必填校验
+- 答卷/评分自动汇总统计与导出
+- 匿名/实名可配置，防重复提交
+- 微信/链接/二维码多渠道分发
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Formbricks | 开源问卷/表单调研平台 | https://github.com/formbricks/formbricks |
-| Metabase | 开源 BI 看板（业务库直连建模） | https://github.com/metabase/metabase |
+| Tendenci | 协会/校友会管理系统（Python） | https://github.com/tendenci/tendenci |
 
 
 ## 技术栈要求
 
-- 主体底座：Formbricks —— Next.js + TypeScript；数据库 PostgreSQL；网站/App 内嵌问卷 SDK
-- 组合组件：Metabase —— Clojure 后端 + React 前端；元数据库 PostgreSQL/MySQL；直连各类 SQL 数据源
+- 主体底座：Tendenci —— Python + Django；PostgreSQL；会员/活动/账单/内容站一体
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -47,33 +45,27 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/dashboard.md](../../docs/design/dashboard.md)（数据看板与大屏）。
+完整基线见 [docs/design/form.md](../../docs/design/form.md)（表单与测评）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "行业白皮书调研问卷与数据台 · 数据看板与大屏"
+name: "行业白皮书调研问卷与数据台 · 表单与测评"
 colors:
-  background: "#0A0F1E"
-  surface: "#131A2E"
-  surface-high: "#1B2440"
-  on-surface: "#DCE3F5"
-  on-surface-variant: "#8C97B8"
-  primary: "#EC6C88"
-  primary-source: "#E11D48"
-  outline: "#2A3350"
-  error: "#F2B8B5"
-  success: "#7BD88F"
+  primary: "#E11D48"
+  on-primary: "#FFFFFF"
+  primary-light: "#FBE4E9"
+  background: "#F5F6F8"
+  surface: "#FFFFFF"
+  on-surface: "#1F2329"
+  on-surface-variant: "#646A73"
+  outline: "#DEE0E3"
+  error: "#D83931"
 typography:
-  kpi-number:
-    fontFamily: "JetBrains Mono, SFMono-Regular, Consolas, monospace"
-    fontSize: 36px
-    fontWeight: 700
-    lineHeight: 1.1
   headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 20px
+    fontSize: 18px
     fontWeight: 600
-    lineHeight: 1.3
+    lineHeight: 1.4
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 14px
@@ -81,7 +73,7 @@ typography:
     lineHeight: 1.6
   label-sm:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 13px
+    fontSize: 12px
     fontWeight: 400
     lineHeight: 1.4
 rounded:
@@ -106,24 +98,29 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  kpi-card:
+  input-field:
     backgroundColor: "{colors.surface}"
     textColor: "{colors.on-surface}"
     rounded: "{rounded.md}"
-    padding: "{spacing.card-padding}"
-  alert-banner:
-    backgroundColor: "{colors.surface-high}"
-    textColor: "{colors.error}"
+    height: 40px
+    padding: 0 12px
+  input-field-focus:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.on-surface}"
+  button-submit:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.on-primary}"
     rounded: "{rounded.md}"
-    padding: 12px
+    height: 40px
+    padding: 0 24px
 ```
 
 ### 设计要点
 
-- 深色背景降低长时间观看的视觉疲劳；关键指标数字不小于 36px 并使用等宽数字
-- 一屏一主题：每块面板只回答一个业务问题，避免图表堆砌
-- 异常状态用 error 色加图标双重编码，不只依赖颜色
-- 图表色板顺序固定，文本与背景对比度满足 WCAG AA
+- 问题分组呈现并显示进度，长表单支持断点续填
+- 输入框高度不小于 40px，标签置顶，错误就地提示
+- 评分/量表控件触控友好，选项不小于 44px
+- 提交前给摘要确认页，提交后给明确凭证（编号/二维码）
 
 ---
 

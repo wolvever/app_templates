@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | NocoBase |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | likeshop |
 
 **核心定制痛点**：季度换季海报/灯箱/货架各门店尺寸统计与派发
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| likeshop | 国产开源商城系统（PHP，Gitee） | https://gitee.com/likeshop/likeshop |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：likeshop —— PHP + ThinkPHP + Vue；MySQL；单商户/多商户/社区团购版本
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
