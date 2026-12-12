@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Fecmall |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Shopizer |
 
 **核心定制痛点**：拍照核验堆头陈列是否达标、触发费用支付
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Fecmall | 开源电商系统（Yii2） | https://github.com/fecshop/yii2_fecshop |
+| Shopizer | Java 开源商城 | https://github.com/shopizer-ecommerce/shopizer |
 
 
 ## 技术栈要求
 
-- 主体底座：Fecmall —— PHP + Yii2；MySQL + Redis + MongoDB；多语言跨境商城
+- 主体底座：Shopizer —— Java + Spring Boot + Angular 前端；MySQL + Elasticsearch；多店/多语言
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

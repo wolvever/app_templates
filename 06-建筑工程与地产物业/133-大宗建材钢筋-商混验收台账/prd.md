@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 06 建筑工程与地产物业 | Maybe |
+| 06 建筑工程与地产物业 | Actual |
 
 **核心定制痛点**：过磅单拍照、进场数量与预算量超耗对比
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Maybe | 开源个人财富/预算管理（Ruby） | https://github.com/maybe-finance/maybe |
+| Actual | 开源本地优先预算工具（Node） | https://github.com/actualbudget/actual |
 
 
 ## 技术栈要求
 
-- 主体底座：Maybe —— Ruby on Rails + Hotwire；PostgreSQL；账户/净资产/预算
+- 主体底座：Actual —— Node.js + React + SQLite（本地优先同步）；预算/账户/报表
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

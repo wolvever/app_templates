@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | OpenCATS |
+| 14 律所、会计师与专业服务 | ABP Framework |
 
 **核心定制痛点**：简历解析、去敏感信息、一键生成统一格式推荐信
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| OpenCATS | 开源招聘 ATS（PHP） | https://github.com/opencats/OpenCATS |
+| ABP Framework | .NET 企业级应用框架 | https://github.com/abpframework/abp |
 
 
 ## 技术栈要求
 
-- 主体底座：OpenCATS —— PHP + MySQL；职位/简历/候选人管道/面试
+- 主体底座：ABP Framework —— C# + ASP.NET Core + EF Core；前端 Angular/Blazor/Vue 可选；SQL Server/PostgreSQL/MySQL
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

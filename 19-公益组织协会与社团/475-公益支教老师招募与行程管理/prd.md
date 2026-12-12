@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | Galette |
+| 19 公益组织、协会与社团 | SpringBlade |
 
 **核心定制痛点**：简历筛选、面试排期、支教点物资与安全打卡
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Galette | 轻量协会会员管理（PHP） | https://github.com/galette/galette |
+| SpringBlade | Spring Cloud 商业级脚手架 | https://github.com/chillzhuang/SpringBlade |
 
 
 ## 技术栈要求
 
-- 主体底座：Galette —— PHP + MySQL/PostgreSQL；会员/会费/卡片/邮件
+- 主体底座：SpringBlade —— Spring Cloud + Spring Boot + Vue/React 前端可选；MySQL + Redis
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

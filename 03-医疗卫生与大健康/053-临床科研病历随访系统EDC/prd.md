@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | OpenMRS |
+| 03 医疗卫生与大健康 | OpenClinica |
 
 **核心定制痛点**：各科室专病字段不同、定期随访提醒、数据导出
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| OpenMRS | 开源电子病历平台（Java） | https://github.com/openmrs/openmrs-core |
+| OpenClinica | 临床数据采集 EDC（REDCap 的开源替代之一） | https://github.com/OpenClinica/OpenClinica |
 
 
 ## 技术栈要求
 
-- 主体底座：OpenMRS —— Java + Spring + Hibernate；MySQL/MariaDB/PostgreSQL；模块化扩展 + REST API
+- 主体底座：OpenClinica —— Java + Tomcat；数据库 PostgreSQL；符合临床数据规范（CDISC）
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

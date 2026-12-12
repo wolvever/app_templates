@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | pig |
+| 13 传媒、广告与 MCN 机构 | Kill Bill |
 
 **核心定制痛点**：影棚时段预订、置景费/电费/器材费合并结算
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| pig | Spring Cloud 微服务脚手架 | https://github.com/pig-mesh/pig |
+| Kill Bill | 开源订阅计费平台（Java） | https://github.com/killbill/killbill |
 
 
 ## 技术栈要求
 
-- 主体底座：pig —— Spring Cloud + Spring Boot + Vue3 + Element Plus；MySQL + Redis；Sa-Token 权限
+- 主体底座：Kill Bill —— Java + Jetty + Guice；MySQL/PostgreSQL；目录/订阅/发票/支付插件
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

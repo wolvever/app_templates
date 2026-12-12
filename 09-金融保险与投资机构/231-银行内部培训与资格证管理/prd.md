@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | Open edX |
+| 09 金融、保险与投资机构 | Kolibri |
 
 **核心定制痛点**：基金/银行从业资格证登记、继续教育提醒
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Open edX | 慕课平台（Python） | https://github.com/openedx/edx-platform |
+| Kolibri | 离线优先学习平台（Python，教育公益） | https://github.com/learningequality/kolibri |
 
 
 ## 技术栈要求
 
-- 主体底座：Open edX —— Python + Django；MySQL + MongoDB + Elasticsearch；课程/视频/作业/证书
+- 主体底座：Kolibri —— Python + Django + Vue；SQLite；课程内容分发/测验/进度，弱网可用
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

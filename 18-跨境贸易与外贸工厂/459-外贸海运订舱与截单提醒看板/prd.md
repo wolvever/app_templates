@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | Kanboard |
+| 18 跨境贸易与外贸工厂 | Redash |
 
 **核心定制痛点**：截港/截关/截 VGM 时间节点红绿灯预警
 
@@ -23,12 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Kanboard | 极简看板（PHP） | https://github.com/kanboard/kanboard |
+| Redash | 开源 SQL 查询与 BI 看板（Python） | https://github.com/getredash/redash |
 
 
 ## 技术栈要求
 
-- 主体底座：Kanboard —— PHP + SQLite/MySQL/PostgreSQL；看板/泳道/自动化动作
+- 主体底座：Redash —— Python + Flask + React；PostgreSQL 元库；多数据源查询/图表/告警
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

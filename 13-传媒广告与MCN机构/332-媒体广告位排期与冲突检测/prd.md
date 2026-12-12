@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | pig |
+| 13 传媒、广告与 MCN 机构 | ABP Framework |
 
 **核心定制痛点**：报纸/电视/App 开屏资源位锁位与释放
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| pig | Spring Cloud 微服务脚手架 | https://github.com/pig-mesh/pig |
+| ABP Framework | .NET 企业级应用框架 | https://github.com/abpframework/abp |
 
 
 ## 技术栈要求
 
-- 主体底座：pig —— Spring Cloud + Spring Boot + Vue3 + Element Plus；MySQL + Redis；Sa-Token 权限
+- 主体底座：ABP Framework —— C# + ASP.NET Core + EF Core；前端 Angular/Blazor/Vue 可选；SQL Server/PostgreSQL/MySQL
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

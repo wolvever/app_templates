@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | Focalboard |
+| 04 离散制造与工业生产 | DataEase |
 
 **核心定制痛点**：班组每日抄表、单件产品能耗对比分析
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Focalboard | 开源看板/表格项目管理（Go） | https://github.com/mattermost/focalboard |
+| DataEase | 国产开源 BI 数据可视化（Java） | https://github.com/dataease/dataease |
 
 
 ## 技术栈要求
 
-- 主体底座：Focalboard —— Go 服务端 + React；SQLite/PostgreSQL/MySQL；看板/表格/画廊视图
+- 主体底座：DataEase —— Java + Spring Boot + Vue；MySQL/Doris 引擎；拖拽仪表板 + 数据大屏
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

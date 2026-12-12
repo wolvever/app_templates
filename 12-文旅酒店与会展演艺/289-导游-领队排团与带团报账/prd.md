@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 12 文旅、酒店与会展演艺 | QloApps |
+| 12 文旅、酒店与会展演艺 | OSEM |
 
 **核心定制痛点**：团期日历、备用金领用、回团票据核销
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| QloApps | 开源酒店预订与客房管理（PHP） | https://github.com/Qloapps/QloApps |
+| OSEM | 开源会议管理系统（Ruby） | https://github.com/openSUSE/osem |
 
 
 ## 技术栈要求
 
-- 主体底座：QloApps —— PHP + Symfony 组件（PrestaShop 衍生）；MySQL；房型/库存/预订/前台
+- 主体底座：OSEM —— Ruby on Rails；MySQL/PostgreSQL；CFP 征稿/日程/票务
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Vendure |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Spree |
 
 **核心定制痛点**：经销商暗码追踪、异地扫码告警、罚单记录
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Vendure | 无头电商框架（Node/TS） | https://github.com/vendure-ecommerce/vendure |
+| Spree | Ruby 电商平台（API 优先） | https://github.com/spree/spree |
 | 扫码/核销组件（实现建议） | H5 调起摄像头扫码（html5-qrcode）或微信 JSSDK 扫码；核销记录防重 | https://github.com/mebjas/html5-qrcode |
 
 ## 技术栈要求
 
-- 主体底座：Vendure —— TypeScript + NestJS + GraphQL；PostgreSQL/MySQL；Angular 管理端
+- 主体底座：Spree —— Ruby on Rails；PostgreSQL/MySQL；REST/GraphQL/Storefront
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

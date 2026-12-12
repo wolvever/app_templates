@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | JeecgBoot |
+| 07 物流仓储与供应链 | Harbor |
 
 **核心定制痛点**：扫码上下班、按件/按时计薪、劳务公司对账
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| JeecgBoot | 低代码企业后台（在线表单/报表、代码生成器） | https://github.com/jeecgboot/JeecgBoot |
+| Harbor | 开源制品/镜像仓库（Go） | https://github.com/goharbor/harbor |
 
 
 ## 技术栈要求
 
-- 主体底座：JeecgBoot —— 后端 Java 8/17 + Spring Boot + MyBatis-Plus；前端 Vue 3 + Ant Design Vue；数据库 MySQL；缓存 Redis
+- 主体底座：Harbor —— Go + React + PostgreSQL + Redis；镜像/Helm 仓库/扫描/RBAC
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

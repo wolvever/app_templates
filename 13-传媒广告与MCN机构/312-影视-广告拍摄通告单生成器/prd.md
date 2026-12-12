@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | Guns |
+| 13 传媒、广告与 MCN 机构 | go-admin |
 
 **核心定制痛点**：录入场次/演员/服装/道具/天气，自动生成通告单
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Guns | Java 快速开发平台（后台脚手架） | https://github.com/stylefeng/Guns |
+| go-admin | Golang 后台管理脚手架 | https://github.com/go-admin-team/go-admin |
 | PDF/单据生成（实现建议） | 服务端模板渲染 PDF：Puppeteer（Node）/ OpenHTMLtoPDF（Java） | — |
 
 ## 技术栈要求
 
-- 主体底座：Guns —— Spring Boot + Vue + Element UI；MySQL；内置代码生成
+- 主体底座：go-admin —— Go + Gin + GORM；前端 Vue2/3 + Element；MySQL；Casbin 权限
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

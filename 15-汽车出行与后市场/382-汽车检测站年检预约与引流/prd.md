@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 15 汽车、出行与后市场 | ABP Framework |
+| 15 汽车、出行与后市场 | Budibase |
 
 **核心定制痛点**：分时段预约免排队、环保/安检复检提醒
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| ABP Framework | .NET 企业级应用框架 | https://github.com/abpframework/abp |
+| Budibase | 内部工具低代码平台 | https://github.com/Budibase/budibase |
 
 
 ## 技术栈要求
 
-- 主体底座：ABP Framework —— C# + ASP.NET Core + EF Core；前端 Angular/Blazor/Vue 可选；SQL Server/PostgreSQL/MySQL
+- 主体底座：Budibase —— Node.js + Svelte；内置 CouchDB，支持外部 SQL 数据源
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

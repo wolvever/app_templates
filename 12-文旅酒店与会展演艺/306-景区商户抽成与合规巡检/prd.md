@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 12 文旅、酒店与会展演艺 | Zabbix |
+| 12 文旅、酒店与会展演艺 | Icinga |
 
 **核心定制痛点**：园内小吃/文创摊位卫生打分、月度营业额核对
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Zabbix | 企业级开源监控（C/PHP） | https://github.com/zabbix/zabbix |
+| Icinga | 开源基础设施监控（C++） | https://github.com/Icinga/icinga2 |
 
 
 ## 技术栈要求
 
-- 主体底座：Zabbix —— C 服务端 + PHP 前端；MySQL/PostgreSQL；Agent/SNMP/模板/告警
+- 主体底座：Icinga —— C++ 核心 + IDO 到 MySQL/PostgreSQL；分布式/规则化告警
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

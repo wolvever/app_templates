@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | Fleetbase |
+| 07 物流仓储与供应链 | OpenBoxes |
 
 **核心定制痛点**：轮胎/刹车/灭火器拍照打卡、隐患拦截
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Fleetbase | 开源物流/车队操作系统（PHP+Node） | https://github.com/fleetbase/fleetbase |
+| OpenBoxes | 开源仓储库存管理（Java/Grails） | https://github.com/openboxes/openboxes |
 | 移动 H5 端（实现建议） | 移动优先 H5（Vue/React），微信内可用；复用同一后端 API | — |
 
 ## 技术栈要求
 
-- 主体底座：Fleetbase —— PHP + Laravel API + Ember 前端 + Node 实时；MySQL + Redis + OSRM 路线
+- 主体底座：OpenBoxes —— Java + Grails + React；MySQL；入库/出库/调拨/盘点/补货
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

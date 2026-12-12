@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | Admidio |
+| 02 K12 与职业/素质教育 | Gin-Vue-Admin |
 
 **核心定制痛点**：年级限制、走班教室冲突、家长端 H5 抢课
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Admidio | 社团/组织会员管理（PHP） | https://github.com/Admidio/admidio |
+| Gin-Vue-Admin | Golang 全栈后台脚手架 | https://github.com/flipped-aurora/gin-vue-admin |
 
 
 ## 技术栈要求
 
-- 主体底座：Admidio —— PHP + MySQL；成员/角色/活动/名单/消息
+- 主体底座：Gin-Vue-Admin —— Go + Gin + GORM + Vue3 + Element Plus；MySQL + Redis；JWT + Casbin
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | Galette |
+| 19 公益组织、协会与社团 | Tailchat |
 
 **核心定制痛点**：捐赠意向跟进、定制感谢信、年度税务抵扣证明
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Galette | 轻量协会会员管理（PHP） | https://github.com/galette/galette |
+| Tailchat | 国产开源团队 IM（Node，插件化） | https://github.com/msgbyte/tailchat |
 
 
 ## 技术栈要求
 
-- 主体底座：Galette —— PHP + MySQL/PostgreSQL；会员/会费/卡片/邮件
+- 主体底座：Tailchat —— Node.js + React + MongoDB + Redis；频道/插件/机器人/音视频
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

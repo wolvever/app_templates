@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | Budibase |
+| 17 互联网、游戏与软件研发内部工具 | SonarQube |
 
 **核心定制痛点**：几百台安卓/iOS 测试机扫码借还、系统版本标注
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Budibase | 内部工具低代码平台 | https://github.com/Budibase/budibase |
+| SonarQube | 开源代码质量管理平台（Java） | https://github.com/SonarSource/sonarqube |
 
 
 ## 技术栈要求
 
-- 主体底座：Budibase —— Node.js + Svelte；内置 CouchDB，支持外部 SQL 数据源
+- 主体底座：SonarQube —— Java + Elasticsearch + 多语言扫描器；PostgreSQL；质量阈/安全热点/报告
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

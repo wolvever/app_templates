@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | SLiMS |
+| 02 K12 与职业/素质教育 | GreaterWMS |
 
 **核心定制痛点**：扫码借阅、阅读打卡积分、班级排行榜
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| SLiMS | 开源图书馆系统（PHP，东南亚主流） | https://github.com/slims/slims9_bulian |
+| GreaterWMS | 国产开源仓储管理系统（Python+Vue） | https://github.com/GreaterWMS/GreaterWMS |
 
 
 ## 技术栈要求
 
-- 主体底座：SLiMS —— PHP + MySQL/MariaDB；编目/流通/会员/OPAC
+- 主体底座：GreaterWMS —— Python + Django + Vue + Quasar；MySQL；多仓/库位/收发存/PDA 扫码
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

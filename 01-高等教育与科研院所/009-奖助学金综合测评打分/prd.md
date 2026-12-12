@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | LimeSurvey |
+| 01 高等教育与科研院所 | HeyForm |
 
 **核心定制痛点**：各学院德育/智育/竞赛加分细则每年微调
 
@@ -23,12 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| LimeSurvey | 老牌开源问卷调查（PHP） | https://github.com/LimeSurvey/LimeSurvey |
+| HeyForm | 开源表单平台（Node，Typeform 替代） | https://github.com/heyform/heyform |
 
 
 ## 技术栈要求
 
-- 主体底座：LimeSurvey —— PHP + MySQL/PostgreSQL；题型丰富/逻辑跳转/配额/导出 SPSS
+- 主体底座：HeyForm —— Node.js + React + MongoDB + Redis；拖拽建表/逻辑/集成/分析
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

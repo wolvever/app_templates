@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | NocoBase |
+| 03 医疗卫生与大健康 | Huginn |
 
 **核心定制痛点**：冰箱温度每日录入/报警处理记录、药监迎检
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| Huginn | 开源个人自动化代理（Ruby） | https://github.com/huginn/huginn |
 | 定制模块（实现建议） | 按业务规则定制的功能模块，字段与流程可配置 | — |
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：Huginn —— Ruby on Rails + MySQL/PostgreSQL；网页监控/事件流/通知/集成
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

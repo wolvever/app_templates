@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | listmonk |
+| 04 离散制造与工业生产 | Novu |
 
 **核心定制痛点**：交期/品质/价格加权打分、整改通知书生成
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| listmonk | 开源邮件/短信群发（Go） | https://github.com/knadh/listmonk |
+| Novu | 开源通知基础设施（Node） | https://github.com/novuhq/novu |
 
 
 ## 技术栈要求
 
-- 主体底座：listmonk —— Go + React；PostgreSQL；名单/模板/活动/统计
+- 主体底座：Novu —— Node.js + NestJS + React；MongoDB + Redis；邮件/短信/推送/站内信统一编排
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | Krayin |
+| 18 跨境贸易与外贸工厂 | Leaflet |
 
 **核心定制痛点**：客户指定第三方验货排期、验货问题整改留档
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Krayin | Laravel 开源 CRM（PHP） | https://github.com/krayin/laravel-crm |
+| Leaflet | 开源地图组件（配合高德/天地图底图） | https://github.com/Leaflet/Leaflet |
 
 
 ## 技术栈要求
 
-- 主体底座：Krayin —— PHP + Laravel + Vue；MySQL；线索/商机/报价/活动/邮件
+- 主体底座：Leaflet —— 纯前端 JavaScript；栅格/矢量图层
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

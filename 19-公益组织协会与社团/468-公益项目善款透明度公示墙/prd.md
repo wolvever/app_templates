@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | CiviCRM |
+| 19 公益组织、协会与社团 | Vikunja |
 
 **核心定制痛点**：每一笔捐赠与支出明细可查、自动生成项目进展
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| CiviCRM | 开源会员/捐赠/活动 CRM（PHP） | https://github.com/civicrm/civicrm-core |
+| Vikunja | 开源任务/待办管理（Go） | https://github.com/go-vikunja/vikunja |
 
 
 ## 技术栈要求
 
-- 主体底座：CiviCRM —— PHP + MySQL/MariaDB；可嵌入 WordPress/Drupal/Joomla；联系人/捐赠/邮件/活动
+- 主体底座：Vikunja —— Go API + Vue；MySQL/PostgreSQL/SQLite；看板/甘特/表格/CalDAV
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

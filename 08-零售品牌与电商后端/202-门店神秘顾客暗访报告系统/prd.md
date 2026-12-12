@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | CRMEB |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Saleor |
 
 **核心定制痛点**：第三方暗访问卷录入、录音上传、门店申诉流
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| CRMEB | 国产开源商城系统（PHP） | https://github.com/crmeb/CRMEB |
+| Saleor | GraphQL 电商引擎（Python） | https://github.com/saleor/saleor |
 
 
 ## 技术栈要求
 
-- 主体底座：CRMEB —— PHP + ThinkPHP + Vue；MySQL + Redis；公众号/小程序/H5/APP 多端商城
+- 主体底座：Saleor —— Python + Django + GraphQL + React 管理端；PostgreSQL + Redis
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

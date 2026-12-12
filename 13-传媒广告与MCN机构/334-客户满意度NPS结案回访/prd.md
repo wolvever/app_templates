@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | LimeSurvey |
+| 13 传媒、广告与 MCN 机构 | KoboToolbox |
 
 **核心定制痛点**：项目结束自动发匿名问卷、低分预警给合伙人
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| LimeSurvey | 老牌开源问卷调查（PHP） | https://github.com/LimeSurvey/LimeSurvey |
+| KoboToolbox | 开源调研数据采集平台（Python） | https://github.com/kobotoolbox/kpi |
 
 
 ## 技术栈要求
 
-- 主体底座：LimeSurvey —— PHP + MySQL/PostgreSQL；题型丰富/逻辑跳转/配额/导出 SPSS
+- 主体底座：KoboToolbox —— Python + Django + React；PostgreSQL + MongoDB；表单设计/离线采集/导出
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

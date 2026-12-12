@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | Akaunting |
+| 04 离散制造与工业生产 | Kill Bill |
 
 **核心定制痛点**：发料损耗率核算、外协厂进度填报、月结对账单
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Akaunting | 开源在线会计（PHP） | https://github.com/akaunting/akaunting |
+| Kill Bill | 开源订阅计费平台（Java） | https://github.com/killbill/killbill |
 
 
 ## 技术栈要求
 
-- 主体底座：Akaunting —— PHP + Laravel + Vue；MySQL；发票/账单/费用/报表/多公司
+- 主体底座：Kill Bill —— Java + Jetty + Guice；MySQL/PostgreSQL；目录/订阅/发票/支付插件
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | CRMEB |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | EverShop |
 
 **核心定制痛点**：兼职促销打卡、试吃耗材领用、日销上报
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| CRMEB | 国产开源商城系统（PHP） | https://github.com/crmeb/CRMEB |
+| EverShop | 开源商城（Node + React） | https://github.com/evershopcommerce/evershop |
 | 移动 H5 端（实现建议） | 移动优先 H5（Vue/React），微信内可用；复用同一后端 API | — |
 
 ## 技术栈要求
 
-- 主体底座：CRMEB —— PHP + ThinkPHP + Vue；MySQL + Redis；公众号/小程序/H5/APP 多端商城
+- 主体底座：EverShop —— Node.js + React + GraphQL；PostgreSQL；商品/订单/促销/支付
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

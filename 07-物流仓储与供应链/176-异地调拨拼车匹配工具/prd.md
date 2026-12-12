@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | OSPOS |
+| 07 物流仓储与供应链 | Yudao |
 
 **核心定制痛点**：多门店/多仓零散调拨需求自动凑整车
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| OSPOS | 开源收银 POS（PHP） | https://github.com/opensourcepos/opensourcepos |
+| Yudao | 企业级后台（单体）；微服务版见 yudao-cloud | https://github.com/YunaiV/ruoyi-vue-pro |
 | 规则/算法组件（实现建议） | 抽签、匹配、凑单等规则以可配置策略实现，过程留痕可复核 | — |
 
 ## 技术栈要求
 
-- 主体底座：OSPOS —— PHP + CodeIgniter + Bootstrap；MySQL；销售/库存/客户/报表/条码
+- 主体底座：Yudao —— 后端 Java 8/17 + Spring Boot（单体）或 Spring Cloud（yudao-cloud）；前端 Vue 3 + Element Plus；数据库 MySQL；缓存 Redis
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

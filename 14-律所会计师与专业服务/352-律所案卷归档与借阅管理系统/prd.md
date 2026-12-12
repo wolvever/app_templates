@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | SLiMS |
+| 14 律所、会计师与专业服务 | Koha |
 
 **核心定制痛点**：纸质卷宗编号、库房位置、调卷归还提醒
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| SLiMS | 开源图书馆系统（PHP，东南亚主流） | https://github.com/slims/slims9_bulian |
+| Koha | 国际主流开源图书馆管理系统（ILS） | https://github.com/Koha-Community/Koha |
 
 
 ## 技术栈要求
 
-- 主体底座：SLiMS —— PHP + MySQL/MariaDB；编目/流通/会员/OPAC
+- 主体底座：Koha —— Perl + MySQL/MariaDB + Zebra/Elasticsearch；MARC 编目/流通/OPAC
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

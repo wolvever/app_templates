@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | Fleetbase |
+| 07 物流仓储与供应链 | iDempiere |
 
 **核心定制痛点**：温度超标报警留痕、客户签收异常确认
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Fleetbase | 开源物流/车队操作系统（PHP+Node） | https://github.com/fleetbase/fleetbase |
+| iDempiere | 社区驱动开源 ERP（Java/OSGi） | https://github.com/idempiere/idempiere |
 
 
 ## 技术栈要求
 
-- 主体底座：Fleetbase —— PHP + Laravel API + Ember 前端 + Node 实时；MySQL + Redis + OSRM 路线
+- 主体底座：iDempiere —— Java + OSGi + ZK UI；PostgreSQL/Oracle；财务/仓储/生产/CRM
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

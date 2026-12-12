@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 12 文旅、酒店与会展演艺 | OSEM |
+| 12 文旅、酒店与会展演艺 | AFFiNE |
 
 **核心定制痛点**：婚宴/会议档期冲突检测、餐饮/工程/AV 协同单
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| OSEM | 开源会议管理系统（Ruby） | https://github.com/openSUSE/osem |
+| AFFiNE | 开源 Notion/Miro 替代（TS） | https://github.com/toeverything/AFFiNE |
 
 
 ## 技术栈要求
 
-- 主体底座：OSEM —— Ruby on Rails；MySQL/PostgreSQL；CFP 征稿/日程/票务
+- 主体底座：AFFiNE —— TypeScript + React + Rust 服务端可选；文档/白板/数据库一体
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

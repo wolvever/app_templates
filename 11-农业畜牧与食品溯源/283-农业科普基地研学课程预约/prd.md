@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | Chamilo |
+| 11 农业、畜牧与食品溯源 | Oppia |
 
 **核心定制痛点**：学校团体排期、导师分配、物资准备单
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Chamilo | 开源 LMS（PHP，轻量易用） | https://github.com/chamilo/chamilo-lms |
+| Oppia | 互动式在线学习平台（Google 开源） | https://github.com/oppia/oppia |
 
 
 ## 技术栈要求
 
-- 主体底座：Chamilo —— PHP 8 + MySQL/MariaDB；课程/测验/证书/班级管理
+- 主体底座：Oppia —— Python + Angular；互动探索课程/反馈/翻译
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

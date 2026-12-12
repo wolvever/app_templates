@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | Akaunting |
+| 13 传媒、广告与 MCN 机构 | Kill Bill |
 
 **核心定制痛点**：阶梯分成比例、代扣成本、自动生成月度对账单
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Akaunting | 开源在线会计（PHP） | https://github.com/akaunting/akaunting |
+| Kill Bill | 开源订阅计费平台（Java） | https://github.com/killbill/killbill |
 | 公式/报价引擎（实现建议） | 规则与公式后台可配置（建议表达式引擎如 Aviator/expr），结果留痕可复核 | — |
 
 ## 技术栈要求
 
-- 主体底座：Akaunting —— PHP + Laravel + Vue；MySQL；发票/账单/费用/报表/多公司
+- 主体底座：Kill Bill —— Java + Jetty + Guice；MySQL/PostgreSQL；目录/订阅/发票/支付插件
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

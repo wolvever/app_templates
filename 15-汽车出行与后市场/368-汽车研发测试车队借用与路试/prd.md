@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 15 汽车、出行与后市场 | lamp-cloud |
+| 15 汽车、出行与后市场 | GitLab |
 
 **核心定制痛点**：工程样车借还、路试故障录入、临时牌照到期预警
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| lamp-cloud | Spring Cloud 中后台脚手架 | https://github.com/zuihou/lamp-cloud |
+| GitLab | 开源一体化 DevOps 平台（Ruby） | https://github.com/gitlabhq/gitlabhq |
 
 
 ## 技术栈要求
 
-- 主体底座：lamp-cloud —— Spring Cloud + Vue3；MySQL + Redis；SaaS 多租户
+- 主体底座：GitLab —— Ruby on Rails + Vue；PostgreSQL + Redis + Gitaly；仓库/CI/议题/制品
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

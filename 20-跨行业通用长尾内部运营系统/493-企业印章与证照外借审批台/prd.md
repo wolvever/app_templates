@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 20 跨行业通用“长尾内部运营”系统 | Flowable |
+| 20 跨行业通用“长尾内部运营”系统 | jBPM |
 
 **核心定制痛点**：营业执照原件/公章外带申请、归还倒计时
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Flowable | BPMN 2.0 工作流引擎（多级审批） | https://github.com/flowable/flowable-engine |
+| jBPM | Java 业务流程套件（BPMN） | https://github.com/kiegroup/jbpm |
 
 
 ## 技术栈要求
 
-- 主体底座：Flowable —— Java 11+；可嵌入 Spring Boot 或独立部署；数据库 MySQL/PostgreSQL
+- 主体底座：jBPM —— Java + BPMN2 + Spring 集成；流程/案例/任务服务
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Medusa |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | FastGPT |
 
 **核心定制痛点**：新品参数/售后政策快速检索、AI 辅助生成回复
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Medusa | 开源电商引擎（Node） | https://github.com/medusajs/medusa |
+| FastGPT | 国产开源 AI 知识库问答平台（TS） | https://github.com/labring/FastGPT |
 
 
 ## 技术栈要求
 
-- 主体底座：Medusa —— Node.js + TypeScript + React 管理端；PostgreSQL + Redis；模块化商务
+- 主体底座：FastGPT —— TypeScript + Next.js + MongoDB + PostgreSQL 向量；流程编排/多模型/RAG
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

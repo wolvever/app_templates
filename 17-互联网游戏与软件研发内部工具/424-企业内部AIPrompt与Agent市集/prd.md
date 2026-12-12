@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | Budibase |
+| 17 互联网、游戏与软件研发内部工具 | Langflow |
 
 **核心定制痛点**：各部门沉淀好用的提示词与工作流、内部共享
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Budibase | 内部工具低代码平台 | https://github.com/Budibase/budibase |
+| Langflow | 可视化 LLM 流程编排（Python） | https://github.com/langflow-ai/langflow |
 | 门户/展示站点（实现建议） | 以 Next.js/Strapi 实现公开门户：栏目管理、检索、SEO 与移动端自适应 | — |
 
 ## 技术栈要求
 
-- 主体底座：Budibase —— Node.js + Svelte；内置 CouchDB，支持外部 SQL 数据源
+- 主体底座：Langflow —— Python + FastAPI + React；LangChain 生态；拖拽编排/组件市场
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

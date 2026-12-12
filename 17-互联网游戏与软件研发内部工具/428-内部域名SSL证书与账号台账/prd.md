@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | Appsmith |
+| 17 互联网、游戏与软件研发内部工具 | Cube |
 
 **核心定制痛点**：几百个域名/第三方 API Key 到期自动提醒续费
 
@@ -12,24 +12,23 @@
 
 - **几百个域名/第三方 API Key 到期自动提醒续费**：阈值与规则可配置，到期或超标自动推送站内/短信/企业微信通知，支持升级机制
 
-### 通用管理功能（企业管理后台基线）
+### 通用管理功能（数据看板与大屏基线）
 
-- 角色权限（RBAC）与菜单级、按钮级权限控制
-- 操作日志与登录日志，关键动作可追溯
-- Excel 批量导入导出，导入前校验并生成错误报告
-- 列表多条件筛选、列显示配置与排序记忆
-- 系统参数与数据字典后台可配置
+- 数据源连接与定时刷新，支持多数据源汇总
+- 图表拖拽配置与布局自定义
+- 指标下钻与图表联动筛选
+- 看板分享链接与查看权限控制
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| Cube | 语义层/指标 API（Node） | https://github.com/cube-js/cube |
 
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：Cube —— Node.js + 缓存预聚合；REST/GraphQL/SQL API 统一指标口径
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -45,34 +44,33 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/admin.md](../../docs/design/admin.md)（企业管理后台）。
+完整基线见 [docs/design/dashboard.md](../../docs/design/dashboard.md)（数据看板与大屏）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "内部域名、SSL 证书与账号台账 · 企业管理后台"
+name: "内部域名、SSL 证书与账号台账 · 数据看板与大屏"
 colors:
-  primary: "#4F46E5"
-  on-primary: "#FFFFFF"
-  primary-light: "#EAE9FC"
-  primary-dark: "#433CC3"
-  background: "#F5F6F8"
-  surface: "#FFFFFF"
-  on-surface: "#1F2329"
-  on-surface-variant: "#646A73"
-  outline: "#DEE0E3"
-  error: "#D83931"
-  success: "#2EA121"
+  background: "#0A0F1E"
+  surface: "#131A2E"
+  surface-high: "#1B2440"
+  on-surface: "#DCE3F5"
+  on-surface-variant: "#8C97B8"
+  primary: "#8D87EE"
+  primary-source: "#4F46E5"
+  outline: "#2A3350"
+  error: "#F2B8B5"
+  success: "#7BD88F"
 typography:
-  headline-lg:
+  kpi-number:
+    fontFamily: "JetBrains Mono, SFMono-Regular, Consolas, monospace"
+    fontSize: 36px
+    fontWeight: 700
+    lineHeight: 1.1
+  headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 20px
     fontWeight: 600
-    lineHeight: 1.4
-  headline-md:
-    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 16px
-    fontWeight: 600
-    lineHeight: 1.5
+    lineHeight: 1.3
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 14px
@@ -80,7 +78,7 @@ typography:
     lineHeight: 1.6
   label-sm:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 12px
+    fontSize: 13px
     fontWeight: 400
     lineHeight: 1.4
 rounded:
@@ -105,28 +103,24 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  button-primary:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
-    rounded: "{rounded.md}"
-    height: 32px
-    padding: 0 16px
-  button-primary-hover:
-    backgroundColor: "{colors.primary-dark}"
-  data-table-row:
+  kpi-card:
     backgroundColor: "{colors.surface}"
     textColor: "{colors.on-surface}"
-    height: 40px
-  data-table-row-hover:
-    backgroundColor: "{colors.primary-light}"
+    rounded: "{rounded.md}"
+    padding: "{spacing.card-padding}"
+  alert-banner:
+    backgroundColor: "{colors.surface-high}"
+    textColor: "{colors.error}"
+    rounded: "{rounded.md}"
+    padding: 12px
 ```
 
 ### 设计要点
 
-- 表格是核心载体：默认行高 40px，可切换 32px 紧凑模式；长文本省略并提供悬浮全文
-- 页面遵循「查询区 — 表格区 — 分页区」结构；每屏仅一个实心 primary 主按钮
-- 表单按分组卡片组织，必填项前置，错误提示就地显示在字段下方
-- 侧边导航可折叠，面包屑定位当前位置；正文 14px 保证一屏信息密度
+- 深色背景降低长时间观看的视觉疲劳；关键指标数字不小于 36px 并使用等宽数字
+- 一屏一主题：每块面板只回答一个业务问题，避免图表堆砌
+- 异常状态用 error 色加图标双重编码，不只依赖颜色
+- 图表色板顺序固定，文本与背景对比度满足 WCAG AA
 
 ---
 

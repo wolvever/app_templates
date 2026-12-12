@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | Sentry |
+| 17 互联网、游戏与软件研发内部工具 | Lobe Chat |
 
 **核心定制痛点**：自动抓取竞品更新日志/定价变更、AI 生成周报
 
@@ -13,23 +13,23 @@
 - **自动抓取竞品更新日志/定价变更**：结构化台账管理，支持附件上传、关键字检索、批量导入导出与定期归档
 - **AI 生成周报**：按模板自动生成单据，支持批量打印、唯一编号与电子归档
 
-### 通用管理功能（数据看板与大屏基线）
+### 通用管理功能（内容门户基线）
 
-- 数据源连接与定时刷新，支持多数据源汇总
-- 图表拖拽配置与布局自定义
-- 指标下钻与图表联动筛选
-- 看板分享链接与查看权限控制
+- 内容后台可视化编辑（CMS），非技术人员可维护
+- 多栏目导航与全站搜索
+- SEO 基础：自定义标题/描述、sitemap、分享卡片
+- 访问统计与热门内容排行
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Sentry | 开源错误监控/应用性能（Python） | https://github.com/getsentry/sentry |
+| Lobe Chat | 开源 AI 会话框架（Next.js） | https://github.com/lobehub/lobe-chat |
 
 
 ## 技术栈要求
 
-- 主体底座：Sentry —— Python + Django + React；PostgreSQL + Kafka + Snuba；异常聚合/告警/性能追踪
+- 主体底座：Lobe Chat —— Next.js + TypeScript；PostgreSQL 可选；多模型/插件/知识库/TTS
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -46,38 +46,36 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/dashboard.md](../../docs/design/dashboard.md)（数据看板与大屏）。
+完整基线见 [docs/design/portal.md](../../docs/design/portal.md)（内容门户）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "竞品动态与发版日志追踪墙 · 数据看板与大屏"
+name: "竞品动态与发版日志追踪墙 · 内容门户"
 colors:
-  background: "#0A0F1E"
-  surface: "#131A2E"
-  surface-high: "#1B2440"
-  on-surface: "#DCE3F5"
-  on-surface-variant: "#8C97B8"
-  primary: "#8D87EE"
-  primary-source: "#4F46E5"
-  outline: "#2A3350"
-  error: "#F2B8B5"
-  success: "#7BD88F"
+  primary: "#4F46E5"
+  on-primary: "#FFFFFF"
+  primary-dark: "#433CC3"
+  background: "#FFFFFF"
+  surface: "#F7F7F8"
+  on-surface: "#1A1C1E"
+  on-surface-variant: "#5F6368"
+  outline: "#E0E0E0"
 typography:
-  kpi-number:
-    fontFamily: "JetBrains Mono, SFMono-Regular, Consolas, monospace"
-    fontSize: 36px
-    fontWeight: 700
-    lineHeight: 1.1
+  headline-lg:
+    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
+    fontSize: 28px
+    fontWeight: 600
+    lineHeight: 1.25
   headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 20px
     fontWeight: 600
-    lineHeight: 1.3
+    lineHeight: 1.35
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 14px
+    fontSize: 16px
     fontWeight: 400
-    lineHeight: 1.6
+    lineHeight: 1.7
   label-sm:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 13px
@@ -85,8 +83,8 @@ typography:
     lineHeight: 1.4
 rounded:
   sm: 4px
-  md: 6px
-  lg: 12px
+  md: 8px
+  lg: 16px
   full: 9999px
 spacing:
   unit: 8px
@@ -105,24 +103,24 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  kpi-card:
-    backgroundColor: "{colors.surface}"
+  nav-link:
     textColor: "{colors.on-surface}"
-    rounded: "{rounded.md}"
+    typography: "{typography.label-sm}"
+    padding: 8px 16px
+  nav-link-active:
+    textColor: "{colors.primary}"
+  card:
+    backgroundColor: "{colors.surface}"
+    rounded: "{rounded.lg}"
     padding: "{spacing.card-padding}"
-  alert-banner:
-    backgroundColor: "{colors.surface-high}"
-    textColor: "{colors.error}"
-    rounded: "{rounded.md}"
-    padding: 12px
 ```
 
 ### 设计要点
 
-- 深色背景降低长时间观看的视觉疲劳；关键指标数字不小于 36px 并使用等宽数字
-- 一屏一主题：每块面板只回答一个业务问题，避免图表堆砌
-- 异常状态用 error 色加图标双重编码，不只依赖颜色
-- 图表色板顺序固定，文本与背景对比度满足 WCAG AA
+- 内容为王：首屏突出核心信息与服务入口，一级导航不超过 7 项
+- 正文 16px、行高 1.7，长文阅读舒适；注意中文标点避头尾
+- 卡片式信息组织，卡片内边距不小于 24px，图片统一比例裁切
+- 移动优先的自适应布局，打印样式隐藏导航与装饰
 
 ---
 

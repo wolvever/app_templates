@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | WordPress |
+| 19 公益组织、协会与社团 | Ghost |
 
 **核心定制痛点**：会员上传书画/摄影作品、在线策展与点赞
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| WordPress | 全球最流行 CMS | https://github.com/WordPress/WordPress |
+| Ghost | 现代内容发布平台 | https://github.com/TryGhost/Ghost |
 | 门户/展示站点（实现建议） | 以 Next.js/Strapi 实现公开门户：栏目管理、检索、SEO 与移动端自适应 | — |
 
 ## 技术栈要求
 
-- 主体底座：WordPress —— PHP 8 + MySQL/MariaDB；主题与插件生态极大；REST API 可做无头
+- 主体底座：Ghost —— Node.js 18+ + Ember 管理端；MySQL/SQLite；会员订阅与邮件通讯内置
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

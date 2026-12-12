@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 06 建筑工程与地产物业 | Admidio |
+| 06 建筑工程与地产物业 | Infisical |
 
 **核心定制痛点**：履约评分、安全事故记录、招标前准入查询
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Admidio | 社团/组织会员管理（PHP） | https://github.com/Admidio/admidio |
+| Infisical | 开源密钥/配置管理（Node） | https://github.com/Infisical/infisical |
 
 
 ## 技术栈要求
 
-- 主体底座：Admidio —— PHP + MySQL；成员/角色/活动/名单/消息
+- 主体底座：Infisical —— Node.js + Next.js + MongoDB/PostgreSQL；密钥托管/轮换/审计
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

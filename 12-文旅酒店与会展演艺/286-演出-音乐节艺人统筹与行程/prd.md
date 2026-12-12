@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 12 文旅、酒店与会展演艺 | Guns |
+| 12 文旅、酒店与会展演艺 | Apache Isis |
 
 **核心定制痛点**：艺人航班/酒店/接送机/试音/后台需求（Rider）
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Guns | Java 快速开发平台（后台脚手架） | https://github.com/stylefeng/Guns |
+| Apache Isis | 领域驱动快速应用框架（Java） | https://github.com/apache/isis |
 
 
 ## 技术栈要求
 
-- 主体底座：Guns —— Spring Boot + Vue + Element UI；MySQL；内置代码生成
+- 主体底座：Apache Isis —— Java + Spring Boot + Wicket/Vaadin；领域对象即 UI/REST；JUnit 集成
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

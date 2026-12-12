@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | Budibase |
+| 17 互联网、游戏与软件研发内部工具 | Harbor |
 
 **核心定制痛点**：原画/3D 模型/动作交付审阅、按件核价与结算
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Budibase | 内部工具低代码平台 | https://github.com/Budibase/budibase |
+| Harbor | 开源制品/镜像仓库（Go） | https://github.com/goharbor/harbor |
 
 
 ## 技术栈要求
 
-- 主体底座：Budibase —— Node.js + Svelte；内置 CouchDB，支持外部 SQL 数据源
+- 主体底座：Harbor —— Go + React + PostgreSQL + Redis；镜像/Helm 仓库/扫描/RBAC
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

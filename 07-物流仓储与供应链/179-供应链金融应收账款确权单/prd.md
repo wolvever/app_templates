@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | Dolibarr |
+| 07 物流仓储与供应链 | Bigcapital |
 
 **核心定制痛点**：供应商上传发票/送货单、核心企业在线确权
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Dolibarr | 开源 ERP/CRM 一体（PHP） | https://github.com/Dolibarr/dolibarr |
+| Bigcapital | 开源在线会计（Node） | https://github.com/bigcapitalhq/bigcapital |
 
 
 ## 技术栈要求
 
-- 主体底座：Dolibarr —— PHP 8 + MySQL/MariaDB/PostgreSQL；CRM/发票/库存/项目/会计模块化
+- 主体底座：Bigcapital —— Node.js + React + Objection.js；MySQL；发票/账单/库存/报表
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

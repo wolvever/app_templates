@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | OhMyForm |
+| 02 K12 与职业/素质教育 | HeyForm |
 
 **核心定制痛点**：保险信息收集、大巴/房间分组、紧急联系人
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| OhMyForm | 开源表单收集（Typeform 替代） | https://github.com/ohmyform/ohmyform |
+| HeyForm | 开源表单平台（Node，Typeform 替代） | https://github.com/heyform/heyform |
 | 动态表单引擎（实现建议） | 字段可视化配置、校验规则、逻辑跳转；低代码底座自带时优先复用 | — |
 
 ## 技术栈要求
 
-- 主体底座：OhMyForm —— Node.js + NestJS + React；MongoDB；拖拽建表/嵌入/通知
+- 主体底座：HeyForm —— Node.js + React + MongoDB + Redis；拖拽建表/逻辑/集成/分析
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | Tendenci |
+| 19 公益组织、协会与社团 | CommCare |
 
 **核心定制痛点**：活动报名、现场签到签退、一键导出志愿证明
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Tendenci | 协会/校友会管理系统（Python） | https://github.com/tendenci/tendenci |
+| CommCare | 移动数据采集与个案管理（Python，公益/公卫） | https://github.com/dimagi/commcare-hq |
 | PDF/单据生成（实现建议） | 服务端模板渲染 PDF：Puppeteer（Node）/ OpenHTMLtoPDF（Java） | — |
 
 ## 技术栈要求
 
-- 主体底座：Tendenci —— Python + Django；PostgreSQL；会员/活动/账单/内容站一体
+- 主体底座：CommCare —— Python + Django + PostgreSQL + CouchDB；移动端表单采集/个案跟踪
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

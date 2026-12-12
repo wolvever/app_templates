@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | Yudao |
+| 09 金融、保险与投资机构 | Guns |
 
 **核心定制痛点**：从业人员直系亲属账户申报、敏感期交易拦截
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Yudao | 企业级后台（单体）；微服务版见 yudao-cloud | https://github.com/YunaiV/ruoyi-vue-pro |
+| Guns | Java 快速开发平台（后台脚手架） | https://github.com/stylefeng/Guns |
 
 
 ## 技术栈要求
 
-- 主体底座：Yudao —— 后端 Java 8/17 + Spring Boot（单体）或 Spring Cloud（yudao-cloud）；前端 Vue 3 + Element Plus；数据库 MySQL；缓存 Redis
+- 主体底座：Guns —— Spring Boot + Vue + Element UI；MySQL；内置代码生成
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

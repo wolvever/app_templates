@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | QloApps |
+| 03 医疗卫生与大健康 | Indico |
 
 **核心定制痛点**：房间预订、月嫂排班、宝宝黄疸/体重曲线
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| QloApps | 开源酒店预订与客房管理（PHP） | https://github.com/Qloapps/QloApps |
+| Indico | CERN 开源会议/活动管理平台（Python） | https://github.com/indico/indico |
 
 
 ## 技术栈要求
 
-- 主体底座：QloApps —— PHP + Symfony 组件（PrestaShop 衍生）；MySQL；房型/库存/预订/前台
+- 主体底座：Indico —— Python + Flask + React；PostgreSQL + Redis；会议/议程/摘要评审/注册签到
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

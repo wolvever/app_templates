@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | RuoYi-Cloud |
+| 16 生物医药与临床 CRO | Directus |
 
 **核心定制痛点**：型检/临床/发补/取证全周期节点与资料归档
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| RuoYi-Cloud | 微服务版后台脚手架（Spring Cloud） | https://github.com/yangzongzhuan/RuoYi-Cloud |
+| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
 
 
 ## 技术栈要求
 
-- 主体底座：RuoYi-Cloud —— Spring Cloud + Spring Boot + Vue2 + Element UI；Nacos 注册配置；MySQL + Redis
+- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

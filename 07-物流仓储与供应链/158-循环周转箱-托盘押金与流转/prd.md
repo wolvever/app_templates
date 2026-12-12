@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | SuiteCRM |
+| 07 物流仓储与供应链 | Twenty |
 
 **核心定制痛点**：客户借出托盘计数、超期未还提醒与对账
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| SuiteCRM | 老牌开源 CRM（PHP） | https://github.com/salesagility/SuiteCRM |
+| Twenty | 现代开源 CRM（Node/TS） | https://github.com/twentyhq/twenty |
 
 
 ## 技术栈要求
 
-- 主体底座：SuiteCRM —— PHP 8 + SugarCRM 血统；MySQL/MariaDB；销售/营销/服务/工作流
+- 主体底座：Twenty —— TypeScript + NestJS + React；PostgreSQL；联系人/商机/任务/邮件同步
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

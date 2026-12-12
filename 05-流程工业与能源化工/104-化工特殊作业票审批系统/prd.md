@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 05 流程工业与能源化工 | Activiti |
+| 05 流程工业与能源化工 | jBPM |
 
 **核心定制痛点**：动火/受限空间/高处作业电子票、气体检测录入
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Activiti | 开源 BPMN 工作流引擎（Java） | https://github.com/Activiti/Activiti |
+| jBPM | Java 业务流程套件（BPMN） | https://github.com/kiegroup/jbpm |
 
 
 ## 技术栈要求
 
-- 主体底座：Activiti —— Java + Spring Boot 集成；MySQL/PostgreSQL；BPMN 2.0 建模与审批
+- 主体底座：jBPM —— Java + BPMN2 + Spring 集成；流程/案例/任务服务
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

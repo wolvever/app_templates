@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Shopizer |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Vendure |
 
 **核心定制痛点**：内部员工/种子用户盲测打分、风味雷达图汇总
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Shopizer | Java 开源商城 | https://github.com/shopizer-ecommerce/shopizer |
+| Vendure | 无头电商框架（Node/TS） | https://github.com/vendure-ecommerce/vendure |
 
 
 ## 技术栈要求
 
-- 主体底座：Shopizer —— Java + Spring Boot + Angular 前端；MySQL + Elasticsearch；多店/多语言
+- 主体底座：Vendure —— TypeScript + NestJS + GraphQL；PostgreSQL/MySQL；Angular 管理端
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

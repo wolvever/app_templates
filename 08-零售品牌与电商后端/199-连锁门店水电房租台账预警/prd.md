@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | likeshop |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Django Oscar |
 
 **核心定制痛点**：几百家门店租约到期、涨租提醒、押金管理
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| likeshop | 国产开源商城系统（PHP，Gitee） | https://gitee.com/likeshop/likeshop |
+| Django Oscar | Django 电商框架（Python） | https://github.com/django-oscar/django-oscar |
 
 
 ## 技术栈要求
 
-- 主体底座：likeshop —— PHP + ThinkPHP + Vue；MySQL；单商户/多商户/社区团购版本
+- 主体底座：Django Oscar —— Python + Django；PostgreSQL/MySQL；领域化可定制电商核心
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

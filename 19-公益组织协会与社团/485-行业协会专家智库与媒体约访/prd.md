@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | RuoYi-Vue-Plus |
+| 19 公益组织、协会与社团 | Vben Admin |
 
 **核心定制痛点**：专家擅长领域标签、媒体采访对接记录
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| RuoYi-Vue-Plus | RuoYi 增强版脚手架（dromara） | https://github.com/dromara/RuoYi-Vue-Plus |
+| Vben Admin | 前端管理台框架（需搭配后端 API） | https://github.com/vbenjs/vue-vben-admin |
 
 
 ## 技术栈要求
 
-- 主体底座：RuoYi-Vue-Plus —— Spring Boot + MyBatis-Plus + Vue3；MySQL + Redis；Sa-Token
+- 主体底座：Vben Admin —— Vue 3 + TypeScript + Vite + Ant Design Vue；对接任意后端 REST API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | Fleetbase |
+| 03 医疗卫生与大健康 | GraphHopper |
 
 **核心定制痛点**：处方流转煎药室、浸泡/煎煮/配送节点扫码
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Fleetbase | 开源物流/车队操作系统（PHP+Node） | https://github.com/fleetbase/fleetbase |
+| GraphHopper | 开源路线规划引擎（Java） | https://github.com/graphhopper/graphhopper |
 | 状态机组件（实现建议） | 单据状态机显式建模，流转动作可配置、可追溯 | — |
 
 ## 技术栈要求
 
-- 主体底座：Fleetbase —— PHP + Laravel API + Ember 前端 + Node 实时；MySQL + Redis + OSRM 路线
+- 主体底座：GraphHopper —— Java + OSM 数据；驾车/骑行/步行路径；矩阵/等时圈 API
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

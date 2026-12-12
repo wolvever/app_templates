@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 06 建筑工程与地产物业 | Easy!Appointments |
+| 06 建筑工程与地产物业 | PostHog |
 
 **核心定制痛点**：员工预约座位、核销乘车、线路优化分析
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Easy!Appointments | 开源预约排期系统（PHP） | https://github.com/alextselegidis/easyappointments |
+| PostHog | 开源产品分析平台（Python/Django） | https://github.com/PostHog/posthog |
 
 
 ## 技术栈要求
 
-- 主体底座：Easy!Appointments —— PHP + CodeIgniter；MySQL；服务/人员日历 + 客户自助预约 + 提醒
+- 主体底座：PostHog —— Python + Django + React + ClickHouse；事件埋点/漏斗/回放/实验
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

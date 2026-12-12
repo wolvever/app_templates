@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 12 文旅、酒店与会展演艺 | pretix |
+| 12 文旅、酒店与会展演艺 | eventyay |
 
 **核心定制痛点**：岗位分配、签到核销、志愿时长证书自动生成
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| pretix | 开源售票/报名系统（Python） | https://github.com/pretix/pretix |
+| eventyay | 开源活动票务与会议平台 | https://github.com/fossasia/eventyay |
 
 
 ## 技术栈要求
 
-- 主体底座：pretix —— Python + Django + Vue 组件；PostgreSQL + Redis；票种/配额/验票/发票
+- 主体底座：eventyay —— Python + Django；PostgreSQL；票务 + 议程 + 视频三合一
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

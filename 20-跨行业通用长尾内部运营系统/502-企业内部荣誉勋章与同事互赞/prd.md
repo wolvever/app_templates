@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 20 跨行业通用“长尾内部运营”系统 | Budibase |
+| 20 跨行业通用“长尾内部运营”系统 | html5-qrcode |
 
 **核心定制痛点**：价值观积分互赠、月底兑换公司周边或调休券
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Budibase | 内部工具低代码平台 | https://github.com/Budibase/budibase |
+| html5-qrcode | 浏览器扫码组件 | https://github.com/mebjas/html5-qrcode |
 
 
 ## 技术栈要求
 
-- 主体底座：Budibase —— Node.js + Svelte；内置 CouchDB，支持外部 SQL 数据源
+- 主体底座：html5-qrcode —— 纯前端 JavaScript，调用摄像头解析一维/二维码
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

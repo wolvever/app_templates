@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | Kimai |
+| 04 离散制造与工业生产 | GitLab |
 
 **核心定制痛点**：研发/工艺/生产跨部门拉通、问题关闭率统计
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Kimai | 开源工时记录与统计（PHP） | https://github.com/kimai/kimai |
+| GitLab | 开源一体化 DevOps 平台（Ruby） | https://github.com/gitlabhq/gitlabhq |
 
 
 ## 技术栈要求
 
-- 主体底座：Kimai —— PHP + Symfony + Vue；MySQL/MariaDB/SQLite；工时/项目/客户/导出/发票
+- 主体底座：GitLab —— Ruby on Rails + Vue；PostgreSQL + Redis + Gitaly；仓库/CI/议题/制品
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

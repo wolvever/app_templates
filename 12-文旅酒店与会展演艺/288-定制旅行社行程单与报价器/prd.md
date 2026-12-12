@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 12 文旅、酒店与会展演艺 | QloApps |
+| 12 文旅、酒店与会展演艺 | OpenTripPlanner |
 
 **核心定制痛点**：机酒/车导/门票组合报价、一键生成精美 H5 路书
 
@@ -13,23 +13,23 @@
 - **机酒/车导/门票组合报价**：计算规则与公式后台可配置，自动生成分项明细单据，结果可复核可导出
 - **一键生成精美 H5 路书**：按模板自动生成单据，支持批量打印、唯一编号与电子归档
 
-### 通用管理功能（预约与日历基线）
+### 通用管理功能（移动 H5 应用基线）
 
-- 资源/人员日历维护，支持节假日与例外日
-- 预约规则配置：时段、容量、提前量、黑名单
-- 预约审核、改期与取消策略可配置
-- 到场核销/签到，爽约自动记录
+- 微信/手机号验证码一键登录，可选绑定企业微信
+- 微信订阅消息/短信通知业务进度
+- 表单草稿本地暂存，弱网环境可离线填写后补传
+- 个人中心：我的提交、我的审批、我的预约
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| QloApps | 开源酒店预订与客房管理（PHP） | https://github.com/Qloapps/QloApps |
+| OpenTripPlanner | 多模式出行规划（Java） | https://github.com/opentripplanner/OpenTripPlanner |
 | 行程/路书生成（实现建议） | 按行程数据一键生成 H5/PDF 路书，模板可配置 | — |
 
 ## 技术栈要求
 
-- 主体底座：QloApps —— PHP + Symfony 组件（PrestaShop 衍生）；MySQL；房型/库存/预订/前台
+- 主体底座：OpenTripPlanner —— Java + GTFS/OSM；公交+骑行+步行联程规划 API
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
@@ -46,22 +46,21 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/booking.md](../../docs/design/booking.md)（预约与日历）。
+完整基线见 [docs/design/mobile.md](../../docs/design/mobile.md)（移动 H5 应用）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "定制旅行社行程单与报价器 · 预约与日历"
+name: "定制旅行社行程单与报价器 · 移动 H5 应用"
 colors:
   primary: "#C026D3"
   on-primary: "#FFFFFF"
   primary-light: "#F7E5FA"
-  background: "#F5F6F8"
+  background: "#F7F8FA"
   surface: "#FFFFFF"
-  on-surface: "#1F2329"
-  on-surface-variant: "#646A73"
-  outline: "#DEE0E3"
+  on-surface: "#191F28"
+  on-surface-variant: "#8590A0"
+  outline: "#E5E6EB"
   error: "#D83931"
-  success: "#2EA121"
 typography:
   headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
@@ -70,7 +69,7 @@ typography:
     lineHeight: 1.4
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 14px
+    fontSize: 15px
     fontWeight: 400
     lineHeight: 1.6
   label-sm:
@@ -78,6 +77,11 @@ typography:
     fontSize: 12px
     fontWeight: 400
     lineHeight: 1.4
+  button-md:
+    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
+    fontSize: 16px
+    fontWeight: 500
+    lineHeight: 1
 rounded:
   sm: 4px
   md: 6px
@@ -100,26 +104,25 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  slot-cell:
-    backgroundColor: "{colors.primary-light}"
-    textColor: "{colors.primary}"
-    rounded: "{rounded.sm}"
-    height: 48px
-  slot-cell-disabled:
-    backgroundColor: "{colors.background}"
-    textColor: "{colors.on-surface-variant}"
-  status-chip:
+  button-primary:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.on-primary}"
+    typography: "{typography.button-md}"
     rounded: "{rounded.full}"
-    padding: 2px 12px
-    typography: "{typography.label-sm}"
+    height: 44px
+  list-card:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.on-surface}"
+    rounded: "{rounded.lg}"
+    padding: "{spacing.card-padding}"
 ```
 
 ### 设计要点
 
-- 日历是首屏主角：空闲/占用/冲突三态用色块加文字双重编码
-- 不可约时段置灰并说明原因（已满/维护/黑名单）
-- 预约流程不超过 3 步：选时段、填信息、得凭证
-- 时区、重复规则与改期政策在确认页清晰展示
+- 单手操作：主按钮固定在底部安全区上方，触控目标不小于 44px
+- 一页一事：每屏只完成一个任务，减少跳转与滚动
+- 扫码/打卡等高频操作给出震动或动效即时反馈
+- 弱网场景：骨架屏加载、表单本地暂存、失败可重试
 
 ---
 

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 15 汽车、出行与后市场 | CiviCRM |
+| 15 汽车、出行与后市场 | Appsmith |
 
 **核心定制痛点**：定制套餐、技师提成核算、到期唤醒
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| CiviCRM | 开源会员/捐赠/活动 CRM（PHP） | https://github.com/civicrm/civicrm-core |
+| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
 
 
 ## 技术栈要求
 
-- 主体底座：CiviCRM —— PHP + MySQL/MariaDB；可嵌入 WordPress/Drupal/Joomla；联系人/捐赠/邮件/活动
+- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

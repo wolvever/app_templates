@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 15 汽车、出行与后市场 | Focalboard |
+| 15 汽车、出行与后市场 | ODK Central |
 
 **核心定制痛点**：测试员/安全员排班、采集路线覆盖率看板
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Focalboard | 开源看板/表格项目管理（Go） | https://github.com/mattermost/focalboard |
+| ODK Central | 开源数据采集服务端（Node） | https://github.com/getodk/central |
 | 地图组件（实现建议） | 高德/腾讯地图 JS API 或 Leaflet + 天地图；Key 后台可配置 | https://github.com/Leaflet/Leaflet |
 
 ## 技术栈要求
 
-- 主体底座：Focalboard —— Go 服务端 + React；SQLite/PostgreSQL/MySQL；看板/表格/画廊视图
+- 主体底座：ODK Central —— Node.js + PostgreSQL；ODK XLSForm 表单/移动端采集/提交管理
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

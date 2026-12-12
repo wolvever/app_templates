@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | nopCommerce |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | EverShop |
 
 **核心定制痛点**：详情页/直播话术上传、AI 标注极限词与修改建议
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| nopCommerce | .NET 开源商城 | https://github.com/nopSolutions/nopCommerce |
+| EverShop | 开源商城（Node + React） | https://github.com/evershopcommerce/evershop |
 
 
 ## 技术栈要求
 
-- 主体底座：nopCommerce —— C# + ASP.NET Core + EF Core；SQL Server；插件体系
+- 主体底座：EverShop —— Node.js + React + GraphQL；PostgreSQL；商品/订单/促销/支付
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

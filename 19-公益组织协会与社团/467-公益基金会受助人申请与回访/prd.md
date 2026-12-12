@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | CiviCRM |
+| 19 公益组织、协会与社团 | OpenCollective |
 
 **核心定制痛点**：困难证明审核、善款拨付记录、定期回访照片
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| CiviCRM | 开源会员/捐赠/活动 CRM（PHP） | https://github.com/civicrm/civicrm-core |
+| OpenCollective | 开源团体筹款与透明账本（Node） | https://github.com/opencollective/opencollective |
 | 移动 H5 端（实现建议） | 移动优先 H5（Vue/React），微信内可用；复用同一后端 API | — |
 
 ## 技术栈要求
 
-- 主体底座：CiviCRM —— PHP + MySQL/MariaDB；可嵌入 WordPress/Drupal/Joomla；联系人/捐赠/邮件/活动
+- 主体底座：OpenCollective —— Node.js + Next.js + GraphQL + PostgreSQL；收款/报销/预算公开
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

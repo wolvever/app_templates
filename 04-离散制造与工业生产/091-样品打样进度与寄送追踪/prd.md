@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | SuiteCRM |
+| 04 离散制造与工业生产 | Senaite |
 
 **核心定制痛点**：业务下单、工程打样、快递单号回传与客户反馈
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| SuiteCRM | 老牌开源 CRM（PHP） | https://github.com/salesagility/SuiteCRM |
+| Senaite | 开源 LIMS 实验室信息管理（Python） | https://github.com/senaite/senaite.core |
 
 
 ## 技术栈要求
 
-- 主体底座：SuiteCRM —— PHP 8 + SugarCRM 血统；MySQL/MariaDB；销售/营销/服务/工作流
+- 主体底座：Senaite —— Python + Plone/Zope；PostgreSQL 可选；样品流转/分析/报告/质控
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

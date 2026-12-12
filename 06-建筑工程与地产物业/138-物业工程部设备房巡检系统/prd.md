@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 06 建筑工程与地产物业 | Zabbix |
+| 06 建筑工程与地产物业 | Checkmk |
 
 **核心定制痛点**：配电房/水泵房/电梯机房二维码巡检与抄表
 
@@ -23,12 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Zabbix | 企业级开源监控（C/PHP） | https://github.com/zabbix/zabbix |
+| Checkmk | 开源基础设施与应用监控（Python/C++） | https://github.com/Checkmk/checkmk |
 | 移动 H5 端（实现建议） | 移动优先 H5（Vue/React），微信内可用；复用同一后端 API | — |
 
 ## 技术栈要求
 
-- 主体底座：Zabbix —— C 服务端 + PHP 前端；MySQL/PostgreSQL；Agent/SNMP/模板/告警
+- 主体底座：Checkmk —— Python/C++ 核心 + 自动发现；2000+ 插件；告警/报表
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

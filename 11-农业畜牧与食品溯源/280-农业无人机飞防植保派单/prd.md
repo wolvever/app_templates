@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | Gin-Vue-Admin |
+| 11 农业、畜牧与食品溯源 | go-admin |
 
 **核心定制痛点**：飞手接单、地块面积核对、药剂配比记录
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Gin-Vue-Admin | Golang 全栈后台脚手架 | https://github.com/flipped-aurora/gin-vue-admin |
+| go-admin | Golang 后台管理脚手架 | https://github.com/go-admin-team/go-admin |
 | 移动 H5 端（实现建议） | 移动优先 H5（Vue/React），微信内可用；复用同一后端 API | — |
 
 ## 技术栈要求
 
-- 主体底座：Gin-Vue-Admin —— Go + Gin + GORM + Vue3 + Element Plus；MySQL + Redis；JWT + Casbin
+- 主体底座：go-admin —— Go + Gin + GORM；前端 Vue2/3 + Element；MySQL；Casbin 权限
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

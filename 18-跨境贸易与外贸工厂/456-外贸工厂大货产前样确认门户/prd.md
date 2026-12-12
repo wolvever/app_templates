@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | WordPress |
+| 18 跨境贸易与外贸工厂 | dotCMS |
 
 **核心定制痛点**：在线发产前样高清图/细节视频给海外买家签字
 
@@ -23,12 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| WordPress | 全球最流行 CMS | https://github.com/WordPress/WordPress |
+| dotCMS | 企业级混合 CMS（Java） | https://github.com/dotCMS/core |
 | 门户/展示站点（实现建议） | 以 Next.js/Strapi 实现公开门户：栏目管理、检索、SEO 与移动端自适应 | — |
 
 ## 技术栈要求
 
-- 主体底座：WordPress —— PHP 8 + MySQL/MariaDB；主题与插件生态极大；REST API 可做无头
+- 主体底座：dotCMS —— Java + Elasticsearch + Angular；MySQL/PostgreSQL/Oracle；内容/布局/多站点
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

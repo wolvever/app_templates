@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 05 流程工业与能源化工 | NetBox |
+| 05 流程工业与能源化工 | NocoDB |
 
 **核心定制痛点**：现货库存与期货头寸匹配、盈亏测算
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NetBox | 网络与基础设施资源台账（Python） | https://github.com/netbox-community/netbox |
+| NocoDB | 开源多维表格（Node，Airtable 替代） | https://github.com/nocodb/nocodb |
 
 
 ## 技术栈要求
 
-- 主体底座：NetBox —— Python + Django；PostgreSQL + Redis；IPAM/DCIM/电路/虚拟化
+- 主体底座：NocoDB —— Node.js + Vue3；MySQL/PostgreSQL/SQLite；表格/看板/画廊/表单视图 + API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

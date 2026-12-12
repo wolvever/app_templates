@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | Chamilo |
+| 02 K12 与职业/素质教育 | FileBrowser |
 
 **核心定制痛点**：人社局打卡要求、学员资料齐套性检查
 
@@ -13,23 +13,23 @@
 - **人社局打卡要求**：移动端扫码或拍照完成操作，自动记录时间、操作人，可选 GPS 定位留证
 - **学员资料齐套性检查**：自动校验或核对，差异项高亮提示，支持人工确认与例外审批
 
-### 通用管理功能（表单与测评基线）
+### 通用管理功能（移动 H5 应用基线）
 
-- 表单字段拖拽配置，支持逻辑跳转与必填校验
-- 答卷/评分自动汇总统计与导出
-- 匿名/实名可配置，防重复提交
-- 微信/链接/二维码多渠道分发
+- 微信/手机号验证码一键登录，可选绑定企业微信
+- 微信订阅消息/短信通知业务进度
+- 表单草稿本地暂存，弱网环境可离线填写后补传
+- 个人中心：我的提交、我的审批、我的预约
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Chamilo | 开源 LMS（PHP，轻量易用） | https://github.com/chamilo/chamilo-lms |
+| FileBrowser | 开源 Web 文件管理器（Go） | https://github.com/filebrowser/filebrowser |
 
 
 ## 技术栈要求
 
-- 主体底座：Chamilo —— PHP 8 + MySQL/MariaDB；课程/测验/证书/班级管理
+- 主体底座：FileBrowser —— Go 单二进制 + Vue；用户/权限/分享/搜索/命令钩子
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
@@ -46,20 +46,20 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/form.md](../../docs/design/form.md)（表单与测评）。
+完整基线见 [docs/design/mobile.md](../../docs/design/mobile.md)（移动 H5 应用）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "职业培训补贴申领台账 · 表单与测评"
+name: "职业培训补贴申领台账 · 移动 H5 应用"
 colors:
   primary: "#0D9488"
   on-primary: "#FFFFFF"
   primary-light: "#E2F2F1"
-  background: "#F5F6F8"
+  background: "#F7F8FA"
   surface: "#FFFFFF"
-  on-surface: "#1F2329"
-  on-surface-variant: "#646A73"
-  outline: "#DEE0E3"
+  on-surface: "#191F28"
+  on-surface-variant: "#8590A0"
+  outline: "#E5E6EB"
   error: "#D83931"
 typography:
   headline-md:
@@ -69,7 +69,7 @@ typography:
     lineHeight: 1.4
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 14px
+    fontSize: 15px
     fontWeight: 400
     lineHeight: 1.6
   label-sm:
@@ -77,6 +77,11 @@ typography:
     fontSize: 12px
     fontWeight: 400
     lineHeight: 1.4
+  button-md:
+    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
+    fontSize: 16px
+    fontWeight: 500
+    lineHeight: 1
 rounded:
   sm: 4px
   md: 6px
@@ -99,29 +104,25 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  input-field:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.on-surface}"
-    rounded: "{rounded.md}"
-    height: 40px
-    padding: 0 12px
-  input-field-focus:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.on-surface}"
-  button-submit:
+  button-primary:
     backgroundColor: "{colors.primary}"
     textColor: "{colors.on-primary}"
-    rounded: "{rounded.md}"
-    height: 40px
-    padding: 0 24px
+    typography: "{typography.button-md}"
+    rounded: "{rounded.full}"
+    height: 44px
+  list-card:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.on-surface}"
+    rounded: "{rounded.lg}"
+    padding: "{spacing.card-padding}"
 ```
 
 ### 设计要点
 
-- 问题分组呈现并显示进度，长表单支持断点续填
-- 输入框高度不小于 40px，标签置顶，错误就地提示
-- 评分/量表控件触控友好，选项不小于 44px
-- 提交前给摘要确认页，提交后给明确凭证（编号/二维码）
+- 单手操作：主按钮固定在底部安全区上方，触控目标不小于 44px
+- 一页一事：每屏只完成一个任务，减少跳转与滚动
+- 扫码/打卡等高频操作给出震动或动效即时反馈
+- 弱网场景：骨架屏加载、表单本地暂存、失败可重试
 
 ---
 

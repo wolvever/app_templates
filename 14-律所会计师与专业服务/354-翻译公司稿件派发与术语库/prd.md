@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | MediaWiki |
+| 14 律所、会计师与专业服务 | Weblate |
 
 **核心定制痛点**：客户专属术语表、译员接单与字数结算
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| MediaWiki | 维基百科同款 Wiki 引擎 | https://github.com/wikimedia/mediawiki |
+| Weblate | 开源本地化翻译平台（Python） | https://github.com/WeblateOrg/weblate |
 
 
 ## 技术栈要求
 
-- 主体底座：MediaWiki —— PHP 8 + MySQL/MariaDB；模板/分类/版本体系成熟；扩展丰富
+- 主体底座：Weblate —— Python + Django + PostgreSQL；Git 集成/翻译记忆/众包审校
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

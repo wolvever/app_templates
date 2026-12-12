@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | Kanboard |
+| 04 离散制造与工业生产 | Focalboard |
 
 **核心定制痛点**：电视端按工单自动切换图文/视频作业指导书
 
@@ -23,12 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Kanboard | 极简看板（PHP） | https://github.com/kanboard/kanboard |
+| Focalboard | 开源看板/表格项目管理（Go） | https://github.com/mattermost/focalboard |
 | 定制模块（实现建议） | 按业务规则定制的功能模块，字段与流程可配置 | — |
 
 ## 技术栈要求
 
-- 主体底座：Kanboard —— PHP + SQLite/MySQL/PostgreSQL；看板/泳道/自动化动作
+- 主体底座：Focalboard —— Go 服务端 + React；SQLite/PostgreSQL/MySQL；看板/表格/画廊视图
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

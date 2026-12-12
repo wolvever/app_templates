@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | SuiteCRM |
+| 09 金融、保险与投资机构 | OpenL Tablets |
 
 **核心定制痛点**：居间协议管理、客户归属核对、月度返佣计算
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| SuiteCRM | 老牌开源 CRM（PHP） | https://github.com/salesagility/SuiteCRM |
+| OpenL Tablets | 业务规则引擎（Java，Excel 决策表） | https://github.com/openl-tablets/openl-tablets |
 
 
 ## 技术栈要求
 
-- 主体底座：SuiteCRM —— PHP 8 + SugarCRM 血统；MySQL/MariaDB；销售/营销/服务/工作流
+- 主体底座：OpenL Tablets —— Java + Spring + WebStudio；Excel 规则表/REST 发布/版本管理
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

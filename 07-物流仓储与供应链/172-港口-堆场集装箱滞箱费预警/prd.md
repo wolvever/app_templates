@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | Invoice Ninja |
+| 07 物流仓储与供应链 | Yudao |
 
 **核心定制痛点**：免箱期倒计时提醒、超期费用自动预估
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Invoice Ninja | 开源发票与费用管理（PHP） | https://github.com/invoiceninja/invoiceninja |
+| Yudao | 企业级后台（单体）；微服务版见 yudao-cloud | https://github.com/YunaiV/ruoyi-vue-pro |
 
 
 ## 技术栈要求
 
-- 主体底座：Invoice Ninja —— PHP + Laravel + React/Flutter；MySQL；发票/报价/支付/费用报销
+- 主体底座：Yudao —— 后端 Java 8/17 + Spring Boot（单体）或 Spring Cloud（yudao-cloud）；前端 Vue 3 + Element Plus；数据库 MySQL；缓存 Redis
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

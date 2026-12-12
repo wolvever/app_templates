@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 10 政务、园区与公共事业 | Easy!Appointments |
+| 10 政务、园区与公共事业 | pretix |
 
 **核心定制痛点**：分业务窗口预约、材料预审清单、排队叫号
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Easy!Appointments | 开源预约排期系统（PHP） | https://github.com/alextselegidis/easyappointments |
+| pretix | 开源售票/报名系统（Python） | https://github.com/pretix/pretix |
 | 预约/叫号组件（实现建议） | 资源日历 + 冲突检测 + 排队叫号；可复用 Cal.com 的调度内核 | — |
 
 ## 技术栈要求
 
-- 主体底座：Easy!Appointments —— PHP + CodeIgniter；MySQL；服务/人员日历 + 客户自助预约 + 提醒
+- 主体底座：pretix —— Python + Django + Vue 组件；PostgreSQL + Redis；票种/配额/验票/发票
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

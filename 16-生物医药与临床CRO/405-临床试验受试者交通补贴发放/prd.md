@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | RuoYi-Cloud |
+| 16 生物医药与临床 CRO | Django |
 
 **核心定制痛点**：访视核销、补贴金额审核、银行卡信息加密核对
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| RuoYi-Cloud | 微服务版后台脚手架（Spring Cloud） | https://github.com/yangzongzhuan/RuoYi-Cloud |
+| Django | Python 主流 Web 框架（自带 admin 后台） | https://github.com/django/django |
 
 
 ## 技术栈要求
 
-- 主体底座：RuoYi-Cloud —— Spring Cloud + Spring Boot + Vue2 + Element UI；Nacos 注册配置；MySQL + Redis
+- 主体底座：Django —— Python 3 + Django 5；ORM/admin/认证/表单开箱；PostgreSQL/MySQL/SQLite
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

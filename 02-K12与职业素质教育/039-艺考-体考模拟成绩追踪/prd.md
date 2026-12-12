@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | Leantime |
+| 02 K12 与职业/素质教育 | PostHog |
 
 **核心定制痛点**：每次模考分项成绩曲线、目标院校差距分析
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Leantime | 面向非 PM 的项目管理（PHP） | https://github.com/Leantime/leantime |
+| PostHog | 开源产品分析平台（Python/Django） | https://github.com/PostHog/posthog |
 
 
 ## 技术栈要求
 
-- 主体底座：Leantime —— PHP + MySQL/MariaDB；目标/里程碑/看板/创意板/工时
+- 主体底座：PostHog —— Python + Django + React + ClickHouse；事件埋点/漏斗/回放/实验
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

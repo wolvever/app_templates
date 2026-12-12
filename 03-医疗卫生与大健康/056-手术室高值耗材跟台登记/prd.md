@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | Snipe-IT |
+| 03 医疗卫生与大健康 | GreaterWMS |
 
 **核心定制痛点**：供应商跟台证核验、术中扫码、术后补录核对
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Snipe-IT | 开源 IT 资产管理（条码标签/领用归还） | https://github.com/grokability/snipe-it |
+| GreaterWMS | 国产开源仓储管理系统（Python+Vue） | https://github.com/GreaterWMS/GreaterWMS |
 | 扫码/核销组件（实现建议） | H5 调起摄像头扫码（html5-qrcode）或微信 JSSDK 扫码；核销记录防重 | https://github.com/mebjas/html5-qrcode |
 
 ## 技术栈要求
 
-- 主体底座：Snipe-IT —— PHP 8 + Laravel；数据库 MySQL/MariaDB；内置条码/二维码标签打印
+- 主体底座：GreaterWMS —— Python + Django + Vue + Quasar；MySQL；多仓/库位/收发存/PDA 扫码
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 15 汽车、出行与后市场 | Indico |
+| 15 汽车、出行与后市场 | Amplication |
 
 **核心定制痛点**：学员科目二/三练车预约、教练通过率考核
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Indico | CERN 开源会议/活动管理平台（Python） | https://github.com/indico/indico |
+| Amplication | AI 辅助后端代码生成平台（Node） | https://github.com/amplication/amplication |
 
 
 ## 技术栈要求
 
-- 主体底座：Indico —— Python + Flask + React；PostgreSQL + Redis；会议/议程/摘要评审/注册签到
+- 主体底座：Amplication —— Node.js + NestJS + React；PostgreSQL/Kafka；生成 NestJS 服务代码
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

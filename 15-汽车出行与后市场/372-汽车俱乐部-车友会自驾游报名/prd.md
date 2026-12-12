@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 15 汽车、出行与后市场 | eventyay |
+| 15 汽车、出行与后市场 | OpenSign |
 
 **核心定制痛点**：车辆编队、手台频率分配、保险与免责协议签署
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| eventyay | 开源活动票务与会议平台 | https://github.com/fossasia/eventyay |
+| OpenSign | 开源自托管电子签（Node/React） | https://github.com/OpenSignLabs/OpenSign |
 
 
 ## 技术栈要求
 
-- 主体底座：eventyay —— Python + Django；PostgreSQL；票务 + 议程 + 视频三合一
+- 主体底座：OpenSign —— Node.js + Express + React；MongoDB；PDF 签署流/多方签署/审计轨迹
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

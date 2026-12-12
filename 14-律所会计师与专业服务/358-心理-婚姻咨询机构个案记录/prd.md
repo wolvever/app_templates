@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | go-admin |
+| 14 律所、会计师与专业服务 | RuoYi-Vue-Plus |
 
 **核心定制痛点**：严格权限隔离的咨询笔记、督导记录与排班
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| go-admin | Golang 后台管理脚手架 | https://github.com/go-admin-team/go-admin |
+| RuoYi-Vue-Plus | RuoYi 增强版脚手架（dromara） | https://github.com/dromara/RuoYi-Vue-Plus |
 
 
 ## 技术栈要求
 
-- 主体底座：go-admin —— Go + Gin + GORM；前端 Vue2/3 + Element；MySQL；Casbin 权限
+- 主体底座：RuoYi-Vue-Plus —— Spring Boot + MyBatis-Plus + Vue3；MySQL + Redis；Sa-Token
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

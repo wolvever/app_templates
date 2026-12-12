@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 06 建筑工程与地产物业 | Wekan |
+| 06 建筑工程与地产物业 | Misskey |
 
 **核心定制痛点**：地块参数录入、动态回款与 IRR 测算看板
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Wekan | 开源看板（JS/Meteor） | https://github.com/wekan/wekan |
+| Misskey | 开源去中心化微博客（Node） | https://github.com/misskey-dev/misskey |
 | 公式/报价引擎（实现建议） | 规则与公式后台可配置（建议表达式引擎如 Aviator/expr），结果留痕可复核 | — |
 
 ## 技术栈要求
 
-- 主体底座：Wekan —— Node.js + Meteor + Blaze；MongoDB；看板/泳道/规则自动化
+- 主体底座：Misskey —— Node.js + Vue + PostgreSQL + Redis；时间线/表情/驱动器/联邦
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

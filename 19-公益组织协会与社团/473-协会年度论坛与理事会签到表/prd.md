@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | Discourse |
+| 19 公益组织、协会与社团 | NodeBB |
 
 **核心定制痛点**：扫码签到、现场电子投票表决、会议纪要归档
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Discourse | 社区/论坛系统 | https://github.com/discourse/discourse |
+| NodeBB | Node.js 现代论坛 | https://github.com/NodeBB/NodeBB |
 | 投票/抽奖组件（实现建议） | 实时计票、防刷（设备/IP/账号维度），结果公示 | — |
 
 ## 技术栈要求
 
-- 主体底座：Discourse —— Ruby on Rails + Ember.js；数据库 PostgreSQL；缓存 Redis
+- 主体底座：NodeBB —— Node.js + Redis/MongoDB/PostgreSQL；实时帖子流；插件体系
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | TCExam |
+| 03 医疗卫生与大健康 | Anki |
 
 **核心定制痛点**：题库练习、技能操作评分表、学分汇总
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| TCExam | 开源在线考试系统（PHP） | https://github.com/tecnickcom/tcexam |
+| Anki | 开源间隔记忆卡片（Rust/TS） | https://github.com/ankitects/anki |
 | 在线考试组件（实现建议） | 题库组卷、限时作答、自动判分与证书签发；Moodle 可满足大部分场景 | — |
 
 ## 技术栈要求
 
-- 主体底座：TCExam —— PHP + MySQL/PostgreSQL；题库/组卷/限时考试/自动判分/成绩导出
+- 主体底座：Anki —— Rust 内核 + Svelte 前端 + SQLite；牌组/模板/同步
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

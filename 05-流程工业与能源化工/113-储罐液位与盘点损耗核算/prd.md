@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 05 流程工业与能源化工 | OCS Inventory |
+| 05 流程工业与能源化工 | OpenBoxes |
 
 **核心定制痛点**：每日盘库、温压补偿计算、损耗率异常告警
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| OCS Inventory | 开源软硬件资产盘点 | https://github.com/OCSInventory-NG/OCSInventory-ocsreports |
+| OpenBoxes | 开源仓储库存管理（Java/Grails） | https://github.com/openboxes/openboxes |
 | 公式/报价引擎（实现建议） | 规则与公式后台可配置（建议表达式引擎如 Aviator/expr），结果留痕可复核 | — |
 
 ## 技术栈要求
 
-- 主体底座：OCS Inventory —— Agent（多平台）+ PHP 报表端；MySQL；自动采集软硬件清单
+- 主体底座：OpenBoxes —— Java + Grails + React；MySQL；入库/出库/调拨/盘点/补货
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 12 文旅、酒店与会展演艺 | MRBS |
+| 12 文旅、酒店与会展演艺 | OSEM |
 
 **核心定制痛点**：DM 擅长剧本标签、场次排班、道具损耗补货
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| MRBS | 会议室预约系统（PHP） | https://github.com/meeting-room-booking-system/mrbs |
+| OSEM | 开源会议管理系统（Ruby） | https://github.com/openSUSE/osem |
 
 
 ## 技术栈要求
 
-- 主体底座：MRBS —— PHP + MySQL/PostgreSQL；房间日历 + 冲突检测 + 周期预约
+- 主体底座：OSEM —— Ruby on Rails；MySQL/PostgreSQL；CFP 征稿/日程/票务
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

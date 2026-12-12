@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 05 流程工业与能源化工 | Senaite |
+| 05 流程工业与能源化工 | jBPM |
 
 **核心定制痛点**：样品编码盲样化、留样到期清理提醒
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Senaite | 开源 LIMS 实验室信息管理（Python） | https://github.com/senaite/senaite.core |
+| jBPM | Java 业务流程套件（BPMN） | https://github.com/kiegroup/jbpm |
 
 
 ## 技术栈要求
 
-- 主体底座：Senaite —— Python + Plone/Zope；PostgreSQL 可选；样品流转/分析/报告/质控
+- 主体底座：jBPM —— Java + BPMN2 + Spring 集成；流程/案例/任务服务
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

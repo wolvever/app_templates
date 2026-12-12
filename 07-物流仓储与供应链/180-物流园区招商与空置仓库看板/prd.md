@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | Grafana |
+| 07 物流仓储与供应链 | Wekan |
 
 **核心定制痛点**：库房面积/层高/月台参数展示与看库预约
 
@@ -23,12 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Grafana | 开源可观测性看板（Go+React） | https://github.com/grafana/grafana |
+| Wekan | 开源看板（JS/Meteor） | https://github.com/wekan/wekan |
 
 
 ## 技术栈要求
 
-- 主体底座：Grafana —— Go 后端 + React 前端；接 Prometheus/Loki/各类 SQL；告警/面板变量
+- 主体底座：Wekan —— Node.js + Meteor + Blaze；MongoDB；看板/泳道/规则自动化
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

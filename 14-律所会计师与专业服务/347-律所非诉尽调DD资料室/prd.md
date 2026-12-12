@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | Consul |
+| 14 律所、会计师与专业服务 | CKAN |
 
 **核心定制痛点**：客户按目录上传文件、律师标注缺失与审阅意见
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Consul | 公民参与/市政投票平台（Ruby） | https://github.com/consuldemocracy/consuldemocracy |
+| CKAN | 开源数据门户（Python，政务开放数据标配） | https://github.com/ckan/ckan |
 
 
 ## 技术栈要求
 
-- 主体底座：Consul —— Ruby on Rails；PostgreSQL + Redis；提案/辩论/预算投票/立法批注
+- 主体底座：CKAN —— Python + Flask + Solr + PostgreSQL；数据集目录/预览/API/权限
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

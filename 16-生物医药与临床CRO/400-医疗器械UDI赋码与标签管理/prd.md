@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | RuoYi-Cloud |
+| 16 生物医药与临床 CRO | NocoDB |
 
 **核心定制痛点**：按药监局规则生成 UDI 条码、包装标签审核
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| RuoYi-Cloud | 微服务版后台脚手架（Spring Cloud） | https://github.com/yangzongzhuan/RuoYi-Cloud |
+| NocoDB | 开源多维表格（Node，Airtable 替代） | https://github.com/nocodb/nocodb |
 | 条码组件（实现建议） | 一维/二维码生成（bwip-js/zxing），按客户格式套打 | — |
 
 ## 技术栈要求
 
-- 主体底座：RuoYi-Cloud —— Spring Cloud + Spring Boot + Vue2 + Element UI；Nacos 注册配置；MySQL + Redis
+- 主体底座：NocoDB —— Node.js + Vue3；MySQL/PostgreSQL/SQLite；表格/看板/画廊/表单视图 + API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | LibreNMS |
+| 02 K12 与职业/素质教育 | Checkmk |
 
 **核心定制痛点**：节目投稿审核、排期表、设备借用
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| LibreNMS | 开源网络设备监控（PHP） | https://github.com/librenms/librenms |
+| Checkmk | 开源基础设施与应用监控（Python/C++） | https://github.com/Checkmk/checkmk |
 
 
 ## 技术栈要求
 
-- 主体底座：LibreNMS —— PHP + Laravel；MySQL/MariaDB + RRD；SNMP 自动发现 + 告警
+- 主体底座：Checkmk —— Python/C++ 核心 + 自动发现；2000+ 插件；告警/报表
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

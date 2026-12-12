@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 10 政务、园区与公共事业 | DiscuzX |
+| 10 政务、园区与公共事业 | Discourse |
 
 **核心定制痛点**：占道/环保/安全随手拍、派单处理与销号
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| DiscuzX | 国产经典论坛系统（PHP，Gitee） | https://gitee.com/ComsenzDiscuz/DiscuzX |
+| Discourse | 社区/论坛系统 | https://github.com/discourse/discourse |
 
 
 ## 技术栈要求
 
-- 主体底座：DiscuzX —— PHP 7/8 + MySQL；版块/积分/用户组体系成熟
+- 主体底座：Discourse —— Ruby on Rails + Ember.js；数据库 PostgreSQL；缓存 Redis
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

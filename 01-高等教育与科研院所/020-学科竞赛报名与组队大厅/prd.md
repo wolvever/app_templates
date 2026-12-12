@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | Attendize |
+| 01 高等教育与科研院所 | OhMyForm |
 
 **核心定制痛点**：跨院组队、指导老师认领、获奖证明归档
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Attendize | 开源活动票务（PHP） | https://github.com/Attendize/Attendize |
+| OhMyForm | 开源表单收集（Typeform 替代） | https://github.com/ohmyform/ohmyform |
 
 
 ## 技术栈要求
 
-- 主体底座：Attendize —— PHP + Laravel；MySQL；活动页 + 售票 + 签到 App
+- 主体底座：OhMyForm —— Node.js + NestJS + React；MongoDB；拖拽建表/嵌入/通知
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

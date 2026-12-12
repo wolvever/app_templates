@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 15 汽车、出行与后市场 | lamp-cloud |
+| 15 汽车、出行与后市场 | RuoYi-Vue-Plus |
 
 **核心定制痛点**：错发/装车不匹配退货审核、供应商索赔核销
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| lamp-cloud | Spring Cloud 中后台脚手架 | https://github.com/zuihou/lamp-cloud |
+| RuoYi-Vue-Plus | RuoYi 增强版脚手架（dromara） | https://github.com/dromara/RuoYi-Vue-Plus |
 
 
 ## 技术栈要求
 
-- 主体底座：lamp-cloud —— Spring Cloud + Vue3；MySQL + Redis；SaaS 多租户
+- 主体底座：RuoYi-Vue-Plus —— Spring Boot + MyBatis-Plus + Vue3；MySQL + Redis；Sa-Token
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | Sentry |
+| 17 互联网、游戏与软件研发内部工具 | Uptime Kuma |
 
 **核心定制痛点**：监控大客户登录频次/功能使用率、续费风险告警
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Sentry | 开源错误监控/应用性能（Python） | https://github.com/getsentry/sentry |
+| Uptime Kuma | 开源自托管可用性监控（Node） | https://github.com/louislam/uptime-kuma |
 
 
 ## 技术栈要求
 
-- 主体底座：Sentry —— Python + Django + React；PostgreSQL + Kafka + Snuba；异常聚合/告警/性能追踪
+- 主体底座：Uptime Kuma —— Node.js + Vue + SQLite；HTTP/TCP/Ping 监控/状态页/多通道告警
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

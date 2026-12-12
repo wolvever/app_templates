@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | Mautic |
+| 09 金融、保险与投资机构 | Mailtrain |
 
 **核心定制痛点**：支行礼品领用、大客户赠送审批与核销
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Mautic | 开源营销自动化（PHP） | https://github.com/mautic/mautic |
+| Mailtrain | 开源自托管邮件营销（Node） | https://github.com/Mailtrain-org/mailtrain |
 
 
 ## 技术栈要求
 
-- 主体底座：Mautic —— PHP + Symfony + MySQL；邮件营销/落地页/线索评分/活动流
+- 主体底座：Mailtrain —— Node.js + React + MySQL + Redis；名单/模板/活动/RSS 推送
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

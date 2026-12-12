@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 10 政务、园区与公共事业 | LibreNMS |
+| 10 政务、园区与公共事业 | GrowthBook |
 
 **核心定制痛点**：设备机时预约、测试费补贴券抵扣
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| LibreNMS | 开源网络设备监控（PHP） | https://github.com/librenms/librenms |
+| GrowthBook | 开源 A/B 实验与特性开关（Node） | https://github.com/growthbook/growthbook |
 
 
 ## 技术栈要求
 
-- 主体底座：LibreNMS —— PHP + Laravel；MySQL/MariaDB + RRD；SNMP 自动发现 + 告警
+- 主体底座：GrowthBook —— Node.js + React + MongoDB；实验分析/指标/灰度发布
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

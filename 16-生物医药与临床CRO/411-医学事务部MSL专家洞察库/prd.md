@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | Formbricks |
+| 16 生物医药与临床 CRO | Frappe Framework |
 
 **核心定制痛点**：收集 KOL 对新药的临床反馈、按疾病领域归类
 
@@ -13,23 +13,24 @@
 - **收集 KOL 对新药的临床反馈**：表单字段可视化配置，移动端随时填报，支持拍照与附件
 - **按疾病领域归类**：作为核心功能提供，流程与字段可按本单位规则配置
 
-### 通用管理功能（表单与测评基线）
+### 通用管理功能（企业管理后台基线）
 
-- 表单字段拖拽配置，支持逻辑跳转与必填校验
-- 答卷/评分自动汇总统计与导出
-- 匿名/实名可配置，防重复提交
-- 微信/链接/二维码多渠道分发
+- 角色权限（RBAC）与菜单级、按钮级权限控制
+- 操作日志与登录日志，关键动作可追溯
+- Excel 批量导入导出，导入前校验并生成错误报告
+- 列表多条件筛选、列显示配置与排序记忆
+- 系统参数与数据字典后台可配置
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Formbricks | 开源问卷/表单调研平台 | https://github.com/formbricks/formbricks |
+| Frappe Framework | 低代码全栈框架（Python，ERPNext 底座） | https://github.com/frappe/frappe |
 
 
 ## 技术栈要求
 
-- 主体底座：Formbricks —— Next.js + TypeScript；数据库 PostgreSQL；网站/App 内嵌问卷 SDK
+- 主体底座：Frappe Framework —— Python + MariaDB + Redis + Node 构建；元数据驱动表单/报表/权限/工作流
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -45,27 +46,34 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/form.md](../../docs/design/form.md)（表单与测评）。
+完整基线见 [docs/design/admin.md](../../docs/design/admin.md)（企业管理后台）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "医学事务部（MSL）专家洞察库 · 表单与测评"
+name: "医学事务部（MSL）专家洞察库 · 企业管理后台"
 colors:
   primary: "#134E4A"
   on-primary: "#FFFFFF"
   primary-light: "#E3EAE9"
+  primary-dark: "#10423F"
   background: "#F5F6F8"
   surface: "#FFFFFF"
   on-surface: "#1F2329"
   on-surface-variant: "#646A73"
   outline: "#DEE0E3"
   error: "#D83931"
+  success: "#2EA121"
 typography:
-  headline-md:
+  headline-lg:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 18px
+    fontSize: 20px
     fontWeight: 600
     lineHeight: 1.4
+  headline-md:
+    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
+    fontSize: 16px
+    fontWeight: 600
+    lineHeight: 1.5
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 14px
@@ -98,29 +106,28 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  input-field:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.on-surface}"
-    rounded: "{rounded.md}"
-    height: 40px
-    padding: 0 12px
-  input-field-focus:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.on-surface}"
-  button-submit:
+  button-primary:
     backgroundColor: "{colors.primary}"
     textColor: "{colors.on-primary}"
     rounded: "{rounded.md}"
+    height: 32px
+    padding: 0 16px
+  button-primary-hover:
+    backgroundColor: "{colors.primary-dark}"
+  data-table-row:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.on-surface}"
     height: 40px
-    padding: 0 24px
+  data-table-row-hover:
+    backgroundColor: "{colors.primary-light}"
 ```
 
 ### 设计要点
 
-- 问题分组呈现并显示进度，长表单支持断点续填
-- 输入框高度不小于 40px，标签置顶，错误就地提示
-- 评分/量表控件触控友好，选项不小于 44px
-- 提交前给摘要确认页，提交后给明确凭证（编号/二维码）
+- 表格是核心载体：默认行高 40px，可切换 32px 紧凑模式；长文本省略并提供悬浮全文
+- 页面遵循「查询区 — 表格区 — 分页区」结构；每屏仅一个实心 primary 主按钮
+- 表单按分组卡片组织，必填项前置，错误提示就地显示在字段下方
+- 侧边导航可折叠，面包屑定位当前位置；正文 14px 保证一屏信息密度
 
 ---
 

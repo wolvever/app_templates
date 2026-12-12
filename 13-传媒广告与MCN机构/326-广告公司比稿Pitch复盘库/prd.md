@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | pig |
+| 13 传媒、广告与 MCN 机构 | Meilisearch |
 
 **核心定制痛点**：历史比稿方案归档、输赢原因分析、创意检索
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| pig | Spring Cloud 微服务脚手架 | https://github.com/pig-mesh/pig |
+| Meilisearch | 开源即时搜索引擎（Rust） | https://github.com/meilisearch/meilisearch |
 
 
 ## 技术栈要求
 
-- 主体底座：pig —— Spring Cloud + Spring Boot + Vue3 + Element Plus；MySQL + Redis；Sa-Token 权限
+- 主体底座：Meilisearch —— Rust 单二进制 + Web 界面；毫秒级搜索/容错/高亮/分词
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | Moodle |
+| 16 生物医药与临床 CRO | Frappe LMS |
 
 **核心定制痛点**：新版 SOP 发布、员工强制阅读考试与电子签
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Moodle | 开源 LMS（课程/考试/证书） | https://github.com/moodle/moodle |
+| Frappe LMS | 开源学习管理系统（Python/Frappe） | https://github.com/frappe/lms |
 
 
 ## 技术栈要求
 
-- 主体底座：Moodle —— PHP 8；数据库 MySQL/PostgreSQL；插件生态丰富
+- 主体底座：Frappe LMS —— Python + Frappe + Vue；MariaDB；课程/章节/测验/证书/班级
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

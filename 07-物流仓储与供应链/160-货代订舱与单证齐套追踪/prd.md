@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | DataEase |
+| 07 物流仓储与供应链 | Vikunja |
 
 **核心定制痛点**：报关单/提单/箱单进度看板、截关时间预警
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| DataEase | 国产开源 BI 数据可视化（Java） | https://github.com/dataease/dataease |
+| Vikunja | 开源任务/待办管理（Go） | https://github.com/go-vikunja/vikunja |
 
 
 ## 技术栈要求
 
-- 主体底座：DataEase —— Java + Spring Boot + Vue；MySQL/Doris 引擎；拖拽仪表板 + 数据大屏
+- 主体底座：Vikunja —— Go API + Vue；MySQL/PostgreSQL/SQLite；看板/甘特/表格/CalDAV
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

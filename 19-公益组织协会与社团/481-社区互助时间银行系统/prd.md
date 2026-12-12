@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | DiscuzX |
+| 19 公益组织、协会与社团 | Answer |
 
 **核心定制痛点**：邻里互助积分记录、服务兑换核销
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| DiscuzX | 国产经典论坛系统（PHP，Gitee） | https://gitee.com/ComsenzDiscuz/DiscuzX |
+| Answer | 开源问答社区（Go，Apache） | https://github.com/apache/answer |
 
 
 ## 技术栈要求
 
-- 主体底座：DiscuzX —— PHP 7/8 + MySQL；版块/积分/用户组体系成熟
+- 主体底座：Answer —— Go + React；MySQL/PostgreSQL/SQLite；问答/标签/声望/插件
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

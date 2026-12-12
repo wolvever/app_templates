@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | CiviCRM |
+| 01 高等教育与科研院所 | Tendenci |
 
 **核心定制痛点**：校友标签、返校预约、小额捐赠电子证书
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| CiviCRM | 开源会员/捐赠/活动 CRM（PHP） | https://github.com/civicrm/civicrm-core |
+| Tendenci | 协会/校友会管理系统（Python） | https://github.com/tendenci/tendenci |
 | 定制模块（实现建议） | 按业务规则定制的功能模块，字段与流程可配置 | — |
 
 ## 技术栈要求
 
-- 主体底座：CiviCRM —— PHP + MySQL/MariaDB；可嵌入 WordPress/Drupal/Joomla；联系人/捐赠/邮件/活动
+- 主体底座：Tendenci —— Python + Django；PostgreSQL；会员/活动/账单/内容站一体
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

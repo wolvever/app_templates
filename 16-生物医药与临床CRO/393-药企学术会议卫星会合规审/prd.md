@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | OpenProject |
+| 16 生物医药与临床 CRO | Apache OpenMeetings |
 
 **核心定制痛点**：讲者劳务费标准校验、签到表核验、防商业贿赂
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| OpenProject | 企业项目管理（Ruby） | https://github.com/opf/openproject |
+| Apache OpenMeetings | 开源视频会议与在线培训（Java） | https://github.com/apache/openmeetings |
 
 
 ## 技术栈要求
 
-- 主体底座：OpenProject —— Ruby on Rails + Angular；PostgreSQL；计划/甘特/成本/会议纪要/BIM 可选
+- 主体底座：Apache OpenMeetings —— Java + Wicket；MySQL/PostgreSQL；会议/白板/录制/日历
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

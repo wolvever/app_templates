@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | Leantime |
+| 16 生物医药与临床 CRO | OpenProject |
 
 **核心定制痛点**：首例入组/锁库/总结报告节点触发财务开票
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Leantime | 面向非 PM 的项目管理（PHP） | https://github.com/Leantime/leantime |
+| OpenProject | 企业项目管理（Ruby） | https://github.com/opf/openproject |
 
 
 ## 技术栈要求
 
-- 主体底座：Leantime —— PHP + MySQL/MariaDB；目标/里程碑/看板/创意板/工时
+- 主体底座：OpenProject —— Ruby on Rails + Angular；PostgreSQL；计划/甘特/成本/会议纪要/BIM 可选
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | Invoice Ninja |
+| 04 离散制造与工业生产 | Frappe CRM |
 
 **核心定制痛点**：按材料/工艺/表面处理/工时自动核算报价单
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Invoice Ninja | 开源发票与费用管理（PHP） | https://github.com/invoiceninja/invoiceninja |
+| Frappe CRM | 开源 CRM（Python/Frappe + Vue） | https://github.com/frappe/crm |
 | 公式/报价引擎（实现建议） | 规则与公式后台可配置（建议表达式引擎如 Aviator/expr），结果留痕可复核 | — |
 
 ## 技术栈要求
 
-- 主体底座：Invoice Ninja —— PHP + Laravel + React/Flutter；MySQL；发票/报价/支付/费用报销
+- 主体底座：Frappe CRM —— Python + Frappe + Vue3；MariaDB + Redis；线索/商机/活动/邮件
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | JeecgBoot |
+| 07 物流仓储与供应链 | Guns |
 
 **核心定制痛点**：纸质签收单拍照识别单号、自动关联运单
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| JeecgBoot | 低代码企业后台（在线表单/报表、代码生成器） | https://github.com/jeecgboot/JeecgBoot |
+| Guns | Java 快速开发平台（后台脚手架） | https://github.com/stylefeng/Guns |
 
 
 ## 技术栈要求
 
-- 主体底座：JeecgBoot —— 后端 Java 8/17 + Spring Boot + MyBatis-Plus；前端 Vue 3 + Ant Design Vue；数据库 MySQL；缓存 Redis
+- 主体底座：Guns —— Spring Boot + Vue + Element UI；MySQL；内置代码生成
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

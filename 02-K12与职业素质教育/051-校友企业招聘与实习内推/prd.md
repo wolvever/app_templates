@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | OpenCATS |
+| 02 K12 与职业/素质教育 | Horilla |
 
 **核心定制痛点**：仅限本校学生的岗位墙、简历直投班主任
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| OpenCATS | 开源招聘 ATS（PHP） | https://github.com/opencats/OpenCATS |
+| Horilla | 开源 HRMS（Python/Django） | https://github.com/horilla-opensource/horilla |
 | 招聘组件（实现建议） | 岗位发布、简历收集与进度看板 | — |
 
 ## 技术栈要求
 
-- 主体底座：OpenCATS —— PHP + MySQL；职位/简历/候选人管道/面试
+- 主体底座：Horilla —— Python + Django；PostgreSQL/MySQL；组织/考勤/绩效/招聘/资产
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

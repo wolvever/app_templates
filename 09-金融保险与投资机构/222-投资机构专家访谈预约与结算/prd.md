@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | Easy!Appointments |
+| 09 金融、保险与投资机构 | pretix |
 
 **核心定制痛点**：专家库标签、访谈纪要归档、合规时长与费用结算
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Easy!Appointments | 开源预约排期系统（PHP） | https://github.com/alextselegidis/easyappointments |
+| pretix | 开源售票/报名系统（Python） | https://github.com/pretix/pretix |
 
 
 ## 技术栈要求
 
-- 主体底座：Easy!Appointments —— PHP + CodeIgniter；MySQL；服务/人员日历 + 客户自助预约 + 提醒
+- 主体底座：pretix —— Python + Django + Vue 组件；PostgreSQL + Redis；票种/配额/验票/发票
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

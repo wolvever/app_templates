@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | Zabbix |
+| 03 医疗卫生与大健康 | Icinga |
 
 **核心定制痛点**：计量强检周期提醒、巡检扫码、故障报修
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Zabbix | 企业级开源监控（C/PHP） | https://github.com/zabbix/zabbix |
+| Icinga | 开源基础设施监控（C++） | https://github.com/Icinga/icinga2 |
 
 
 ## 技术栈要求
 
-- 主体底座：Zabbix —— C 服务端 + PHP 前端；MySQL/PostgreSQL；Agent/SNMP/模板/告警
+- 主体底座：Icinga —— C++ 核心 + IDO 到 MySQL/PostgreSQL；分布式/规则化告警
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

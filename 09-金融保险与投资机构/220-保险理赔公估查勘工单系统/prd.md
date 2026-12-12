@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | Redmine |
+| 09 金融、保险与投资机构 | Dify |
 
 **核心定制痛点**：查勘员现场拍照、定损单生成、审核流转
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Redmine | 经典项目管理与缺陷跟踪（Ruby） | https://github.com/redmine/redmine |
+| Dify | LLM 应用平台（AI 审核/抽取/问答） | https://github.com/langgenius/dify |
 
 
 ## 技术栈要求
 
-- 主体底座：Redmine —— Ruby on Rails；MySQL/PostgreSQL；多项目/甘特/工时/插件生态
+- 主体底座：Dify —— Python (Flask) 后端 + React 前端；PostgreSQL + 向量库；支持主流 LLM 与私有化模型
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

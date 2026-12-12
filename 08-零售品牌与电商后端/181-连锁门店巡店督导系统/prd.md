@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Bagisto |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Django Oscar |
 
 **核心定制痛点**：督导按区域巡店打分、陈列拍照、限期整改
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Bagisto | Laravel 开源商城 | https://github.com/bagisto/bagisto |
+| Django Oscar | Django 电商框架（Python） | https://github.com/django-oscar/django-oscar |
 
 
 ## 技术栈要求
 
-- 主体底座：Bagisto —— PHP + Laravel + Vue；MySQL；多商户/多库存/多渠道
+- 主体底座：Django Oscar —— Python + Django；PostgreSQL/MySQL；领域化可定制电商核心
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

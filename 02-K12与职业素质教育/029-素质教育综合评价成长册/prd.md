@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | DataEase |
+| 02 K12 与职业/素质教育 | Stirling PDF |
 
 **核心定制痛点**：德智体美劳多维雷达图、期末 PDF 成长报告导出
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| DataEase | 国产开源 BI 数据可视化（Java） | https://github.com/dataease/dataease |
+| Stirling PDF | 开源 PDF 处理工具站（Java） | https://github.com/Stirling-Tools/Stirling-PDF |
 | PDF/单据生成（实现建议） | 服务端模板渲染 PDF：Puppeteer（Node）/ OpenHTMLtoPDF（Java） | — |
 
 ## 技术栈要求
 
-- 主体底座：DataEase —— Java + Spring Boot + Vue；MySQL/Doris 引擎；拖拽仪表板 + 数据大屏
+- 主体底座：Stirling PDF —— Java + Spring Boot + Web UI；合并/拆分/转换/压缩/水印/签名
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

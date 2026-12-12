@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | LibreHealth EHR |
+| 03 医疗卫生与大健康 | OpenMRS |
 
 **核心定制痛点**：跨科专家时间协调、病历资料汇总、会诊纪要
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| LibreHealth EHR | 开源电子健康档案（PHP） | https://github.com/LibreHealthIO/lh-ehr |
+| OpenMRS | 开源电子病历平台（Java） | https://github.com/openmrs/openmrs-core |
 
 
 ## 技术栈要求
 
-- 主体底座：LibreHealth EHR —— PHP + MySQL/MariaDB；病历/预约/账单/处方
+- 主体底座：OpenMRS —— Java + Spring + Hibernate；MySQL/MariaDB/PostgreSQL；模块化扩展 + REST API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

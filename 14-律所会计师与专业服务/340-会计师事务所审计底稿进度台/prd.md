@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | lamp-cloud |
+| 14 律所、会计师与专业服务 | Frappe Books |
 
 **核心定制痛点**：按科目分配审计员、三级复核状态、缺失件追踪
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| lamp-cloud | Spring Cloud 中后台脚手架 | https://github.com/zuihou/lamp-cloud |
+| Frappe Books | 开源桌面/在线会计（Frappe） | https://github.com/frappe/books |
 
 
 ## 技术栈要求
 
-- 主体底座：lamp-cloud —— Spring Cloud + Vue3；MySQL + Redis；SaaS 多租户
+- 主体底座：Frappe Books —— Python + Frappe + Vue；SQLite/MariaDB；发票/账单/报表/复式记账
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

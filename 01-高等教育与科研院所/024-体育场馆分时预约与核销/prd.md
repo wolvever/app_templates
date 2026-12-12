@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | Admidio |
+| 01 高等教育与科研院所 | Cal.com |
 
 **核心定制痛点**：师生/校外人员不同时段、核销码与爽约黑名单
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Admidio | 社团/组织会员管理（PHP） | https://github.com/Admidio/admidio |
+| Cal.com | 开源预约调度（原 cal.com 仓库，现名 cal.diy） | https://github.com/calcom/cal.diy |
 | 微信小程序端（实现建议） | 微信原生小程序或 Taro 跨端；复用同一套后端 API | — |
 
 ## 技术栈要求
 
-- 主体底座：Admidio —— PHP + MySQL；成员/角色/活动/名单/消息
+- 主体底座：Cal.com —— Next.js + tRPC + Prisma；数据库 PostgreSQL；支持 CalDAV/视频会议集成
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

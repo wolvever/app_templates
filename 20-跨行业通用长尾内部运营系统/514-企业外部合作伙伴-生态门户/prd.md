@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 20 跨行业通用“长尾内部运营”系统 | Drupal |
+| 20 跨行业通用“长尾内部运营”系统 | Crafter CMS |
 
 **核心定制痛点**：渠道商/供应商统一登录下载资料、查政策、提工单
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Drupal | 企业级 CMS（复杂内容建模） | https://github.com/drupal/drupal |
+| Crafter CMS | Git 化无头 CMS（Java） | https://github.com/craftercms/craftercms |
 
 
 ## 技术栈要求
 
-- 主体底座：Drupal —— PHP 8 + Symfony 组件；MySQL/PostgreSQL；字段化内容建模 + 细粒度权限
+- 主体底座：Crafter CMS —— Java + Groovy + React 作者端；Git 内容仓；多站点/工作流
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

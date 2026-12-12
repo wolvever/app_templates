@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | Dify |
+| 09 金融、保险与投资机构 | Apache Fineract |
 
 **核心定制痛点**：分析师提交研报、质控/合规批注留痕、发布归档
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Dify | LLM 应用平台（AI 审核/抽取/问答） | https://github.com/langgenius/dify |
+| Apache Fineract | 开源核心金融/小额信贷（Java） | https://github.com/apache/fineract |
 
 
 ## 技术栈要求
 
-- 主体底座：Dify —— Python (Flask) 后端 + React 前端；PostgreSQL + 向量库；支持主流 LLM 与私有化模型
+- 主体底座：Apache Fineract —— Java + Spring Boot + Angular 前端；MySQL/PostgreSQL；贷款/储蓄/还款计划
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 12 文旅、酒店与会展演艺 | QloApps |
+| 12 文旅、酒店与会展演艺 | alf.io |
 
 **核心定制痛点**：露营天幕/围炉煮茶/桨板分时段预订与核销
 
@@ -23,12 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| QloApps | 开源酒店预订与客房管理（PHP） | https://github.com/Qloapps/QloApps |
+| alf.io | 开源活动票务与现场核销（Java） | https://github.com/alfio-event/alf.io |
 
 
 ## 技术栈要求
 
-- 主体底座：QloApps —— PHP + Symfony 组件（PrestaShop 衍生）；MySQL；房型/库存/预订/前台
+- 主体底座：alf.io —— Java + Spring Boot + Angular；PostgreSQL；售票/发票/现场扫码验票
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

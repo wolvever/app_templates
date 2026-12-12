@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | Fecmall |
+| 18 跨境贸易与外贸工厂 | Solidus |
 
 **核心定制痛点**：竞品数据/毛利测算/专利排查、老板审批立项
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Fecmall | 开源电商系统（Yii2） | https://github.com/fecshop/yii2_fecshop |
+| Solidus | Ruby 电商平台 | https://github.com/solidusio/solidus |
 
 
 ## 技术栈要求
 
-- 主体底座：Fecmall —— PHP + Yii2；MySQL + Redis + MongoDB；多语言跨境商城
+- 主体底座：Solidus —— Ruby on Rails；PostgreSQL；API 优先可定制
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

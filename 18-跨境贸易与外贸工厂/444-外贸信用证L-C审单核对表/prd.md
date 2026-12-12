@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | Fecmall |
+| 18 跨境贸易与外贸工厂 | Flipt |
 
 **核心定制痛点**：逐条核对不符点、交单期倒计时、防银行拒付
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Fecmall | 开源电商系统（Yii2） | https://github.com/fecshop/yii2_fecshop |
+| Flipt | 开源特性开关（Go） | https://github.com/flipt-io/flipt |
 
 
 ## 技术栈要求
 
-- 主体底座：Fecmall —— PHP + Yii2；MySQL + Redis + MongoDB；多语言跨境商城
+- 主体底座：Flipt —— Go + React；SQLite/MySQL/PostgreSQL；分规则开关/灰度/审计
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

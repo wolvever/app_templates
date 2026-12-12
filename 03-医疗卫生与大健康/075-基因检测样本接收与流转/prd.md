@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | Senaite |
+| 03 医疗卫生与大健康 | LabKey Server |
 
 **核心定制痛点**：样本管扫码、质检退样、报告生成进度查询
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Senaite | 开源 LIMS 实验室信息管理（Python） | https://github.com/senaite/senaite.core |
+| LabKey Server | 开源科研数据管理/LIMS（Java） | https://github.com/LabKey/platform |
 | 门户/展示站点（实现建议） | 以 Next.js/Strapi 实现公开门户：栏目管理、检索、SEO 与移动端自适应 | — |
 
 ## 技术栈要求
 
-- 主体底座：Senaite —— Python + Plone/Zope；PostgreSQL 可选；样品流转/分析/报告/质控
+- 主体底座：LabKey Server —— Java + Spring + ExtJS；PostgreSQL/SQL Server；样本/实验/检测/工作流
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

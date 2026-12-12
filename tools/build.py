@@ -186,14 +186,15 @@ OSS = {
         arch=None, aliases=[]),
 }
 
-# merge expanded catalog and attach assignment keywords to existing entries
+# merge expanded catalog, drop PHP-stack projects, attach assignment keywords
 OSS.update(EXTRA_OSS)
+OSS = {n: e for n, e in OSS.items() if "php" not in (e["stack"] + " " + e["role"]).lower()}
 for _name, _kws in KWS_EXISTING.items():
     if _name in OSS:
         OSS[_name]["kws"] = _kws
 
 # cap per OSS project when assigning primary bases
-OSS_CAP = 5
+OSS_CAP = 3
 
 # Generic "XX模板/组件" categories -> implementation guidance
 GENERIC = [

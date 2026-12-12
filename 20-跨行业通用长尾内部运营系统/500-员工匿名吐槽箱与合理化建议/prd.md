@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 20 跨行业通用“长尾内部运营”系统 | ToolJet |
+| 20 跨行业通用“长尾内部运营”系统 | erxes |
 
 **核心定制痛点**：匿名提交、管理层公开回复、采纳建议发积分
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| ToolJet | 内部工具低代码平台 | https://github.com/ToolJet/ToolJet |
+| erxes | 开源增长与体验管理套件（Node） | https://github.com/erxes/erxes |
 
 
 ## 技术栈要求
 
-- 主体底座：ToolJet —— NestJS + React；数据库 PostgreSQL；拖拽生成，支持 JS 扩展
+- 主体底座：erxes —— Node.js + React + MongoDB + Elasticsearch；CRM/收件箱/表单/活动
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

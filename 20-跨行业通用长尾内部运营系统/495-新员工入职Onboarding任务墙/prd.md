@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 20 跨行业通用“长尾内部运营”系统 | OrangeHRM |
+| 20 跨行业通用“长尾内部运营”系统 | Wekan |
 
 **核心定制痛点**：跨 HR/IT/行政/导师的自动化入职清单追踪
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| OrangeHRM | 开源人力资源管理（PHP） | https://github.com/orangehrm/orangehrm |
+| Wekan | 开源看板（JS/Meteor） | https://github.com/wekan/wekan |
 
 
 ## 技术栈要求
 
-- 主体底座：OrangeHRM —— PHP + Symfony + Vue；MySQL/MariaDB；人事/考勤/休假/绩效/招聘
+- 主体底座：Wekan —— Node.js + Meteor + Blaze；MongoDB；看板/泳道/规则自动化
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

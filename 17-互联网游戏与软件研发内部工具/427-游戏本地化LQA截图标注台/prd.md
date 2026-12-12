@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | ToolJet |
+| 17 互联网、游戏与软件研发内部工具 | SonarQube |
 
 **核心定制痛点**：测试员传界面爆框/错译截图、直接关联研发修复
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| ToolJet | 内部工具低代码平台 | https://github.com/ToolJet/ToolJet |
+| SonarQube | 开源代码质量管理平台（Java） | https://github.com/SonarSource/sonarqube |
 
 
 ## 技术栈要求
 
-- 主体底座：ToolJet —— NestJS + React；数据库 PostgreSQL；拖拽生成，支持 JS 扩展
+- 主体底座：SonarQube —— Java + Elasticsearch + 多语言扫描器；PostgreSQL；质量阈/安全热点/报告
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 15 汽车、出行与后市场 | GLPI |
+| 15 汽车、出行与后市场 | RustDesk |
 
 **核心定制痛点**：电池异常/柜门卡死派单、巡检换电
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| GLPI | 开源 ITSM（工单 + 资产库存） | https://github.com/glpi-project/glpi |
+| RustDesk | 开源远程桌面（Rust） | https://github.com/rustdesk/rustdesk |
 
 
 ## 技术栈要求
 
-- 主体底座：GLPI —— PHP 8 + 插件体系；数据库 MariaDB/MySQL
+- 主体底座：RustDesk —— Rust 客户端 + Go/Rust 中继；自托管/无人值守/文件传输
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

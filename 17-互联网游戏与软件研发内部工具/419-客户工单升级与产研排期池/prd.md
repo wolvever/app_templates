@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | osTicket |
+| 17 互联网、游戏与软件研发内部工具 | Trudesk |
 
 **核心定制痛点**：客服收集客户吐槽、关联需求池、自动同步进展
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| osTicket | 经典开源工单系统（PHP） | https://github.com/osTicket/osTicket |
+| Trudesk | 开源帮助台工单（Node） | https://github.com/polonel/trudesk |
 
 
 ## 技术栈要求
 
-- 主体底座：osTicket —— PHP 8 + MySQL；邮件取票 + SLA + 知识库
+- 主体底座：Trudesk —— Node.js + MongoDB + Socket.io；工单/SLA/实时聊天
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

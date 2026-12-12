@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | Sentry |
+| 16 生物医药与临床 CRO | Prometheus |
 
 **核心定制痛点**：尘埃粒子/浮游菌定时录入、警戒限/行动限告警
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Sentry | 开源错误监控/应用性能（Python） | https://github.com/getsentry/sentry |
+| Prometheus | 开源时序监控（Go，云原生标准） | https://github.com/prometheus/prometheus |
 
 
 ## 技术栈要求
 
-- 主体底座：Sentry —— Python + Django + React；PostgreSQL + Kafka + Snuba；异常聚合/告警/性能追踪
+- 主体底座：Prometheus —— Go + PromQL +  exporters 生态；Alertmanager 告警
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

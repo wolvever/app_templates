@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | ABP Framework |
+| 18 跨境贸易与外贸工厂 | Moqui |
 
 **核心定制痛点**：样品扫码借出、DHL/FedEx 到付账号核对
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| ABP Framework | .NET 企业级应用框架 | https://github.com/abpframework/abp |
+| Moqui | 企业应用生态框架（Java） | https://github.com/moqui/moqui-framework |
 
 
 ## 技术栈要求
 
-- 主体底座：ABP Framework —— C# + ASP.NET Core + EF Core；前端 Angular/Blazor/Vue 可选；SQL Server/PostgreSQL/MySQL
+- 主体底座：Moqui —— Java + Groovy + Vue；实体引擎/服务/界面 XML 定义；多租户
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

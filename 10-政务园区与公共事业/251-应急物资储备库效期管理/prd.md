@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 10 政务、园区与公共事业 | NocoBase |
+| 10 政务、园区与公共事业 | NocoDB |
 
 **核心定制痛点**：防汛/救灾物资入库、临期预警、调拨台账
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NocoBase | 无代码/低代码数据建模与应用搭建底座 | https://github.com/nocobase/nocobase |
+| NocoDB | 开源多维表格（Node，Airtable 替代） | https://github.com/nocodb/nocodb |
 
 
 ## 技术栈要求
 
-- 主体底座：NocoBase —— Node.js 18+ + TypeScript；React 18；数据库 PostgreSQL/MySQL/MariaDB；插件化扩展
+- 主体底座：NocoDB —— Node.js + Vue3；MySQL/PostgreSQL/SQLite；表格/看板/画廊/表单视图 + API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 12 文旅、酒店与会展演艺 | Galette |
+| 12 文旅、酒店与会展演艺 | Bigcapital |
 
 **核心定制痛点**：球童/马匹配对、果岭费记账、赛事成绩榜
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Galette | 轻量协会会员管理（PHP） | https://github.com/galette/galette |
+| Bigcapital | 开源在线会计（Node） | https://github.com/bigcapitalhq/bigcapital |
 
 
 ## 技术栈要求
 
-- 主体底座：Galette —— PHP + MySQL/PostgreSQL；会员/会费/卡片/邮件
+- 主体底座：Bigcapital —— Node.js + React + Objection.js；MySQL；发票/账单/库存/报表
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

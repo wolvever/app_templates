@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | Odoo |
+| 04 离散制造与工业生产 | Apache OFBiz |
 
 **核心定制痛点**：各工厂呆滞库存展示、内部认领与折价处理
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Odoo | 模块化开源 ERP 套件 | https://github.com/odoo/odoo |
+| Apache OFBiz | 开源企业自动化套件（Java，ERP） | https://github.com/apache/ofbiz-framework |
 | 门户/展示站点（实现建议） | 以 Next.js/Strapi 实现公开门户：栏目管理、检索、SEO 与移动端自适应 | — |
 
 ## 技术栈要求
 
-- 主体底座：Odoo —— Python 3 + Odoo 框架；数据库 PostgreSQL
+- 主体底座：Apache OFBiz —— Java + Groovy + Freemarker；Derby/MySQL/PostgreSQL；电商/订单/库存/会计
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

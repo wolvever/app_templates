@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | Documenso |
+| 19 公益组织、协会与社团 | KoboToolbox |
 
 **核心定制痛点**：领养人问卷筛选、领养协议电子签、定期打卡
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Documenso | 开源自托管电子签名 | https://github.com/documenso/documenso |
+| KoboToolbox | 开源调研数据采集平台（Python） | https://github.com/kobotoolbox/kpi |
 
 
 ## 技术栈要求
 
-- 主体底座：Documenso —— Next.js + TypeScript；数据库 PostgreSQL；node-signpdf 数字签名，支持自托管证书
+- 主体底座：KoboToolbox —— Python + Django + React；PostgreSQL + MongoDB；表单设计/离线采集/导出
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

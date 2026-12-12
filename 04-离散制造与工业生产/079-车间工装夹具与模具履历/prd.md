@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | Snipe-IT |
+| 04 离散制造与工业生产 | qcadoo MES |
 
 **核心定制痛点**：模具寿命计数、保养提醒、领用归还与修模记录
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Snipe-IT | 开源 IT 资产管理（条码标签/领用归还） | https://github.com/grokability/snipe-it |
+| qcadoo MES | 开源制造执行系统 MES（Java） | https://github.com/qcadoo/mes |
 
 
 ## 技术栈要求
 
-- 主体底座：Snipe-IT —— PHP 8 + Laravel；数据库 MySQL/MariaDB；内置条码/二维码标签打印
+- 主体底座：qcadoo MES —— Java + Spring + Eclipse RAP 前端；PostgreSQL；工单/BOM/产线/报工
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

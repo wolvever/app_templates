@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | ABP Framework |
+| 18 跨境贸易与外贸工厂 | Refine |
 
 **核心定制痛点**：进口食品/美妆中文背标审核与印刷管理
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| ABP Framework | .NET 企业级应用框架 | https://github.com/abpframework/abp |
+| Refine | React 管理台元框架 | https://github.com/refinedev/refine |
 
 
 ## 技术栈要求
 
-- 主体底座：ABP Framework —— C# + ASP.NET Core + EF Core；前端 Angular/Blazor/Vue 可选；SQL Server/PostgreSQL/MySQL
+- 主体底座：Refine —— React + TypeScript；对接任意 REST/GraphQL 后端；Ant Design/MUI 可选
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

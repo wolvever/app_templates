@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | Tendenci |
+| 19 公益组织、协会与社团 | KoboToolbox |
 
 **核心定制痛点**：面向会员企业发深度调研、自动生成统计图表
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Tendenci | 协会/校友会管理系统（Python） | https://github.com/tendenci/tendenci |
+| KoboToolbox | 开源调研数据采集平台（Python） | https://github.com/kobotoolbox/kpi |
 
 
 ## 技术栈要求
 
-- 主体底座：Tendenci —— Python + Django；PostgreSQL；会员/活动/账单/内容站一体
+- 主体底座：KoboToolbox —— Python + Django + React；PostgreSQL + MongoDB；表单设计/离线采集/导出
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

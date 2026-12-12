@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 15 汽车、出行与后市场 | Zabbix |
+| 15 汽车、出行与后市场 | ThingsBoard |
 
 **核心定制痛点**：抬杆异常拍照、免费放行原因复核、防跑冒滴漏
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Zabbix | 企业级开源监控（C/PHP） | https://github.com/zabbix/zabbix |
+| ThingsBoard | 开源 IoT 平台（Java） | https://github.com/thingsboard/thingsboard |
 
 
 ## 技术栈要求
 
-- 主体底座：Zabbix —— C 服务端 + PHP 前端；MySQL/PostgreSQL；Agent/SNMP/模板/告警
+- 主体底座：ThingsBoard —— Java + Spring + Angular；PostgreSQL/Cassandra + Kafka 可选；设备接入/规则链/看板
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 15 汽车、出行与后市场 | OSPOS |
+| 15 汽车、出行与后市场 | Flagsmith |
 
 **核心定制痛点**：展车配置/颜色/电池健康度追踪、跨店调拨审批
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| OSPOS | 开源收银 POS（PHP） | https://github.com/opensourcepos/opensourcepos |
+| Flagsmith | 开源特性开关平台（Python） | https://github.com/Flagsmith/flagsmith |
 
 
 ## 技术栈要求
 
-- 主体底座：OSPOS —— PHP + CodeIgniter + Bootstrap；MySQL；销售/库存/客户/报表/条码
+- 主体底座：Flagsmith —— Python + Django + React；PostgreSQL；开关/分群/远程配置
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

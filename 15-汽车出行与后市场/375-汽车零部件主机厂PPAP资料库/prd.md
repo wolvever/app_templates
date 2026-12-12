@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 15 汽车、出行与后市场 | go-admin |
+| 15 汽车、出行与后市场 | ERPNext |
 
 **核心定制痛点**：供应商提交生产件批准资料、质量工程师审核
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| go-admin | Golang 后台管理脚手架 | https://github.com/go-admin-team/go-admin |
+| ERPNext | 开源 ERP（制造/贸易/财务） | https://github.com/frappe/erpnext |
 
 
 ## 技术栈要求
 
-- 主体底座：go-admin —— Go + Gin + GORM；前端 Vue2/3 + Element；MySQL；Casbin 权限
+- 主体底座：ERPNext —— Python 3 + Frappe 框架；数据库 MariaDB；缓存 Redis
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

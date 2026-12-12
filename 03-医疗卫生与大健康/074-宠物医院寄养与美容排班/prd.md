@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | Novu |
+| 03 医疗卫生与大健康 | Immich |
 
 **核心定制痛点**：笼位占用视图、喂食/遛狗打卡、主子照片推送
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Novu | 开源通知基础设施（Node） | https://github.com/novuhq/novu |
+| Immich | 开源自托管照片管理（Node/TS） | https://github.com/immich-app/immich |
 
 
 ## 技术栈要求
 
-- 主体底座：Novu —— Node.js + NestJS + React；MongoDB + Redis；邮件/短信/推送/站内信统一编排
+- 主体底座：Immich —— TypeScript + Svelte + NestJS + PostgreSQL + ML；相册/人脸识别/地图
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

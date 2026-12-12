@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | OrangeHRM |
+| 14 律所、会计师与专业服务 | OpenL Tablets |
 
 **核心定制痛点**：案源提成/办案提成/公共成本分摊复杂公式
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| OrangeHRM | 开源人力资源管理（PHP） | https://github.com/orangehrm/orangehrm |
+| OpenL Tablets | 业务规则引擎（Java，Excel 决策表） | https://github.com/openl-tablets/openl-tablets |
 | 公式/报价引擎（实现建议） | 规则与公式后台可配置（建议表达式引擎如 Aviator/expr），结果留痕可复核 | — |
 
 ## 技术栈要求
 
-- 主体底座：OrangeHRM —— PHP + Symfony + Vue；MySQL/MariaDB；人事/考勤/休假/绩效/招聘
+- 主体底座：OpenL Tablets —— Java + Spring + WebStudio；Excel 规则表/REST 发布/版本管理
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

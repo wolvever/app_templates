@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | PrestaShop |
+| 18 跨境贸易与外贸工厂 | Solidus |
 
 **核心定制痛点**：汇总各收款工具余额、结汇汇率损益核算
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| PrestaShop | 国际主流开源商城（PHP） | https://github.com/PrestaShop/PrestaShop |
+| Solidus | Ruby 电商平台 | https://github.com/solidusio/solidus |
 
 
 ## 技术栈要求
 
-- 主体底座：PrestaShop —— PHP 8 + Symfony；MySQL；主题与模块生态成熟
+- 主体底座：Solidus —— Ruby on Rails；PostgreSQL；API 优先可定制
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | RuoYi-Vue-Plus |
+| 19 公益组织、协会与社团 | Zulip |
 
 **核心定制痛点**：民政局年检清单逐项落实、审计报告归档
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| RuoYi-Vue-Plus | RuoYi 增强版脚手架（dromara） | https://github.com/dromara/RuoYi-Vue-Plus |
+| Zulip | 话题式团队 IM（Python） | https://github.com/zulip/zulip |
 
 
 ## 技术栈要求
 
-- 主体底座：RuoYi-Vue-Plus —— Spring Boot + MyBatis-Plus + Vue3；MySQL + Redis；Sa-Token
+- 主体底座：Zulip —— Python + Django + React；PostgreSQL + Redis + RabbitMQ；流-话题双维度
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

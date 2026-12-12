@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 15 汽车、出行与后市场 | Indico |
+| 15 汽车、出行与后市场 | Blitz.js |
 
 **核心定制痛点**：厂商媒体车借还日历、违章/油费/损伤交接
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Indico | CERN 开源会议/活动管理平台（Python） | https://github.com/indico/indico |
+| Blitz.js | 全栈 React 框架（约定式 CRUD） | https://github.com/blitz-js/blitz |
 
 
 ## 技术栈要求
 
-- 主体底座：Indico —— Python + Flask + React；PostgreSQL + Redis；会议/议程/摘要评审/注册签到
+- 主体底座：Blitz.js —— Next.js 全栈 + Prisma ORM；数据库 PostgreSQL/MySQL
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 10 政务、园区与公共事业 | Yudao |
+| 10 政务、园区与公共事业 | pig |
 
 **核心定制痛点**：创业团队工位图、法务/财税服务券核销
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Yudao | 企业级后台（单体）；微服务版见 yudao-cloud | https://github.com/YunaiV/ruoyi-vue-pro |
+| pig | Spring Cloud 微服务脚手架 | https://github.com/pig-mesh/pig |
 | 平面图/网格交互（实现建议） | SVG/Canvas 渲染平面图（展位/铺位/工位/冻存盒），支持点选、缩放与状态着色 | — |
 
 ## 技术栈要求
 
-- 主体底座：Yudao —— 后端 Java 8/17 + Spring Boot（单体）或 Spring Cloud（yudao-cloud）；前端 Vue 3 + Element Plus；数据库 MySQL；缓存 Redis
+- 主体底座：pig —— Spring Cloud + Spring Boot + Vue3 + Element Plus；MySQL + Redis；Sa-Token 权限
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

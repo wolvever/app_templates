@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | Akaunting |
+| 14 律所、会计师与专业服务 | Frappe Books |
 
 **核心定制痛点**：举证期/上诉期/执行期倒计时、防重大执业事故
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Akaunting | 开源在线会计（PHP） | https://github.com/akaunting/akaunting |
+| Frappe Books | 开源桌面/在线会计（Frappe） | https://github.com/frappe/books |
 
 
 ## 技术栈要求
 
-- 主体底座：Akaunting —— PHP + Laravel + Vue；MySQL；发票/账单/费用/报表/多公司
+- 主体底座：Frappe Books —— Python + Frappe + Vue；SQLite/MariaDB；发票/账单/报表/复式记账
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

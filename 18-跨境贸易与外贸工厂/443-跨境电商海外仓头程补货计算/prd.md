@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | PrestaShop |
+| 18 跨境贸易与外贸工厂 | Solidus |
 
 **核心定制痛点**：结合海运时效/日销/安全库存、自动算补货量
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| PrestaShop | 国际主流开源商城（PHP） | https://github.com/PrestaShop/PrestaShop |
+| Solidus | Ruby 电商平台 | https://github.com/solidusio/solidus |
 | 公式/报价引擎（实现建议） | 规则与公式后台可配置（建议表达式引擎如 Aviator/expr），结果留痕可复核 | — |
 
 ## 技术栈要求
 
-- 主体底座：PrestaShop —— PHP 8 + Symfony；MySQL；主题与模块生态成熟
+- 主体底座：Solidus —— Ruby on Rails；PostgreSQL；API 优先可定制
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

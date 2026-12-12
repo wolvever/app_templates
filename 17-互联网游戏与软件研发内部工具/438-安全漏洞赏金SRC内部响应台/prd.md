@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | Appsmith |
+| 17 互联网、游戏与软件研发内部工具 | Casdoor |
 
 **核心定制痛点**：白帽子提交漏洞、安全团队定级定损与发奖金
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| Casdoor | 国产开源 UI 优先 SSO（Go） | https://github.com/casdoor/casdoor |
 
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：Casdoor —— Go + React；MySQL/PostgreSQL；OIDC/SAML/CAS + 多应用管理
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

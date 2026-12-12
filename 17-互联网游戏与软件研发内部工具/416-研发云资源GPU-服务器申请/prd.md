@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | Appsmith |
+| 17 互联网、游戏与软件研发内部工具 | Plane |
 
 **核心定制痛点**：按项目组审批算力额度、闲置机器自动回收提醒
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
+| Plane | 开源项目管理（Jira/Linear 替代） | https://github.com/makeplane/plane |
 
 
 ## 技术栈要求
 
-- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
+- 主体底座：Plane —— Python (Django) 后端 + Next.js 前端；数据库 PostgreSQL；Redis 队列
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

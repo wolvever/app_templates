@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | farmOS |
+| 11 农业、畜牧与食品溯源 | FISCO BCOS |
 
 **核心定制痛点**：地块施肥/打药记录、安全间隔期倒计时提醒
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| farmOS | 开源农场管理（Drupal/PHP） | https://github.com/farmOS/farmOS |
+| FISCO BCOS | 国产开源区块链底层平台（微众银行） | https://github.com/FISCO-BCOS/FISCO-BCOS |
 | 移动 H5 端（实现建议） | 移动优先 H5（Vue/React），微信内可用；复用同一后端 API | — |
 
 ## 技术栈要求
 
-- 主体底座：farmOS —— PHP + Drupal；PostgreSQL + PostGIS；地块/种植/养殖/投入品记录
+- 主体底座：FISCO BCOS —— C++ 核心 + Java SDK；国密支持；联盟链存证/溯源/合约
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

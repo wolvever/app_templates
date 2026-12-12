@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | MRBS |
+| 01 高等教育与科研院所 | Cal.com |
 
 **核心定制痛点**：查重对接、回避规则、答辩教室与评委冲突检测
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| MRBS | 会议室预约系统（PHP） | https://github.com/meeting-room-booking-system/mrbs |
+| Cal.com | 开源预约调度（原 cal.com 仓库，现名 cal.diy） | https://github.com/calcom/cal.diy |
 
 
 ## 技术栈要求
 
-- 主体底座：MRBS —— PHP + MySQL/PostgreSQL；房间日历 + 冲突检测 + 周期预约
+- 主体底座：Cal.com —— Next.js + tRPC + Prisma；数据库 PostgreSQL；支持 CalDAV/视频会议集成
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

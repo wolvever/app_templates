@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | Attendize |
+| 13 传媒、广告与 MCN 机构 | Appsmith |
 
 **核心定制痛点**：商家发置换需求、达人报名筛选、交稿核销
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Attendize | 开源活动票务（PHP） | https://github.com/Attendize/Attendize |
+| Appsmith | 内部工具低代码平台（拖拽生成管理面板） | https://github.com/appsmithorg/appsmith |
 
 
 ## 技术栈要求
 
-- 主体底座：Attendize —— PHP + Laravel；MySQL；活动页 + 售票 + 签到 App
+- 主体底座：Appsmith —— Java 后端 + React 前端；MongoDB 存应用定义；直连 MySQL/PostgreSQL/REST
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

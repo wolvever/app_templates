@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | NetBox |
+| 03 医疗卫生与大健康 | JeeSite |
 
 **核心定制痛点**：科室称重扫码、暂存间入库、环保联单核对
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NetBox | 网络与基础设施资源台账（Python） | https://github.com/netbox-community/netbox |
+| JeeSite | Java EE 快速开发平台 | https://github.com/thinkgem/jeesite |
 
 
 ## 技术栈要求
 
-- 主体底座：NetBox —— Python + Django；PostgreSQL + Redis；IPAM/DCIM/电路/虚拟化
+- 主体底座：JeeSite —— Spring Boot + Beetl 模板 + 代码生成；MySQL/Oracle；前后端一体
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | Directus |
+| 13 传媒、广告与 MCN 机构 | PhotoPrism |
 
 **核心定制痛点**：爆款拆解标签、分镜脚本库、AI 辅助改写
 
@@ -14,23 +14,23 @@
 - **分镜脚本库**：作为核心功能提供，流程与字段可按本单位规则配置
 - **AI 辅助改写**：接入 AI 能力做识别、摘要或匹配，结果须人工确认后入库
 
-### 通用管理功能（知识库与文档基线）
+### 通用管理功能（内容门户基线）
 
-- 文档版本管理与变更对比
-- 全文检索，结果高亮关键词
-- 标签与多级目录管理
-- 阅读权限控制与访问水印
+- 内容后台可视化编辑（CMS），非技术人员可维护
+- 多栏目导航与全站搜索
+- SEO 基础：自定义标题/描述、sitemap、分享卡片
+- 访问统计与热门内容排行
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Directus | 数据库直连的无头 CMS/数据管理平台 | https://github.com/directus/directus |
+| PhotoPrism | 开源 AI 照片管理（Go） | https://github.com/photoprism/photoprism |
 
 
 ## 技术栈要求
 
-- 主体底座：Directus —— Node.js 18+；Vue 3 管理端；数据库 PostgreSQL/MySQL/SQLite/SQL Server；自动生成 REST/GraphQL API
+- 主体底座：PhotoPrism —— Go + TensorFlow 分类 + Vue；MySQL/MariaDB/SQLite；人脸识别/地图/相册
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -48,14 +48,15 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/knowledge.md](../../docs/design/knowledge.md)（知识库与文档）。
+完整基线见 [docs/design/portal.md](../../docs/design/portal.md)（内容门户）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "创作者灵感到成片素材库 · 知识库与文档"
+name: "创作者灵感到成片素材库 · 内容门户"
 colors:
   primary: "#7C3AED"
   on-primary: "#FFFFFF"
+  primary-dark: "#6931C9"
   background: "#FFFFFF"
   surface: "#F7F7F8"
   on-surface: "#1A1C1E"
@@ -64,28 +65,28 @@ colors:
 typography:
   headline-lg:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 24px
+    fontSize: 28px
     fontWeight: 600
-    lineHeight: 1.3
+    lineHeight: 1.25
   headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 18px
+    fontSize: 20px
     fontWeight: 600
-    lineHeight: 1.4
+    lineHeight: 1.35
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 16px
     fontWeight: 400
-    lineHeight: 1.8
-  code-sm:
-    fontFamily: "JetBrains Mono, SFMono-Regular, Consolas, monospace"
+    lineHeight: 1.7
+  label-sm:
+    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 13px
     fontWeight: 400
-    lineHeight: 1.6
+    lineHeight: 1.4
 rounded:
   sm: 4px
-  md: 6px
-  lg: 12px
+  md: 8px
+  lg: 16px
   full: 9999px
 spacing:
   unit: 8px
@@ -104,26 +105,25 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  toc-link:
-    textColor: "{colors.on-surface-variant}"
-    typography: "{typography.body-md}"
-    padding: 4px 12px
-  toc-link-active:
-    textColor: "{colors.primary}"
-  callout:
-    backgroundColor: "{colors.surface}"
+  nav-link:
     textColor: "{colors.on-surface}"
-    rounded: "{rounded.md}"
-    padding: 16px
+    typography: "{typography.label-sm}"
+    padding: 8px 16px
+  nav-link-active:
+    textColor: "{colors.primary}"
+  card:
+    backgroundColor: "{colors.surface}"
+    rounded: "{rounded.lg}"
+    padding: "{spacing.card-padding}"
 ```
 
 ### 设计要点
 
 - 提供 @media print 打印样式：单据按 A4/A5 版式排版，隐藏界面元素，条码清晰可扫
-- 阅读优先：正文 16px、行高 1.8，行长控制在 60–80 字符
-- 目录（TOC）常驻，当前阅读位置高亮
-- 代码块、表格、引用样式明确区分，代码一键复制
-- 全局搜索入口可见，结果页高亮关键词
+- 内容为王：首屏突出核心信息与服务入口，一级导航不超过 7 项
+- 正文 16px、行高 1.7，长文阅读舒适；注意中文标点避头尾
+- 卡片式信息组织，卡片内边距不小于 24px，图片统一比例裁切
+- 移动优先的自适应布局，打印样式隐藏导航与装饰
 
 ---
 

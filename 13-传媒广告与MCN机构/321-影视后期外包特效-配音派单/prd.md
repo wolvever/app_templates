@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | Plane |
+| 13 传媒、广告与 MCN 机构 | Peppermint |
 
 **核心定制痛点**：按镜头拆分任务、外包商交片审核与按秒结算
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Plane | 开源项目管理（Jira/Linear 替代） | https://github.com/makeplane/plane |
+| Peppermint | 开源工单管理（Node） | https://github.com/Peppermint-Lab/peppermint |
 
 
 ## 技术栈要求
 
-- 主体底座：Plane —— Python (Django) 后端 + Next.js 前端；数据库 PostgreSQL；Redis 队列
+- 主体底座：Peppermint —— Node.js + NestJS + React + PostgreSQL；工单/内部备注/邮件
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

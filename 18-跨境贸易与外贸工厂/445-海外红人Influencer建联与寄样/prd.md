@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | listmonk |
+| 18 跨境贸易与外贸工厂 | Mailtrain |
 
 **核心定制痛点**：批量跟进邮件、寄样物流追踪、佣金/固定费结算
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| listmonk | 开源邮件/短信群发（Go） | https://github.com/knadh/listmonk |
+| Mailtrain | 开源自托管邮件营销（Node） | https://github.com/Mailtrain-org/mailtrain |
 
 
 ## 技术栈要求
 
-- 主体底座：listmonk —— Go + React；PostgreSQL；名单/模板/活动/统计
+- 主体底座：Mailtrain —— Node.js + React + MySQL + Redis；名单/模板/活动/RSS 推送
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

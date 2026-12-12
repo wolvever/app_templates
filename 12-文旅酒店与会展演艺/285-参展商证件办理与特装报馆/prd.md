@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 12 文旅、酒店与会展演艺 | QloApps |
+| 12 文旅、酒店与会展演艺 | Dify |
 
 **核心定制痛点**：展商提交搭建图纸、安全审核、施工证核发
 
@@ -14,23 +14,24 @@
 - **安全审核**：线上提交申请，多级审批流程可配置，支持驳回、加签与全程留痕
 - **施工证核发**：作为核心功能提供，流程与字段可按本单位规则配置
 
-### 通用管理功能（预约与日历基线）
+### 通用管理功能（企业管理后台基线）
 
-- 资源/人员日历维护，支持节假日与例外日
-- 预约规则配置：时段、容量、提前量、黑名单
-- 预约审核、改期与取消策略可配置
-- 到场核销/签到，爽约自动记录
+- 角色权限（RBAC）与菜单级、按钮级权限控制
+- 操作日志与登录日志，关键动作可追溯
+- Excel 批量导入导出，导入前校验并生成错误报告
+- 列表多条件筛选、列显示配置与排序记忆
+- 系统参数与数据字典后台可配置
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| QloApps | 开源酒店预订与客房管理（PHP） | https://github.com/Qloapps/QloApps |
+| Dify | LLM 应用平台（AI 审核/抽取/问答） | https://github.com/langgenius/dify |
 
 
 ## 技术栈要求
 
-- 主体底座：QloApps —— PHP + Symfony 组件（PrestaShop 衍生）；MySQL；房型/库存/预订/前台
+- 主体底座：Dify —— Python (Flask) 后端 + React 前端；PostgreSQL + 向量库；支持主流 LLM 与私有化模型
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -46,15 +47,16 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/booking.md](../../docs/design/booking.md)（预约与日历）。
+完整基线见 [docs/design/admin.md](../../docs/design/admin.md)（企业管理后台）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "参展商证件办理与特装报馆 · 预约与日历"
+name: "参展商证件办理与特装报馆 · 企业管理后台"
 colors:
   primary: "#C026D3"
   on-primary: "#FFFFFF"
   primary-light: "#F7E5FA"
+  primary-dark: "#A320B3"
   background: "#F5F6F8"
   surface: "#FFFFFF"
   on-surface: "#1F2329"
@@ -63,11 +65,16 @@ colors:
   error: "#D83931"
   success: "#2EA121"
 typography:
-  headline-md:
+  headline-lg:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 18px
+    fontSize: 20px
     fontWeight: 600
     lineHeight: 1.4
+  headline-md:
+    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
+    fontSize: 16px
+    fontWeight: 600
+    lineHeight: 1.5
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 14px
@@ -100,26 +107,28 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  slot-cell:
+  button-primary:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.on-primary}"
+    rounded: "{rounded.md}"
+    height: 32px
+    padding: 0 16px
+  button-primary-hover:
+    backgroundColor: "{colors.primary-dark}"
+  data-table-row:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.on-surface}"
+    height: 40px
+  data-table-row-hover:
     backgroundColor: "{colors.primary-light}"
-    textColor: "{colors.primary}"
-    rounded: "{rounded.sm}"
-    height: 48px
-  slot-cell-disabled:
-    backgroundColor: "{colors.background}"
-    textColor: "{colors.on-surface-variant}"
-  status-chip:
-    rounded: "{rounded.full}"
-    padding: 2px 12px
-    typography: "{typography.label-sm}"
 ```
 
 ### 设计要点
 
-- 日历是首屏主角：空闲/占用/冲突三态用色块加文字双重编码
-- 不可约时段置灰并说明原因（已满/维护/黑名单）
-- 预约流程不超过 3 步：选时段、填信息、得凭证
-- 时区、重复规则与改期政策在确认页清晰展示
+- 表格是核心载体：默认行高 40px，可切换 32px 紧凑模式；长文本省略并提供悬浮全文
+- 页面遵循「查询区 — 表格区 — 分页区」结构；每屏仅一个实心 primary 主按钮
+- 表单按分组卡片组织，必填项前置，错误提示就地显示在字段下方
+- 侧边导航可折叠，面包屑定位当前位置；正文 14px 保证一屏信息密度
 
 ---
 

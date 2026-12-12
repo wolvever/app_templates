@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | ILIAS |
+| 03 医疗卫生与大健康 | Sakai |
 
 **核心定制痛点**：轮转科室排期、出科考试、带教老师评价
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| ILIAS | 德国高校常用 LMS（PHP） | https://github.com/ILIAS-eLearning/ILIAS |
+| Sakai | 高校开源教学平台（Java） | https://github.com/sakaiproject/sakai |
 
 
 ## 技术栈要求
 
-- 主体底座：ILIAS —— PHP 8 + MySQL/MariaDB；课程/测验/调查/SCORM
+- 主体底座：Sakai —— Java + Tomcat；MySQL/Oracle；课程站点/作业/测验/成绩册
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

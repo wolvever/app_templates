@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | Twenty |
+| 04 离散制造与工业生产 | Jitsi Meet |
 
 **核心定制痛点**：客户扫码报修、工程师派单、保内/保外核价
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Twenty | 现代开源 CRM（Node/TS） | https://github.com/twentyhq/twenty |
+| Jitsi Meet | 开源视频会议（Java/JS） | https://github.com/jitsi/jitsi-meet |
 
 
 ## 技术栈要求
 
-- 主体底座：Twenty —— TypeScript + NestJS + React；PostgreSQL；联系人/商机/任务/邮件同步
+- 主体底座：Jitsi Meet —— Java Videobridge + React Web；WebRTC SFU；会议室/录制/直播
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

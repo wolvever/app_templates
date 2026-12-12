@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | Chatwoot |
+| 14 律所、会计师与专业服务 | Horilla |
 
 **核心定制痛点**：送审金额/审定金额/核减率统计、绩效提成核算
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Chatwoot | 开源全渠道客服/在线会话 | https://github.com/chatwoot/chatwoot |
+| Horilla | 开源 HRMS（Python/Django） | https://github.com/horilla-opensource/horilla |
 
 
 ## 技术栈要求
 
-- 主体底座：Chatwoot —— Ruby on Rails + Vue；PostgreSQL + Redis；网页/微信/邮件/社交渠道接入
+- 主体底座：Horilla —— Python + Django；PostgreSQL/MySQL；组织/考勤/绩效/招聘/资产
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

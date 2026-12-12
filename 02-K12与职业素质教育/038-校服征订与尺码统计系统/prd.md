@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | Metabase |
+| 02 K12 与职业/素质教育 | Plausible |
 
 **核心定制痛点**：分男女款式、增订补订、班级汇总与收款核对
 
@@ -25,13 +25,13 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Metabase | 开源 BI 看板（业务库直连建模） | https://github.com/metabase/metabase |
+| Plausible | 开源隐私友好访问统计（Elixir） | https://github.com/plausible/analytics |
 | 动态表单引擎（实现建议） | 字段可视化配置、校验规则、逻辑跳转；低代码底座自带时优先复用 | — |
 | 定制模块（实现建议） | 按业务规则定制的功能模块，字段与流程可配置 | — |
 
 ## 技术栈要求
 
-- 主体底座：Metabase —— Clojure 后端 + React 前端；元数据库 PostgreSQL/MySQL；直连各类 SQL 数据源
+- 主体底座：Plausible —— Elixir + Phoenix + ClickHouse + PostgreSQL；轻量脚本/目标/漏斗
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | Snipe-IT |
+| 01 高等教育与科研院所 | Apache OFBiz |
 
 **核心定制痛点**：校庆/外事接待礼品库存、部门领用额度控制
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Snipe-IT | 开源 IT 资产管理（条码标签/领用归还） | https://github.com/grokability/snipe-it |
+| Apache OFBiz | 开源企业自动化套件（Java，ERP） | https://github.com/apache/ofbiz-framework |
 
 
 ## 技术栈要求
 
-- 主体底座：Snipe-IT —— PHP 8 + Laravel；数据库 MySQL/MariaDB；内置条码/二维码标签打印
+- 主体底座：Apache OFBiz —— Java + Groovy + Freemarker；Derby/MySQL/PostgreSQL；电商/订单/库存/会计
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

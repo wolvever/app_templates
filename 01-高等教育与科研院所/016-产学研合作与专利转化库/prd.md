@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | Grav |
+| 01 高等教育与科研院所 | Halo |
 
 **核心定制痛点**：专利展示门户、企业需求对接、转化收益分配
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Grav |  flat-file CMS（PHP，免数据库） | https://github.com/getgrav/grav |
+| Halo | 国产开源建站工具（Java） | https://github.com/halo-dev/halo |
 | 检索组件（实现建议） | 多条件组合检索；数据量大时引入 Meilisearch/Elasticsearch | — |
 
 ## 技术栈要求
 
-- 主体底座：Grav —— PHP 8 + 文件存储；Markdown 内容；插件主题体系
+- 主体底座：Halo —— Java 17 + Spring Boot + Vue3 管理端；H2/MySQL/PostgreSQL；主题插件生态
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

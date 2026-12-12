@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | Budibase |
+| 17 互联网、游戏与软件研发内部工具 | JHipster |
 
 **核心定制痛点**：防止代理商撞单、商机报备审核与有效期倒计时
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Budibase | 内部工具低代码平台 | https://github.com/Budibase/budibase |
+| JHipster | 全栈应用生成器（Java + 现代前端） | https://github.com/jhipster/generator-jhipster |
 
 
 ## 技术栈要求
 
-- 主体底座：Budibase —— Node.js + Svelte；内置 CouchDB，支持外部 SQL 数据源
+- 主体底座：JHipster —— Java + Spring Boot + Angular/React/Vue 任选；SQL/NoSQL 多库；生成即生产级
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

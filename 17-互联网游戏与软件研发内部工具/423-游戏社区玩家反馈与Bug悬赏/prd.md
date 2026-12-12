@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | NodeBB |
+| 17 互联网、游戏与软件研发内部工具 | Lobsters |
 
 **核心定制痛点**：玩家提交 Bug 录屏、核实后自动发游戏内礼包码
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| NodeBB | Node.js 现代论坛 | https://github.com/NodeBB/NodeBB |
+| Lobsters | 链接聚合社区（Ruby） | https://github.com/lobsters/lobsters |
 
 
 ## 技术栈要求
 
-- 主体底座：NodeBB —— Node.js + Redis/MongoDB/PostgreSQL；实时帖子流；插件体系
+- 主体底座：Lobsters —— Ruby on Rails + MariaDB；链接/评论/标签/邀请制
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

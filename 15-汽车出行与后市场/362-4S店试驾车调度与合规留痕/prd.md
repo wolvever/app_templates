@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 15 汽车、出行与后市场 | OpenSign |
+| 15 汽车、出行与后市场 | GraphHopper |
 
 **核心定制痛点**：驾照拍照核验、试驾协议电子签、试驾路线记录
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| OpenSign | 开源自托管电子签（Node/React） | https://github.com/OpenSignLabs/OpenSign |
+| GraphHopper | 开源路线规划引擎（Java） | https://github.com/graphhopper/graphhopper |
 | 移动 H5 端（实现建议） | 移动优先 H5（Vue/React），微信内可用；复用同一后端 API | — |
 
 ## 技术栈要求
 
-- 主体底座：OpenSign —— Node.js + Express + React；MongoDB；PDF 签署流/多方签署/审计轨迹
+- 主体底座：GraphHopper —— Java + OSM 数据；驾车/骑行/步行路径；矩阵/等时圈 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

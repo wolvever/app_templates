@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 15 汽车、出行与后市场 | SuiteCRM |
+| 15 汽车、出行与后市场 | ToolJet |
 
 **核心定制痛点**：银行/保司返点政策多变、销售顾问提成核算
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| SuiteCRM | 老牌开源 CRM（PHP） | https://github.com/salesagility/SuiteCRM |
+| ToolJet | 内部工具低代码平台 | https://github.com/ToolJet/ToolJet |
 
 
 ## 技术栈要求
 
-- 主体底座：SuiteCRM —— PHP 8 + SugarCRM 血统；MySQL/MariaDB；销售/营销/服务/工作流
+- 主体底座：ToolJet —— NestJS + React；数据库 PostgreSQL；拖拽生成，支持 JS 扩展
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

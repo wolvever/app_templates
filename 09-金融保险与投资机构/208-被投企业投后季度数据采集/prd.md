@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | Apache Superset |
+| 09 金融、保险与投资机构 | CommCare |
 
 **核心定制痛点**：被投公司 CFO 定时填报财报、自动生成组合看板
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Apache Superset | 开源 BI 可视化平台 | https://github.com/apache/superset |
+| CommCare | 移动数据采集与个案管理（Python，公益/公卫） | https://github.com/dimagi/commcare-hq |
 
 
 ## 技术栈要求
 
-- 主体底座：Apache Superset —— Python (Flask) + React；元数据库 PostgreSQL/MySQL；对接 Druid/ClickHouse/各类 SQL
+- 主体底座：CommCare —— Python + Django + PostgreSQL + CouchDB；移动端表单采集/个案跟踪
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | farmOS |
+| 11 农业、畜牧与食品溯源 | Grist |
 
 **核心定制痛点**：农户赊账台账、签字留证、到期催收
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| farmOS | 开源农场管理（Drupal/PHP） | https://github.com/farmOS/farmOS |
+| Grist | 开源关系型电子表格（Node） | https://github.com/gristlabs/grist-core |
 
 
 ## 技术栈要求
 
-- 主体底座：farmOS —— PHP + Drupal；PostgreSQL + PostGIS；地块/种植/养殖/投入品记录
+- 主体底座：Grist —— TypeScript + SQLite/PostgreSQL；Python 公式列/权限到行列/自托管
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | RuoYi-Vue-Plus |
+| 13 传媒、广告与 MCN 机构 | Django |
 
 **核心定制痛点**：中奖名单核验、收货地址去重、奖品发放追踪
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| RuoYi-Vue-Plus | RuoYi 增强版脚手架（dromara） | https://github.com/dromara/RuoYi-Vue-Plus |
+| Django | Python 主流 Web 框架（自带 admin 后台） | https://github.com/django/django |
 
 
 ## 技术栈要求
 
-- 主体底座：RuoYi-Vue-Plus —— Spring Boot + MyBatis-Plus + Vue3；MySQL + Redis；Sa-Token
+- 主体底座：Django —— Python 3 + Django 5；ORM/admin/认证/表单开箱；PostgreSQL/MySQL/SQLite
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

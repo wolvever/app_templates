@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | Zabbix |
+| 09 金融、保险与投资机构 | Checkmk |
 
 **核心定制痛点**：设备实地拍照定位、运行状态评估、风险预警
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Zabbix | 企业级开源监控（C/PHP） | https://github.com/zabbix/zabbix |
+| Checkmk | 开源基础设施与应用监控（Python/C++） | https://github.com/Checkmk/checkmk |
 | 移动 H5 端（实现建议） | 移动优先 H5（Vue/React），微信内可用；复用同一后端 API | — |
 
 ## 技术栈要求
 
-- 主体底座：Zabbix —— C 服务端 + PHP 前端；MySQL/PostgreSQL；Agent/SNMP/模板/告警
+- 主体底座：Checkmk —— Python/C++ 核心 + 自动发现；2000+ 插件；告警/报表
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

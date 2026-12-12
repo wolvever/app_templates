@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 05 流程工业与能源化工 | Omeka |
+| 05 流程工业与能源化工 | ArchiveSpace |
 
 **核心定制痛点**：接害岗位清单、定期职业病体检提醒与复查
 
@@ -13,23 +13,23 @@
 - **接害岗位清单**：结构化台账管理，支持附件上传、关键字检索、批量导入导出与定期归档
 - **定期职业病体检提醒与复查**：阈值与规则可配置，到期或超标自动推送站内/短信/企业微信通知，支持升级机制
 
-### 通用管理功能（内容门户基线）
+### 通用管理功能（知识库与文档基线）
 
-- 内容后台可视化编辑（CMS），非技术人员可维护
-- 多栏目导航与全站搜索
-- SEO 基础：自定义标题/描述、sitemap、分享卡片
-- 访问统计与热门内容排行
+- 文档版本管理与变更对比
+- 全文检索，结果高亮关键词
+- 标签与多级目录管理
+- 阅读权限控制与访问水印
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Omeka | 数字馆藏/特藏展示平台（PHP） | https://github.com/omeka/Omeka |
+| ArchiveSpace | 开源档案管理系统（Ruby/JRuby） | https://github.com/archivesspace/archivesspace |
 
 
 ## 技术栈要求
 
-- 主体底座：Omeka —— PHP + Zend + MySQL；Dublin Core 元数据；展览/藏品/档案展示
+- 主体底座：ArchiveSpace —— JRuby on Rails + Solr + MySQL；档案著录/层级/检索/报告
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -45,15 +45,14 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/portal.md](../../docs/design/portal.md)（内容门户）。
+完整基线见 [docs/design/knowledge.md](../../docs/design/knowledge.md)（知识库与文档）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "职业卫生与员工体检档案 · 内容门户"
+name: "职业卫生与员工体检档案 · 知识库与文档"
 colors:
   primary: "#B45309"
   on-primary: "#FFFFFF"
-  primary-dark: "#994708"
   background: "#FFFFFF"
   surface: "#F7F7F8"
   on-surface: "#1A1C1E"
@@ -62,28 +61,28 @@ colors:
 typography:
   headline-lg:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 28px
+    fontSize: 24px
     fontWeight: 600
-    lineHeight: 1.25
+    lineHeight: 1.3
   headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 20px
+    fontSize: 18px
     fontWeight: 600
-    lineHeight: 1.35
+    lineHeight: 1.4
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 16px
     fontWeight: 400
-    lineHeight: 1.7
-  label-sm:
-    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
+    lineHeight: 1.8
+  code-sm:
+    fontFamily: "JetBrains Mono, SFMono-Regular, Consolas, monospace"
     fontSize: 13px
     fontWeight: 400
-    lineHeight: 1.4
+    lineHeight: 1.6
 rounded:
   sm: 4px
-  md: 8px
-  lg: 16px
+  md: 6px
+  lg: 12px
   full: 9999px
 spacing:
   unit: 8px
@@ -102,24 +101,25 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  nav-link:
-    textColor: "{colors.on-surface}"
-    typography: "{typography.label-sm}"
-    padding: 8px 16px
-  nav-link-active:
+  toc-link:
+    textColor: "{colors.on-surface-variant}"
+    typography: "{typography.body-md}"
+    padding: 4px 12px
+  toc-link-active:
     textColor: "{colors.primary}"
-  card:
+  callout:
     backgroundColor: "{colors.surface}"
-    rounded: "{rounded.lg}"
-    padding: "{spacing.card-padding}"
+    textColor: "{colors.on-surface}"
+    rounded: "{rounded.md}"
+    padding: 16px
 ```
 
 ### 设计要点
 
-- 内容为王：首屏突出核心信息与服务入口，一级导航不超过 7 项
-- 正文 16px、行高 1.7，长文阅读舒适；注意中文标点避头尾
-- 卡片式信息组织，卡片内边距不小于 24px，图片统一比例裁切
-- 移动优先的自适应布局，打印样式隐藏导航与装饰
+- 阅读优先：正文 16px、行高 1.8，行长控制在 60–80 字符
+- 目录（TOC）常驻，当前阅读位置高亮
+- 代码块、表格、引用样式明确区分，代码一键复制
+- 全局搜索入口可见，结果页高亮关键词
 
 ---
 

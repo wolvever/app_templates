@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | Solidus |
+| 18 跨境贸易与外贸工厂 | Spree |
 
 **核心定制痛点**：关键词/外观专利库比对、上架前合规审核
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Solidus | Ruby 电商平台 | https://github.com/solidusio/solidus |
+| Spree | Ruby 电商平台（API 优先） | https://github.com/spree/spree |
 
 
 ## 技术栈要求
 
-- 主体底座：Solidus —— Ruby on Rails；PostgreSQL；API 优先可定制
+- 主体底座：Spree —— Ruby on Rails；PostgreSQL/MySQL；REST/GraphQL/Storefront
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

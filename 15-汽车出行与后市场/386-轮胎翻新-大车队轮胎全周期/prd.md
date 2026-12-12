@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 15 汽车、出行与后市场 | Gin-Vue-Admin |
+| 15 汽车、出行与后市场 | Budibase |
 
 **核心定制痛点**：轮胎编号追踪、换位/修补/磨耗深度记录
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Gin-Vue-Admin | Golang 全栈后台脚手架 | https://github.com/flipped-aurora/gin-vue-admin |
+| Budibase | 内部工具低代码平台 | https://github.com/Budibase/budibase |
 
 
 ## 技术栈要求
 
-- 主体底座：Gin-Vue-Admin —— Go + Gin + GORM + Vue3 + Element Plus；MySQL + Redis；JWT + Casbin
+- 主体底座：Budibase —— Node.js + Svelte；内置 CouchDB，支持外部 SQL 数据源
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

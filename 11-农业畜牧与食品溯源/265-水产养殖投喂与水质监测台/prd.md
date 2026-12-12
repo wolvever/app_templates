@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | farmOS |
+| 11 农业、畜牧与食品溯源 | pig |
 
 **核心定制痛点**：塘口溶氧/pH 录入、饵料系数自动测算
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| farmOS | 开源农场管理（Drupal/PHP） | https://github.com/farmOS/farmOS |
+| pig | Spring Cloud 微服务脚手架 | https://github.com/pig-mesh/pig |
 
 
 ## 技术栈要求
 
-- 主体底座：farmOS —— PHP + Drupal；PostgreSQL + PostGIS；地块/种植/养殖/投入品记录
+- 主体底座：pig —— Spring Cloud + Spring Boot + Vue3 + Element Plus；MySQL + Redis；Sa-Token 权限
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

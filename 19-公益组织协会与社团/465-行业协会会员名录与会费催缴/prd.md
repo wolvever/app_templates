@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | Galette |
+| 19 公益组织、协会与社团 | CommCare |
 
 **核心定制痛点**：理事/副会长/普通会员分级、年度会费提醒与开票
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Galette | 轻量协会会员管理（PHP） | https://github.com/galette/galette |
+| CommCare | 移动数据采集与个案管理（Python，公益/公卫） | https://github.com/dimagi/commcare-hq |
 | 门户/展示站点（实现建议） | 以 Next.js/Strapi 实现公开门户：栏目管理、检索、SEO 与移动端自适应 | — |
 
 ## 技术栈要求
 
-- 主体底座：Galette —— PHP + MySQL/PostgreSQL；会员/会费/卡片/邮件
+- 主体底座：CommCare —— Python + Django + PostgreSQL + CouchDB；移动端表单采集/个案跟踪
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

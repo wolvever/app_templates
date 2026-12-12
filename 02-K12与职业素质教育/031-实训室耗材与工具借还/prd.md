@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | Snipe-IT |
+| 02 K12 与职业/素质教育 | Stirling PDF |
 
 **核心定制痛点**：汽修/数控/烹饪耗材领用、损坏赔偿登记
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Snipe-IT | 开源 IT 资产管理（条码标签/领用归还） | https://github.com/grokability/snipe-it |
+| Stirling PDF | 开源 PDF 处理工具站（Java） | https://github.com/Stirling-Tools/Stirling-PDF |
 
 
 ## 技术栈要求
 
-- 主体底座：Snipe-IT —— PHP 8 + Laravel；数据库 MySQL/MariaDB；内置条码/二维码标签打印
+- 主体底座：Stirling PDF —— Java + Spring Boot + Web UI；合并/拆分/转换/压缩/水印/签名
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

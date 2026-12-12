@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 10 政务、园区与公共事业 | Next.js |
+| 10 政务、园区与公共事业 | Frappe Framework |
 
 **核心定制痛点**：多部门报表合并填报、一次录入多表复用
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Next.js | 全栈 Web 框架（门户/H5/工具页） | https://github.com/vercel/next.js |
+| Frappe Framework | 低代码全栈框架（Python，ERPNext 底座） | https://github.com/frappe/frappe |
 
 
 ## 技术栈要求
 
-- 主体底座：Next.js —— React 18+ + TypeScript；SSR/SSG；可部署 Vercel 或 Node/Docker 自托管
+- 主体底座：Frappe Framework —— Python + MariaDB + Redis + Node 构建；元数据驱动表单/报表/权限/工作流
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

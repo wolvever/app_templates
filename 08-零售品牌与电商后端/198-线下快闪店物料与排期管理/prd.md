@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Vendure |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | nopCommerce |
 
 **核心定制痛点**：巡展物料清单、搭建商对接、现场客流录入
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Vendure | 无头电商框架（Node/TS） | https://github.com/vendure-ecommerce/vendure |
+| nopCommerce | .NET 开源商城 | https://github.com/nopSolutions/nopCommerce |
 
 
 ## 技术栈要求
 
-- 主体底座：Vendure —— TypeScript + NestJS + GraphQL；PostgreSQL/MySQL；Angular 管理端
+- 主体底座：nopCommerce —— C# + ASP.NET Core + EF Core；SQL Server；插件体系
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

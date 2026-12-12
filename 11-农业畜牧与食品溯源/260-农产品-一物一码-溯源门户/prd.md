@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | farmOS |
+| 11 农业、畜牧与食品溯源 | Open WebUI |
 
 **核心定制痛点**：消费者扫码看种植基地、检测报告与采收批次
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| farmOS | 开源农场管理（Drupal/PHP） | https://github.com/farmOS/farmOS |
+| Open WebUI | 自托管 LLM 前端（Svelte/Python 后端） | https://github.com/open-webui/open-webui |
 | 溯源页（实现建议） | 一物一码：扫码展示批次全链路记录，页面轻量、无登录可访问 | — |
 
 ## 技术栈要求
 
-- 主体底座：farmOS —— PHP + Drupal；PostgreSQL + PostGIS；地块/种植/养殖/投入品记录
+- 主体底座：Open WebUI —— Svelte + FastAPI；SQLite/PostgreSQL；Ollama/OpenAI 兼容/RAG/工具
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

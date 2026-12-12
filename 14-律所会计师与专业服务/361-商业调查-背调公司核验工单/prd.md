@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | UVdesk |
+| 14 律所、会计师与专业服务 | Trudesk |
 
 **核心定制痛点**：学历/工作履历/诉讼核验分派、背调报告生成
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| UVdesk | 开源帮助台（Symfony） | https://github.com/uvdesk/community-skeleton |
+| Trudesk | 开源帮助台工单（Node） | https://github.com/polonel/trudesk |
 
 
 ## 技术栈要求
 
-- 主体底座：UVdesk —— PHP + Symfony + Vue；MySQL；多渠道工单 + 知识库
+- 主体底座：Trudesk —— Node.js + MongoDB + Socket.io；工单/SLA/实时聊天
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

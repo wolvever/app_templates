@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | Blitz.js |
+| 19 公益组织、协会与社团 | Wasp |
 
 **核心定制痛点**：队员技能/装备台账、突发灾情一键集结报备
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Blitz.js | 全栈 React 框架（约定式 CRUD） | https://github.com/blitz-js/blitz |
+| Wasp | 全栈 Web 应用 DSL（Node + React） | https://github.com/wasp-lang/wasp |
 
 
 ## 技术栈要求
 
-- 主体底座：Blitz.js —— Next.js 全栈 + Prisma ORM；数据库 PostgreSQL/MySQL
+- 主体底座：Wasp —— DSL 编译为 React + Node(Express) + Prisma；PostgreSQL；声明式页面/操作
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | ToolJet |
+| 17 互联网、游戏与软件研发内部工具 | Gitea |
 
 **核心定制痛点**：排查 GPL 等传染性协议、漏洞版本预警
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| ToolJet | 内部工具低代码平台 | https://github.com/ToolJet/ToolJet |
+| Gitea | 轻量开源代码托管（Go） | https://github.com/go-gitea/gitea |
 
 
 ## 技术栈要求
 
-- 主体底座：ToolJet —— NestJS + React；数据库 PostgreSQL；拖拽生成，支持 JS 扩展
+- 主体底座：Gitea —— Go 单二进制 + SQLite/MySQL/PostgreSQL；仓库/issue/PR/Actions 兼容
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

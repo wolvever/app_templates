@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 09 金融、保险与投资机构 | Horilla |
+| 09 金融、保险与投资机构 | DataEase |
 
 **核心定制痛点**：内部研究员提交策略绩效、参数对比与归档
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Horilla | 开源 HRMS（Python/Django） | https://github.com/horilla-opensource/horilla |
+| DataEase | 国产开源 BI 数据可视化（Java） | https://github.com/dataease/dataease |
 
 
 ## 技术栈要求
 
-- 主体底座：Horilla —— Python + Django；PostgreSQL/MySQL；组织/考勤/绩效/招聘/资产
+- 主体底座：DataEase —— Java + Spring Boot + Vue；MySQL/Doris 引擎；拖拽仪表板 + 数据大屏
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

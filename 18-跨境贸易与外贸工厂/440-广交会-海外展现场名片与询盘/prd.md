@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | Twenty |
+| 18 跨境贸易与外贸工厂 | Drools |
 
 **核心定制痛点**：扫码录客户、拍展品图关联、展后一键发跟进信
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Twenty | 现代开源 CRM（Node/TS） | https://github.com/twentyhq/twenty |
+| Drools | Java 规则/决策引擎（Red Hat 系） | https://github.com/kiegroup/drools |
 | 移动 H5 端（实现建议） | 移动优先 H5（Vue/React），微信内可用；复用同一后端 API | — |
 
 ## 技术栈要求
 
-- 主体底座：Twenty —— TypeScript + NestJS + React；PostgreSQL；联系人/商机/任务/邮件同步
+- 主体底座：Drools —— Java + DRL/DMN；可嵌入 Spring Boot；规则流/决策表
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

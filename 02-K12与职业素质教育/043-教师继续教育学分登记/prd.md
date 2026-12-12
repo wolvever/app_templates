@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | Forma LMS |
+| 02 K12 与职业/素质教育 | Frappe LMS |
 
 **核心定制痛点**：外出培训证明上传、校内认定折算、年终汇总
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Forma LMS | 企业培训 LMS（PHP） | https://github.com/formalms/formalms |
+| Frappe LMS | 开源学习管理系统（Python/Frappe） | https://github.com/frappe/lms |
 
 
 ## 技术栈要求
 
-- 主体底座：Forma LMS —— PHP + MySQL；课程/教室培训混合/证书/报表
+- 主体底座：Frappe LMS —— Python + Frappe + Vue；MariaDB；课程/章节/测验/证书/班级
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

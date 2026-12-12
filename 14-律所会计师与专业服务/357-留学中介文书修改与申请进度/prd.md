@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | Halo |
+| 14 律所、会计师与专业服务 | OpenKM |
 
 **核心定制痛点**：选校清单、网申截止日提醒、文书版本对比
 
@@ -14,23 +14,23 @@
 - **网申截止日提醒**：阈值与规则可配置，到期或超标自动推送站内/短信/企业微信通知，支持升级机制
 - **文书版本对比**：版本化管理，历史版本可回溯、可对比
 
-### 通用管理功能（内容门户基线）
+### 通用管理功能（知识库与文档基线）
 
-- 内容后台可视化编辑（CMS），非技术人员可维护
-- 多栏目导航与全站搜索
-- SEO 基础：自定义标题/描述、sitemap、分享卡片
-- 访问统计与热门内容排行
+- 文档版本管理与变更对比
+- 全文检索，结果高亮关键词
+- 标签与多级目录管理
+- 阅读权限控制与访问水印
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Halo | 国产开源建站工具（Java） | https://github.com/halo-dev/halo |
+| OpenKM | 开源文档管理系统（Java） | https://github.com/openkm/document-management-system |
 | 门户/展示站点（实现建议） | 以 Next.js/Strapi 实现公开门户：栏目管理、检索、SEO 与移动端自适应 | — |
 
 ## 技术栈要求
 
-- 主体底座：Halo —— Java 17 + Spring Boot + Vue3 管理端；H2/MySQL/PostgreSQL；主题插件生态
+- 主体底座：OpenKM —— Java + GWT 前端；H2/MySQL/PostgreSQL；全文检索/版本/工作流/预览
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
@@ -46,15 +46,14 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/portal.md](../../docs/design/portal.md)（内容门户）。
+完整基线见 [docs/design/knowledge.md](../../docs/design/knowledge.md)（知识库与文档）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "留学中介文书修改与申请进度 · 内容门户"
+name: "留学中介文书修改与申请进度 · 知识库与文档"
 colors:
   primary: "#1F2937"
   on-primary: "#FFFFFF"
-  primary-dark: "#1A232F"
   background: "#FFFFFF"
   surface: "#F7F7F8"
   on-surface: "#1A1C1E"
@@ -63,28 +62,28 @@ colors:
 typography:
   headline-lg:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 28px
+    fontSize: 24px
     fontWeight: 600
-    lineHeight: 1.25
+    lineHeight: 1.3
   headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 20px
+    fontSize: 18px
     fontWeight: 600
-    lineHeight: 1.35
+    lineHeight: 1.4
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 16px
     fontWeight: 400
-    lineHeight: 1.7
-  label-sm:
-    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
+    lineHeight: 1.8
+  code-sm:
+    fontFamily: "JetBrains Mono, SFMono-Regular, Consolas, monospace"
     fontSize: 13px
     fontWeight: 400
-    lineHeight: 1.4
+    lineHeight: 1.6
 rounded:
   sm: 4px
-  md: 8px
-  lg: 16px
+  md: 6px
+  lg: 12px
   full: 9999px
 spacing:
   unit: 8px
@@ -103,24 +102,25 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  nav-link:
-    textColor: "{colors.on-surface}"
-    typography: "{typography.label-sm}"
-    padding: 8px 16px
-  nav-link-active:
+  toc-link:
+    textColor: "{colors.on-surface-variant}"
+    typography: "{typography.body-md}"
+    padding: 4px 12px
+  toc-link-active:
     textColor: "{colors.primary}"
-  card:
+  callout:
     backgroundColor: "{colors.surface}"
-    rounded: "{rounded.lg}"
-    padding: "{spacing.card-padding}"
+    textColor: "{colors.on-surface}"
+    rounded: "{rounded.md}"
+    padding: 16px
 ```
 
 ### 设计要点
 
-- 内容为王：首屏突出核心信息与服务入口，一级导航不超过 7 项
-- 正文 16px、行高 1.7，长文阅读舒适；注意中文标点避头尾
-- 卡片式信息组织，卡片内边距不小于 24px，图片统一比例裁切
-- 移动优先的自适应布局，打印样式隐藏导航与装饰
+- 阅读优先：正文 16px、行高 1.8，行长控制在 60–80 字符
+- 目录（TOC）常驻，当前阅读位置高亮
+- 代码块、表格、引用样式明确区分，代码一键复制
+- 全局搜索入口可见，结果页高亮关键词
 
 ---
 

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 06 建筑工程与地产物业 | Novu |
+| 06 建筑工程与地产物业 | listmonk |
 
 **核心定制痛点**：快速建单、通知受影响楼栋、处理进度播报
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Novu | 开源通知基础设施（Node） | https://github.com/novuhq/novu |
+| listmonk | 开源邮件/短信群发（Go） | https://github.com/knadh/listmonk |
 
 
 ## 技术栈要求
 
-- 主体底座：Novu —— Node.js + NestJS + React；MongoDB + Redis；邮件/短信/推送/站内信统一编排
+- 主体底座：listmonk —— Go + React；PostgreSQL；名单/模板/活动/统计
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

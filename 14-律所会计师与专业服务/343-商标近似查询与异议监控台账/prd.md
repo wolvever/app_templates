@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | eladmin |
+| 14 律所、会计师与专业服务 | Huginn |
 
 **核心定制痛点**：客户商标库、公告期异议提醒、驳回复审进度
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| eladmin | Java 后台管理脚手架 | https://github.com/elunez/eladmin |
+| Huginn | 开源个人自动化代理（Ruby） | https://github.com/huginn/huginn |
 
 
 ## 技术栈要求
 
-- 主体底座：eladmin —— Spring Boot + JPA + Vue2 + Element UI；MySQL + Redis
+- 主体底座：Huginn —— Ruby on Rails + MySQL/PostgreSQL；网页监控/事件流/通知/集成
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

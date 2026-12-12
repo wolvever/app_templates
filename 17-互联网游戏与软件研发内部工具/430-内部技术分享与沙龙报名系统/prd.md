@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | Attendize |
+| 17 互联网、游戏与软件研发内部工具 | JHipster |
 
 **核心定制痛点**：讲师投稿、员工报名、录屏与 PPT 归档
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Attendize | 开源活动票务（PHP） | https://github.com/Attendize/Attendize |
+| JHipster | 全栈应用生成器（Java + 现代前端） | https://github.com/jhipster/generator-jhipster |
 
 
 ## 技术栈要求
 
-- 主体底座：Attendize —— PHP + Laravel；MySQL；活动页 + 售票 + 签到 App
+- 主体底座：JHipster —— Java + Spring Boot + Angular/React/Vue 任选；SQL/NoSQL 多库；生成即生产级
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

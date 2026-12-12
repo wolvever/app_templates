@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 03 医疗卫生与大健康 | Metabase |
+| 03 医疗卫生与大健康 | Umami |
 
 **核心定制痛点**：科室清点扫码、洗涤厂交接单、破损报废统计
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Metabase | 开源 BI 看板（业务库直连建模） | https://github.com/metabase/metabase |
+| Umami | 开源网站访问统计（Node） | https://github.com/umami-software/umami |
 
 
 ## 技术栈要求
 
-- 主体底座：Metabase —— Clojure 后端 + React 前端；元数据库 PostgreSQL/MySQL；直连各类 SQL 数据源
+- 主体底座：Umami —— Node.js + Next.js + Prisma；PostgreSQL/MySQL；隐私友好的访问分析
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

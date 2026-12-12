@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 06 建筑工程与地产物业 | Focalboard |
+| 06 建筑工程与地产物业 | Taiga |
 
 **核心定制痛点**：投标项目追踪、保证金退还逾期预警
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Focalboard | 开源看板/表格项目管理（Go） | https://github.com/mattermost/focalboard |
+| Taiga | 开源敏捷项目管理（Python） | https://github.com/taigaio/taiga |
 
 
 ## 技术栈要求
 
-- 主体底座：Focalboard —— Go 服务端 + React；SQLite/PostgreSQL/MySQL；看板/表格/画廊视图
+- 主体底座：Taiga —— Python + Django + Angular；PostgreSQL + RabbitMQ；Scrum/看板/史诗/wiki
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

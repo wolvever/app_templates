@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | Senaite |
+| 11 农业、畜牧与食品溯源 | lamp-cloud |
 
 **核心定制痛点**：供应商营业执照/检验报告到期预警、批次关联
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Senaite | 开源 LIMS 实验室信息管理（Python） | https://github.com/senaite/senaite.core |
+| lamp-cloud | Spring Cloud 中后台脚手架 | https://github.com/zuihou/lamp-cloud |
 
 
 ## 技术栈要求
 
-- 主体底座：Senaite —— Python + Plone/Zope；PostgreSQL 可选；样品流转/分析/报告/质控
+- 主体底座：lamp-cloud —— Spring Cloud + Vue3；MySQL + Redis；SaaS 多租户
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 04 离散制造与工业生产 | Cal.com |
+| 04 离散制造与工业生产 | Gitea |
 
 **核心定制痛点**：环境箱/老化炉/EMC 实验室机台预约与排队
 
@@ -23,12 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Cal.com | 开源预约调度（原 cal.com 仓库，现名 cal.diy） | https://github.com/calcom/cal.diy |
+| Gitea | 轻量开源代码托管（Go） | https://github.com/go-gitea/gitea |
 
 
 ## 技术栈要求
 
-- 主体底座：Cal.com —— Next.js + tRPC + Prisma；数据库 PostgreSQL；支持 CalDAV/视频会议集成
+- 主体底座：Gitea —— Go 单二进制 + SQLite/MySQL/PostgreSQL；仓库/issue/PR/Actions 兼容
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

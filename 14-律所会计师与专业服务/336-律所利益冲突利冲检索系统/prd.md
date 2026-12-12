@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | Akaunting |
+| 14 律所、会计师与专业服务 | Typesense |
 
 **核心定制痛点**：案源立案前全所检索原被告/关联方、合规留痕
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Akaunting | 开源在线会计（PHP） | https://github.com/akaunting/akaunting |
+| Typesense | 开源即时搜索引擎（C++） | https://github.com/typesense/typesense |
 | 检索组件（实现建议） | 多条件组合检索；数据量大时引入 Meilisearch/Elasticsearch | — |
 
 ## 技术栈要求
 
-- 主体底座：Akaunting —— PHP + Laravel + Vue；MySQL；发票/账单/费用/报表/多公司
+- 主体底座：Typesense —— C++ 单二进制；容错/分面/向量检索/快照
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

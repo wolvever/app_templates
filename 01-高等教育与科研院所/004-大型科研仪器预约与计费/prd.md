@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | Cal.com |
+| 01 高等教育与科研院所 | Apache OpenMeetings |
 
 **核心定制痛点**：校内外不同费率、课题组经费扣款、准入培训校验
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Cal.com | 开源预约调度（原 cal.com 仓库，现名 cal.diy） | https://github.com/calcom/cal.diy |
+| Apache OpenMeetings | 开源视频会议与在线培训（Java） | https://github.com/apache/openmeetings |
 | 预约/叫号组件（实现建议） | 资源日历 + 冲突检测 + 排队叫号；可复用 Cal.com 的调度内核 | — |
 
 ## 技术栈要求
 
-- 主体底座：Cal.com —— Next.js + tRPC + Prisma；数据库 PostgreSQL；支持 CalDAV/视频会议集成
+- 主体底座：Apache OpenMeetings —— Java + Wicket；MySQL/PostgreSQL；会议/白板/录制/日历
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

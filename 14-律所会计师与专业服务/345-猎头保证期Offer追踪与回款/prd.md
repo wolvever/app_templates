@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | OpenCATS |
+| 14 律所、会计师与专业服务 | eladmin |
 
 **核心定制痛点**：候选人入职满 3 个月提醒、尾款开票催收
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| OpenCATS | 开源招聘 ATS（PHP） | https://github.com/opencats/OpenCATS |
+| eladmin | Java 后台管理脚手架 | https://github.com/elunez/eladmin |
 
 
 ## 技术栈要求
 
-- 主体底座：OpenCATS —— PHP + MySQL；职位/简历/候选人管道/面试
+- 主体底座：eladmin —— Spring Boot + JPA + Vue2 + Element UI；MySQL + Redis
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

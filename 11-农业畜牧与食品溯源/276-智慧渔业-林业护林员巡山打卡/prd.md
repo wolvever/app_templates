@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | Traccar |
+| 11 农业、畜牧与食品溯源 | Kolibri |
 
 **核心定制痛点**：离线 GPS 打卡、火情/盗伐上报
 
@@ -13,23 +13,23 @@
 - **离线 GPS 打卡**：移动端扫码或拍照完成操作，自动记录时间、操作人，可选 GPS 定位留证
 - **火情/盗伐上报**：表单字段可视化配置，移动端随时填报，支持拍照与附件
 
-### 通用管理功能（数据看板与大屏基线）
+### 通用管理功能（表单与测评基线）
 
-- 数据源连接与定时刷新，支持多数据源汇总
-- 图表拖拽配置与布局自定义
-- 指标下钻与图表联动筛选
-- 看板分享链接与查看权限控制
+- 表单字段拖拽配置，支持逻辑跳转与必填校验
+- 答卷/评分自动汇总统计与导出
+- 匿名/实名可配置，防重复提交
+- 微信/链接/二维码多渠道分发
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Traccar | 开源 GPS 定位跟踪（Java） | https://github.com/traccar/traccar |
+| Kolibri | 离线优先学习平台（Python，教育公益） | https://github.com/learningequality/kolibri |
 | 定制模块（实现建议） | 按业务规则定制的功能模块，字段与流程可配置 | — |
 
 ## 技术栈要求
 
-- 主体底座：Traccar —— Java + Jetty + React 前端；MySQL/PostgreSQL/H2；200+ GPS 协议/围栏/报表
+- 主体底座：Kolibri —— Python + Django + Vue；SQLite；课程内容分发/测验/进度，弱网可用
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
@@ -47,33 +47,27 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/dashboard.md](../../docs/design/dashboard.md)（数据看板与大屏）。
+完整基线见 [docs/design/form.md](../../docs/design/form.md)（表单与测评）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "智慧渔业/林业护林员巡山打卡 · 数据看板与大屏"
+name: "智慧渔业/林业护林员巡山打卡 · 表单与测评"
 colors:
-  background: "#0A0F1E"
-  surface: "#131A2E"
-  surface-high: "#1B2440"
-  on-surface: "#DCE3F5"
-  on-surface-variant: "#8C97B8"
-  primary: "#8BAA63"
-  primary-source: "#4D7C0F"
-  outline: "#2A3350"
-  error: "#F2B8B5"
-  success: "#7BD88F"
+  primary: "#4D7C0F"
+  on-primary: "#FFFFFF"
+  primary-light: "#EAEFE2"
+  background: "#F5F6F8"
+  surface: "#FFFFFF"
+  on-surface: "#1F2329"
+  on-surface-variant: "#646A73"
+  outline: "#DEE0E3"
+  error: "#D83931"
 typography:
-  kpi-number:
-    fontFamily: "JetBrains Mono, SFMono-Regular, Consolas, monospace"
-    fontSize: 36px
-    fontWeight: 700
-    lineHeight: 1.1
   headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 20px
+    fontSize: 18px
     fontWeight: 600
-    lineHeight: 1.3
+    lineHeight: 1.4
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 14px
@@ -81,7 +75,7 @@ typography:
     lineHeight: 1.6
   label-sm:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 13px
+    fontSize: 12px
     fontWeight: 400
     lineHeight: 1.4
 rounded:
@@ -106,25 +100,30 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  kpi-card:
+  input-field:
     backgroundColor: "{colors.surface}"
     textColor: "{colors.on-surface}"
     rounded: "{rounded.md}"
-    padding: "{spacing.card-padding}"
-  alert-banner:
-    backgroundColor: "{colors.surface-high}"
-    textColor: "{colors.error}"
+    height: 40px
+    padding: 0 12px
+  input-field-focus:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.on-surface}"
+  button-submit:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.on-primary}"
     rounded: "{rounded.md}"
-    padding: 12px
+    height: 40px
+    padding: 0 24px
 ```
 
 ### 设计要点
 
 - 地图控件层级低于弹层，聚合点随缩放展开，详情面板侧边展开而非全屏覆盖
-- 深色背景降低长时间观看的视觉疲劳；关键指标数字不小于 36px 并使用等宽数字
-- 一屏一主题：每块面板只回答一个业务问题，避免图表堆砌
-- 异常状态用 error 色加图标双重编码，不只依赖颜色
-- 图表色板顺序固定，文本与背景对比度满足 WCAG AA
+- 问题分组呈现并显示进度，长表单支持断点续填
+- 输入框高度不小于 40px，标签置顶，错误就地提示
+- 评分/量表控件触控友好，选项不小于 44px
+- 提交前给摘要确认页，提交后给明确凭证（编号/二维码）
 
 ---
 

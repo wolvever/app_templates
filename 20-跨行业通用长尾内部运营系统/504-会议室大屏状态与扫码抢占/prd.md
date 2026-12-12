@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 20 跨行业通用“长尾内部运营”系统 | JimuReport |
+| 20 跨行业通用“长尾内部运营”系统 | BigBlueButton |
 
 **核心定制痛点**：门外平板显示占用状态、超时未签到自动释放
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| JimuReport | 积木报表/大屏设计器（Java） | https://github.com/jeecgboot/JimuReport |
+| BigBlueButton | 开源在线课堂（Java/Scala） | https://github.com/bigbluebutton/bigbluebutton |
 | 平板终端页（实现建议） | 会议室外平板/门口屏：常驻全屏、定时刷新、远程配置 | — |
 
 ## 技术栈要求
 
-- 主体底座：JimuReport —— Java + Spring Boot + Vue3；MySQL 等数据源；在线设计报表/大屏/打印模板
+- 主体底座：BigBlueButton —— Java/Scala + React 客户端；WebRTC；白板/分组/录制/举手
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

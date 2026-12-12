@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 05 流程工业与能源化工 | Moodle |
+| 05 流程工业与能源化工 | Frappe LMS |
 
 **核心定制痛点**：外包人员资质审核、安全考试、违章扣分
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Moodle | 开源 LMS（课程/考试/证书） | https://github.com/moodle/moodle |
+| Frappe LMS | 开源学习管理系统（Python/Frappe） | https://github.com/frappe/lms |
 
 
 ## 技术栈要求
 
-- 主体底座：Moodle —— PHP 8；数据库 MySQL/PostgreSQL；插件生态丰富
+- 主体底座：Frappe LMS —— Python + Frappe + Vue；MariaDB；课程/章节/测验/证书/班级
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

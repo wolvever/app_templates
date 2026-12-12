@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 13 传媒、广告与 MCN 机构 | Guns |
+| 13 传媒、广告与 MCN 机构 | RuoYi-Cloud |
 
 **核心定制痛点**：负面信息分级、响应口径库、处置进度追踪
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Guns | Java 快速开发平台（后台脚手架） | https://github.com/stylefeng/Guns |
+| RuoYi-Cloud | 微服务版后台脚手架（Spring Cloud） | https://github.com/yangzongzhuan/RuoYi-Cloud |
 
 
 ## 技术栈要求
 
-- 主体底座：Guns —— Spring Boot + Vue + Element UI；MySQL；内置代码生成
+- 主体底座：RuoYi-Cloud —— Spring Cloud + Spring Boot + Vue2 + Element UI；Nacos 注册配置；MySQL + Redis
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

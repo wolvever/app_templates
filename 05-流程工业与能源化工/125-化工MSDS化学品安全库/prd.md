@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 05 流程工业与能源化工 | Activiti |
+| 05 流程工业与能源化工 | Infisical |
 
 **核心定制痛点**：车间扫码查急救措施、理化性质与防护要求
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Activiti | 开源 BPMN 工作流引擎（Java） | https://github.com/Activiti/Activiti |
+| Infisical | 开源密钥/配置管理（Node） | https://github.com/Infisical/infisical |
 
 
 ## 技术栈要求
 
-- 主体底座：Activiti —— Java + Spring Boot 集成；MySQL/PostgreSQL；BPMN 2.0 建模与审批
+- 主体底座：Infisical —— Node.js + Next.js + MongoDB/PostgreSQL；密钥托管/轮换/审计
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

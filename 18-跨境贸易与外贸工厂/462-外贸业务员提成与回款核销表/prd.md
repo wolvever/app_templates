@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | eladmin |
+| 18 跨境贸易与外贸工厂 | Rocket.Chat |
 
 **核心定制痛点**：按实际收汇金额与利润率核算阶梯提成
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| eladmin | Java 后台管理脚手架 | https://github.com/elunez/eladmin |
+| Rocket.Chat | 开源自托管团队 IM | https://github.com/RocketChat/Rocket.Chat |
 
 
 ## 技术栈要求
 
-- 主体底座：eladmin —— Spring Boot + JPA + Vue2 + Element UI；MySQL + Redis
+- 主体底座：Rocket.Chat —— Node.js + Meteor + React；MongoDB；频道/私聊/音视频/应用市场
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

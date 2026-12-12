@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 06 建筑工程与地产物业 | Discourse |
+| 06 建筑工程与地产物业 | Answer |
 
 **核心定制痛点**：车位绑定多车、到期续费提醒、访客车放行
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Discourse | 社区/论坛系统 | https://github.com/discourse/discourse |
+| Answer | 开源问答社区（Go，Apache） | https://github.com/apache/answer |
 | 定制模块（实现建议） | 按业务规则定制的功能模块，字段与流程可配置 | — |
 
 ## 技术栈要求
 
-- 主体底座：Discourse —— Ruby on Rails + Ember.js；数据库 PostgreSQL；缓存 Redis
+- 主体底座：Answer —— Go + React；MySQL/PostgreSQL/SQLite；问答/标签/声望/插件
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

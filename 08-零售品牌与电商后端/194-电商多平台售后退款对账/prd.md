@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 08 零售、品牌与电商后端（排除标准点餐/微商城） | PrestaShop |
+| 08 零售、品牌与电商后端（排除标准点餐/微商城） | Shopizer |
 
 **核心定制痛点**：抖/淘/拼平台扣款与仓库实际退货差异核对
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| PrestaShop | 国际主流开源商城（PHP） | https://github.com/PrestaShop/PrestaShop |
+| Shopizer | Java 开源商城 | https://github.com/shopizer-ecommerce/shopizer |
 | 数据导入/脚本（实现建议） | Excel/CSV 批量导入 + 校验报告；一次性迁移脚本入仓留存 | — |
 
 ## 技术栈要求
 
-- 主体底座：PrestaShop —— PHP 8 + Symfony；MySQL；主题与模块生态成熟
+- 主体底座：Shopizer —— Java + Spring Boot + Angular 前端；MySQL + Elasticsearch；多店/多语言
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

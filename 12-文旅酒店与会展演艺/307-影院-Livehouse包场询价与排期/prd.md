@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 12 文旅、酒店与会展演艺 | Invoice Ninja |
+| 12 文旅、酒店与会展演艺 | alf.io |
 
 **核心定制痛点**：企业包场/粉丝应援档期查询与自助报价
 
@@ -23,12 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Invoice Ninja | 开源发票与费用管理（PHP） | https://github.com/invoiceninja/invoiceninja |
+| alf.io | 开源活动票务与现场核销（Java） | https://github.com/alfio-event/alf.io |
 
 
 ## 技术栈要求
 
-- 主体底座：Invoice Ninja —— PHP + Laravel + React/Flutter；MySQL；发票/报价/支付/费用报销
+- 主体底座：alf.io —— Java + Spring Boot + Angular；PostgreSQL；售票/发票/现场扫码验票
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

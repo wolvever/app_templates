@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | TCExam |
+| 01 高等教育与科研院所 | Canvas LMS |
 
 **核心定制痛点**：按学科（化学/生物/机电）动态组卷与证书签发
 
@@ -23,12 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| TCExam | 开源在线考试系统（PHP） | https://github.com/tecnickcom/tcexam |
+| Canvas LMS | 高校主流开源 LMS（Ruby） | https://github.com/instructure/canvas-lms |
 | 在线考试组件（实现建议） | 题库组卷、限时作答、自动判分与证书签发；Moodle 可满足大部分场景 | — |
 
 ## 技术栈要求
 
-- 主体底座：TCExam —— PHP + MySQL/PostgreSQL；题库/组卷/限时考试/自动判分/成绩导出
+- 主体底座：Canvas LMS —— Ruby on Rails + React；PostgreSQL + Redis；课程/作业/测验/成绩/视频会议
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

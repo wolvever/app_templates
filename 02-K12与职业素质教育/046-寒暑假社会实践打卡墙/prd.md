@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 02 K12 与职业/素质教育 | Halo |
+| 02 K12 与职业/素质教育 | GeoServer |
 
 **核心定制痛点**：图文打卡、地图点亮、优秀作品展示与点赞
 
@@ -14,23 +14,23 @@
 - **地图点亮**：地图可视化展示分布与轨迹，支持定位打卡与区域筛选
 - **优秀作品展示与点赞**：内容公开展示并支持点赞/评论互动，带防刷与审核机制
 
-### 通用管理功能（内容门户基线）
+### 通用管理功能（数据看板与大屏基线）
 
-- 内容后台可视化编辑（CMS），非技术人员可维护
-- 多栏目导航与全站搜索
-- SEO 基础：自定义标题/描述、sitemap、分享卡片
-- 访问统计与热门内容排行
+- 数据源连接与定时刷新，支持多数据源汇总
+- 图表拖拽配置与布局自定义
+- 指标下钻与图表联动筛选
+- 看板分享链接与查看权限控制
 
 ## 开源软件地址
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Halo | 国产开源建站工具（Java） | https://github.com/halo-dev/halo |
+| GeoServer | 开源地图服务器（Java，OGC 标准） | https://github.com/geoserver/geoserver |
 | 门户/展示站点（实现建议） | 以 Next.js/Strapi 实现公开门户：栏目管理、检索、SEO 与移动端自适应 | — |
 
 ## 技术栈要求
 
-- 主体底座：Halo —— Java 17 + Spring Boot + Vue3 管理端；H2/MySQL/PostgreSQL；主题插件生态
+- 主体底座：GeoServer —— Java + Spring + GeoTools；PostGIS/Shapefile；WMS/WFS/WMTS 服务
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
@@ -48,36 +48,38 @@
 
 本系统视觉规范遵循 [Google DESIGN.md 格式](https://github.com/google-labs-code/design.md)
 （规范原文见 [docs/reference/design-md-spec.md](../../docs/reference/design-md-spec.md)），
-完整基线见 [docs/design/portal.md](../../docs/design/portal.md)（内容门户）。
+完整基线见 [docs/design/dashboard.md](../../docs/design/dashboard.md)（数据看板与大屏）。
 以下为面向本系统的设计令牌，实现时不得偏离：
 
 ```yaml
-name: "寒暑假社会实践打卡墙 · 内容门户"
+name: "寒暑假社会实践打卡墙 · 数据看板与大屏"
 colors:
-  primary: "#0D9488"
-  on-primary: "#FFFFFF"
-  primary-dark: "#0B7E74"
-  background: "#FFFFFF"
-  surface: "#F7F7F8"
-  on-surface: "#1A1C1E"
-  on-surface-variant: "#5F6368"
-  outline: "#E0E0E0"
+  background: "#0A0F1E"
+  surface: "#131A2E"
+  surface-high: "#1B2440"
+  on-surface: "#DCE3F5"
+  on-surface-variant: "#8C97B8"
+  primary: "#62B9B2"
+  primary-source: "#0D9488"
+  outline: "#2A3350"
+  error: "#F2B8B5"
+  success: "#7BD88F"
 typography:
-  headline-lg:
-    fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 28px
-    fontWeight: 600
-    lineHeight: 1.25
+  kpi-number:
+    fontFamily: "JetBrains Mono, SFMono-Regular, Consolas, monospace"
+    fontSize: 36px
+    fontWeight: 700
+    lineHeight: 1.1
   headline-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 20px
     fontWeight: 600
-    lineHeight: 1.35
+    lineHeight: 1.3
   body-md:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
-    fontSize: 16px
+    fontSize: 14px
     fontWeight: 400
-    lineHeight: 1.7
+    lineHeight: 1.6
   label-sm:
     fontFamily: "Inter, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
     fontSize: 13px
@@ -85,8 +87,8 @@ typography:
     lineHeight: 1.4
 rounded:
   sm: 4px
-  md: 8px
-  lg: 16px
+  md: 6px
+  lg: 12px
   full: 9999px
 spacing:
   unit: 8px
@@ -105,25 +107,25 @@ motion:
     delay: 0ms
     timingFunction: "cubic-bezier(0.2, 0, 0, 1)"
 components:
-  nav-link:
-    textColor: "{colors.on-surface}"
-    typography: "{typography.label-sm}"
-    padding: 8px 16px
-  nav-link-active:
-    textColor: "{colors.primary}"
-  card:
+  kpi-card:
     backgroundColor: "{colors.surface}"
-    rounded: "{rounded.lg}"
+    textColor: "{colors.on-surface}"
+    rounded: "{rounded.md}"
     padding: "{spacing.card-padding}"
+  alert-banner:
+    backgroundColor: "{colors.surface-high}"
+    textColor: "{colors.error}"
+    rounded: "{rounded.md}"
+    padding: 12px
 ```
 
 ### 设计要点
 
 - 地图控件层级低于弹层，聚合点随缩放展开，详情面板侧边展开而非全屏覆盖
-- 内容为王：首屏突出核心信息与服务入口，一级导航不超过 7 项
-- 正文 16px、行高 1.7，长文阅读舒适；注意中文标点避头尾
-- 卡片式信息组织，卡片内边距不小于 24px，图片统一比例裁切
-- 移动优先的自适应布局，打印样式隐藏导航与装饰
+- 深色背景降低长时间观看的视觉疲劳；关键指标数字不小于 36px 并使用等宽数字
+- 一屏一主题：每块面板只回答一个业务问题，避免图表堆砌
+- 异常状态用 error 色加图标双重编码，不只依赖颜色
+- 图表色板顺序固定，文本与背景对比度满足 WCAG AA
 
 ---
 

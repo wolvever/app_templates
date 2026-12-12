@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | Krayin |
+| 17 互联网、游戏与软件研发内部工具 | BullMQ |
 
 **核心定制痛点**：售前定制需求记录、测试环境到期清理提醒
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Krayin | Laravel 开源 CRM（PHP） | https://github.com/krayin/laravel-crm |
+| BullMQ | Node.js 队列组件（高并发削峰） | https://github.com/taskforcesh/bullmq |
 
 
 ## 技术栈要求
 
-- 主体底座：Krayin —— PHP + Laravel + Vue；MySQL；线索/商机/报价/活动/邮件
+- 主体底座：BullMQ —— Node.js + Redis；支持优先级、重试、限速
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

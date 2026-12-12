@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 19 公益组织、协会与社团 | Flarum |
+| 19 公益组织、协会与社团 | Discourse |
 
 **核心定制痛点**：学校点单选主题、讲师接单、课后反馈收集
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Flarum | 现代轻论坛（PHP） | https://github.com/flarum/flarum |
+| Discourse | 社区/论坛系统 | https://github.com/discourse/discourse |
 
 
 ## 技术栈要求
 
-- 主体底座：Flarum —— PHP + Laravel 组件 + Mithril.js 前端；MySQL；扩展体系
+- 主体底座：Discourse —— Ruby on Rails + Ember.js；数据库 PostgreSQL；缓存 Redis
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

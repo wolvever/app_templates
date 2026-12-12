@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 01 高等教育与科研院所 | Kimai |
+| 01 高等教育与科研院所 | Gin-Vue-Admin |
 
 **核心定制痛点**：岗位发布、工时打卡、贫困生库校验与发放表
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Kimai | 开源工时记录与统计（PHP） | https://github.com/kimai/kimai |
+| Gin-Vue-Admin | Golang 全栈后台脚手架 | https://github.com/flipped-aurora/gin-vue-admin |
 
 
 ## 技术栈要求
 
-- 主体底座：Kimai —— PHP + Symfony + Vue；MySQL/MariaDB/SQLite；工时/项目/客户/导出/发票
+- 主体底座：Gin-Vue-Admin —— Go + Gin + GORM + Vue3 + Element Plus；MySQL + Redis；JWT + Casbin
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

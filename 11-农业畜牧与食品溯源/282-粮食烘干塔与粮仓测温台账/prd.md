@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | Sakai |
+| 11 农业、畜牧与食品溯源 | Canvas LMS |
 
 **核心定制痛点**：仓位水分/温度定时记录、熏蒸作业记录
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Sakai | 高校开源教学平台（Java） | https://github.com/sakaiproject/sakai |
+| Canvas LMS | 高校主流开源 LMS（Ruby） | https://github.com/instructure/canvas-lms |
 
 
 ## 技术栈要求
 
-- 主体底座：Sakai —— Java + Tomcat；MySQL/Oracle；课程站点/作业/测验/成绩册
+- 主体底座：Canvas LMS —— Ruby on Rails + React；PostgreSQL + Redis；课程/作业/测验/成绩/视频会议
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

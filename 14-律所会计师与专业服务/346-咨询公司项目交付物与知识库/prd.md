@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 14 律所、会计师与专业服务 | BookStack |
+| 14 律所、会计师与专业服务 | Joplin |
 
 **核心定制痛点**：脱敏行业报告归档、按标签检索复用框架
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| BookStack | 结构化知识库（书架-章节-页） | https://github.com/BookStackApp/BookStack |
+| Joplin | 开源笔记与同步（Node） | https://github.com/laurent22/joplin |
 
 
 ## 技术栈要求
 
-- 主体底座：BookStack —— PHP + Laravel；MySQL/MariaDB；所见即所得 + Markdown 编辑器；权限到书架
+- 主体底座：Joplin —— Node.js + React Native/ Electron；SQLite；端到端加密同步/网页剪辑
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 05 流程工业与能源化工 | Activiti |
+| 05 流程工业与能源化工 | MinIO |
 
 **核心定制痛点**：配方配比加密存储、小试/中试批次对比
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Activiti | 开源 BPMN 工作流引擎（Java） | https://github.com/Activiti/Activiti |
+| MinIO | 开源 S3 兼容对象存储（Go） | https://github.com/minio/minio |
 | 权限组件（实现建议） | RBAC + 数据级权限；敏感操作二次确认与审计日志 | — |
 
 ## 技术栈要求
 
-- 主体底座：Activiti —— Java + Spring Boot 集成；MySQL/PostgreSQL；BPMN 2.0 建模与审批
+- 主体底座：MinIO —— Go 单二进制 + 控制台；纠删码/版本/生命周期
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

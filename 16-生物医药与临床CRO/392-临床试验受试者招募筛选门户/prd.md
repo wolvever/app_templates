@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | OpenClinica |
+| 16 生物医药与临床 CRO | Wagtail |
 
 **核心定制痛点**：纳排标准问卷初筛、自动分配至最近研究中心
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| OpenClinica | 临床数据采集 EDC（REDCap 的开源替代之一） | https://github.com/OpenClinica/OpenClinica |
+| Wagtail | Django 生态旗舰 CMS（Python） | https://github.com/wagtail/wagtail |
 
 
 ## 技术栈要求
 
-- 主体底座：OpenClinica —— Java + Tomcat；数据库 PostgreSQL；符合临床数据规范（CDISC）
+- 主体底座：Wagtail —— Python + Django + React 管理端；PostgreSQL/MySQL/SQLite；StreamField 内容建模
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

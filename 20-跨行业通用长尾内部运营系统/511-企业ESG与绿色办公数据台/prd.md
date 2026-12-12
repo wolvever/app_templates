@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 20 跨行业通用“长尾内部运营”系统 | Apache Superset |
+| 20 跨行业通用“长尾内部运营”系统 | Plausible |
 
 **核心定制痛点**：纸张/水电/差旅碳足迹月度统计与公示
 
@@ -23,12 +23,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Apache Superset | 开源 BI 可视化平台 | https://github.com/apache/superset |
+| Plausible | 开源隐私友好访问统计（Elixir） | https://github.com/plausible/analytics |
 
 
 ## 技术栈要求
 
-- 主体底座：Apache Superset —— Python (Flask) + React；元数据库 PostgreSQL/MySQL；对接 Druid/ClickHouse/各类 SQL
+- 主体底座：Plausible —— Elixir + Phoenix + ClickHouse + PostgreSQL；轻量脚本/目标/漏斗
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

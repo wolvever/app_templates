@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 11 农业、畜牧与食品溯源 | Yudao |
+| 11 农业、畜牧与食品溯源 | Mathesar |
 
 **核心定制痛点**：跨省调运车辆洗消记录、检疫证拍照留存
 
@@ -25,12 +25,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Yudao | 企业级后台（单体）；微服务版见 yudao-cloud | https://github.com/YunaiV/ruoyi-vue-pro |
+| Mathesar | Postgres 数据管理界面（Python） | https://github.com/mathesar-foundation/mathesar |
 
 
 ## 技术栈要求
 
-- 主体底座：Yudao —— 后端 Java 8/17 + Spring Boot（单体）或 Spring Cloud（yudao-cloud）；前端 Vue 3 + Element Plus；数据库 MySQL；缓存 Redis
+- 主体底座：Mathesar —— Python + Django + Svelte；PostgreSQL 直连建模；表格视图/表单/权限
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

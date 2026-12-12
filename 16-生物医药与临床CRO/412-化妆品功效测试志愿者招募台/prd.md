@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | RuoYi-Cloud |
+| 16 生物医药与临床 CRO | Frappe Framework |
 
 **核心定制痛点**：肤质筛选、回访仪器测试排期、报酬核销
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| RuoYi-Cloud | 微服务版后台脚手架（Spring Cloud） | https://github.com/yangzongzhuan/RuoYi-Cloud |
+| Frappe Framework | 低代码全栈框架（Python，ERPNext 底座） | https://github.com/frappe/frappe |
 
 
 ## 技术栈要求
 
-- 主体底座：RuoYi-Cloud —— Spring Cloud + Spring Boot + Vue2 + Element UI；Nacos 注册配置；MySQL + Redis
+- 主体底座：Frappe Framework —— Python + MariaDB + Redis + Node 构建；元数据驱动表单/报表/权限/工作流
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

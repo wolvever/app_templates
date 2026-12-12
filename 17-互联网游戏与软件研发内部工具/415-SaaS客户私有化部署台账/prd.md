@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 17 互联网、游戏与软件研发内部工具 | ToolJet |
+| 17 互联网、游戏与软件研发内部工具 | GitLab |
 
 **核心定制痛点**：记录各客户版本号、License 到期日、专属补丁
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| ToolJet | 内部工具低代码平台 | https://github.com/ToolJet/ToolJet |
+| GitLab | 开源一体化 DevOps 平台（Ruby） | https://github.com/gitlabhq/gitlabhq |
 
 
 ## 技术栈要求
 
-- 主体底座：ToolJet —— NestJS + React；数据库 PostgreSQL；拖拽生成，支持 JS 扩展
+- 主体底座：GitLab —— Ruby on Rails + Vue；PostgreSQL + Redis + Gitaly；仓库/CI/议题/制品
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

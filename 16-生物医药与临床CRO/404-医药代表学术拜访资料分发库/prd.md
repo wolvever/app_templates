@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | Halo |
+| 16 生物医药与临床 CRO | Ghost |
 
 **核心定制痛点**：仅限合规审核通过的 PPT/文献、禁止随意修改
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Halo | 国产开源建站工具（Java） | https://github.com/halo-dev/halo |
+| Ghost | 现代内容发布平台 | https://github.com/TryGhost/Ghost |
 | 门户/展示站点（实现建议） | 以 Next.js/Strapi 实现公开门户：栏目管理、检索、SEO 与移动端自适应 | — |
 
 ## 技术栈要求
 
-- 主体底座：Halo —— Java 17 + Spring Boot + Vue3 管理端；H2/MySQL/PostgreSQL；主题插件生态
+- 主体底座：Ghost —— Node.js 18+ + Ember 管理端；MySQL/SQLite；会员订阅与邮件通讯内置
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

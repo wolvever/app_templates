@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 18 跨境贸易与外贸工厂 | Sylius |
+| 18 跨境贸易与外贸工厂 | Vendure |
 
 **核心定制痛点**：买家扫码核验订单号、PayPal 返现审核防刷
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Sylius | Symfony 电商平台 | https://github.com/Sylius/Sylius |
+| Vendure | 无头电商框架（Node/TS） | https://github.com/vendure-ecommerce/vendure |
 
 
 ## 技术栈要求
 
-- 主体底座：Sylius —— PHP 8 + Symfony + API Platform；MySQL/PostgreSQL；无头 API 优先
+- 主体底座：Vendure —— TypeScript + NestJS + GraphQL；PostgreSQL/MySQL；Angular 管理端
 - 移动端：移动优先 H5（Vue/React）或微信小程序，复用同一后端 API
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 

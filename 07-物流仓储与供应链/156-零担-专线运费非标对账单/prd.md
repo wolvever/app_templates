@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 07 物流仓储与供应链 | Akaunting |
+| 07 物流仓储与供应链 | iDempiere |
 
 **核心定制痛点**：泡重比、提送货费、上楼费等复杂杂费自动核对
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Akaunting | 开源在线会计（PHP） | https://github.com/akaunting/akaunting |
+| iDempiere | 社区驱动开源 ERP（Java/OSGi） | https://github.com/idempiere/idempiere |
 | 公式/报价引擎（实现建议） | 规则与公式后台可配置（建议表达式引擎如 Aviator/expr），结果留痕可复核 | — |
 
 ## 技术栈要求
 
-- 主体底座：Akaunting —— PHP + Laravel + Vue；MySQL；发票/账单/费用/报表/多公司
+- 主体底座：iDempiere —— Java + OSGi + ZK UI；PostgreSQL/Oracle；财务/仓储/生产/CRM
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 16 生物医药与临床 CRO | Forma LMS |
+| 16 生物医药与临床 CRO | Open edX |
 
 **核心定制痛点**：设备装机验收单、医院操作人员培训签到留档
 
@@ -24,12 +24,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Forma LMS | 企业培训 LMS（PHP） | https://github.com/formalms/formalms |
+| Open edX | 慕课平台（Python） | https://github.com/openedx/edx-platform |
 
 
 ## 技术栈要求
 
-- 主体底座：Forma LMS —— PHP + MySQL；课程/教室培训混合/证书/报表
+- 主体底座：Open edX —— Python + Django；MySQL + MongoDB + Elasticsearch；课程/视频/作业/证书
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求

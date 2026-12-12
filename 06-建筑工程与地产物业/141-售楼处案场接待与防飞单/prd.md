@@ -2,7 +2,7 @@
 
 | 所属领域 | 推荐开源底座 |
 |---|---|
-| 06 建筑工程与地产物业 | Krayin |
+| 06 建筑工程与地产物业 | Frappe CRM |
 
 **核心定制痛点**：渠道带看报备、客户判客规则、置业顾问轮排
 
@@ -26,12 +26,12 @@
 
 | 软件 | 在本系统中的作用 | 地址 |
 |---|---|---|
-| Krayin | Laravel 开源 CRM（PHP） | https://github.com/krayin/laravel-crm |
+| Frappe CRM | 开源 CRM（Python/Frappe + Vue） | https://github.com/frappe/crm |
 
 
 ## 技术栈要求
 
-- 主体底座：Krayin —— PHP + Laravel + Vue；MySQL；线索/商机/报价/活动/邮件
+- 主体底座：Frappe CRM —— Python + Frappe + Vue3；MariaDB + Redis；线索/商机/活动/邮件
 - 部署：Docker Compose；Nginx 反向代理；附件存储本地 MinIO 或云 OSS
 
 ## 技术要求
